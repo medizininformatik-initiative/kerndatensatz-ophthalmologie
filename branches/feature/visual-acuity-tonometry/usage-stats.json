@@ -5,50 +5,8 @@
   "jurisdiction": "DE",
   "extensions": [
     {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-body-position",
-      "title": "MII EX Ophthalmologie Body position",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation",
-      "title": "MII EX Ophthalmologie Eccentric fixation",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
       "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method",
       "title": "MII EX Ophthalmologie IOP correction method",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding",
-      "title": "MII EX Ophthalmologie Ocular inspection finding",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-optotype",
-      "title": "MII EX Ophthalmologie Optotype",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-palpation-finding",
-      "title": "MII EX Ophthalmologie Palpation finding",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status",
-      "title": "MII EX Ophthalmologie Pupil status",
       "types": [
         "CodeableConcept"
       ]
@@ -57,7 +15,6 @@
       "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction",
       "title": "MII EX Ophthalmologie Refraction correction",
       "types": [
-        "CodeableConcept",
         "Quantity",
         "decimal",
         "Quantity",
@@ -113,15 +70,6 @@
         "UsageContext",
         "Dosage",
         "Meta"
-      ]
-    },
-    {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-test-distance",
-      "title": "MII EX Ophthalmologie Test distance",
-      "types": [
-        "CodeableConcept",
-        "Quantity",
-        "CodeableConcept"
       ]
     }
   ],
@@ -217,8 +165,10 @@
       "ImplementationGuide.publisher",
       "ImplementationGuide.title",
       "StructureDefinition.description",
+      "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
       "StructureDefinition.publisher",
+      "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
       "StructureDefinition.title",
       "ValueSet.description",
@@ -250,32 +200,11 @@
       "StructureDefinition.meta",
       "ValueSet.meta"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-body-position": [
-      "Observation"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation": [
-      "Observation"
-    ],
     "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method": [
       "Observation.component"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding": [
-      "Observation"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-optotype": [
-      "Observation"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-palpation-finding": [
-      "Observation"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status": [
-      "Observation"
-    ],
     "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction": [
-      "Observation"
-    ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-test-distance": [
-      "Observation"
+      "Observation.component"
     ]
   }
 }

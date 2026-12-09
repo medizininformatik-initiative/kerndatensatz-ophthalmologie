@@ -85,7 +85,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -163,62 +163,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
-    },
-    {
-      "id" : "Observation.extension",
-      "path" : "Observation.extension",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "url"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.extension:bodyPosition",
-      "path" : "Observation.extension",
-      "sliceName" : "bodyPosition",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-body-position"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:palpationFinding",
-      "path" : "Observation.extension",
-      "sliceName" : "palpationFinding",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-palpation-finding"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:pupilStatus",
-      "path" : "Observation.extension",
-      "sliceName" : "pupilStatus",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:ocularInspectionFinding",
-      "path" : "Observation.extension",
-      "sliceName" : "ocularInspectionFinding",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding"]
-      }]
     },
     {
       "id" : "Observation.status",
@@ -373,6 +317,182 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "id" : "Observation.component:correctedIOP.value[x].code",
       "path" : "Observation.component.value[x].code",
       "fixedCode" : "mm[Hg]"
+    },
+    {
+      "id" : "Observation.component:bodyPosition",
+      "path" : "Observation.component",
+      "sliceName" : "bodyPosition",
+      "definition" : "Body position of the patient during an ophthalmological examination.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Körperposition des Patienten während einer ophthalmologischen Untersuchung."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:bodyPosition.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://loinc.org",
+          "code" : "8361-8",
+          "display" : "Body position with respect to gravity"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:bodyPosition.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-body-position-snomedct"
+      }
+    },
+    {
+      "id" : "Observation.component:palpationFinding",
+      "path" : "Observation.component",
+      "sliceName" : "palpationFinding",
+      "definition" : "Finding of intraocular pressure assessment by digital palpation.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Befund der Beurteilung des Augeninnendrucks durch digitale Palpation."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:palpationFinding.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-finding",
+          "display" : "Finding of digital palpation of intraocular pressure"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:palpationFinding.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local"
+      }
+    },
+    {
+      "id" : "Observation.component:pupilStatus",
+      "path" : "Observation.component",
+      "sliceName" : "pupilStatus",
+      "definition" : "Contextual information on pupil status during ophthalmological measurements.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Kontextangabe zum Pupillenstatus bei ophthalmologischen Messungen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:pupilStatus.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "pupil-status",
+          "display" : "Pupil status"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:pupilStatus.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local"
+      }
+    },
+    {
+      "id" : "Observation.component:ocularInspectionFinding",
+      "path" : "Observation.component",
+      "sliceName" : "ocularInspectionFinding",
+      "definition" : "Ocular inspection finding regarding signs of absent intraocular pressure.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Inspektionsbefund des Auges hinsichtlich Anzeichen eines fehlenden Augeninnendrucks."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:ocularInspectionFinding.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "ocular-inspection-finding",
+          "display" : "Ocular inspection finding regarding intraocular pressure"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:ocularInspectionFinding.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local"
+      }
     }]
   }
 }

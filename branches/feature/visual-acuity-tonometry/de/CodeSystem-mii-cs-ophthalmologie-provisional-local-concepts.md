@@ -84,7 +84,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -129,7 +129,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 20,
+  "count" : 26,
   "concept" : [{
     "code" : "iop-cc",
     "display" : "Corneal-compensated intraocular pressure (IOPcc)"
@@ -209,6 +209,30 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "retinoscopy",
     "display" : "Retinoscopy (refraction assessment method)"
+  },
+  {
+    "code" : "eccentric-fixation",
+    "display" : "Eccentric fixation"
+  },
+  {
+    "code" : "pupil-status",
+    "display" : "Pupil status"
+  },
+  {
+    "code" : "optotype",
+    "display" : "Optotype"
+  },
+  {
+    "code" : "palpation-finding",
+    "display" : "Finding of digital palpation of intraocular pressure"
+  },
+  {
+    "code" : "ocular-inspection-finding",
+    "display" : "Ocular inspection finding regarding intraocular pressure"
+  },
+  {
+    "code" : "refraction-correction",
+    "display" : "Refraction correction"
   }]
 }
 

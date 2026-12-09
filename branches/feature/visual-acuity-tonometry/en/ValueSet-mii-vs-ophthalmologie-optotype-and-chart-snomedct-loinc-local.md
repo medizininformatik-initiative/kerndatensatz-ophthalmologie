@@ -17,7 +17,7 @@ Mixed SNOMED CT device and procedure codes and LOINC answer codes according to t
 
  **References** 
 
-* [MII EX Ophthalmologie Optotype](StructureDefinition-mii-ex-ophthalmologie-optotype.md)
+* [MII PR Ophthalmologie Visual acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)
 
 ### Logical Definition (CLD)
 
@@ -88,7 +88,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1236,30 +1236,6 @@
         "valueString" : "StructureDefinition:extension"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-body-position"
-      },
-      "name" : "MII EX Ophthalmologie Body position",
-      "description" : "Body position of the patient during an ophthalmological examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation"
-      },
-      "name" : "MII EX Ophthalmologie Eccentric fixation",
-      "description" : "Presence status of eccentric fixation during a visual acuity examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
         "reference" : "StructureDefinition/mii-ex-ophthalmologie-iop-correction-method"
       },
       "name" : "MII EX Ophthalmologie IOP correction method",
@@ -1272,70 +1248,10 @@
         "valueString" : "StructureDefinition:extension"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding"
-      },
-      "name" : "MII EX Ophthalmologie Ocular inspection finding",
-      "description" : "Ocular inspection finding regarding signs of absent intraocular pressure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-optotype"
-      },
-      "name" : "MII EX Ophthalmologie Optotype",
-      "description" : "Optotype or visual acuity chart used during a visual acuity examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-palpation-finding"
-      },
-      "name" : "MII EX Ophthalmologie Palpation finding",
-      "description" : "Finding of intraocular pressure assessment by digital palpation.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-pupil-status"
-      },
-      "name" : "MII EX Ophthalmologie Pupil status",
-      "description" : "Contextual information on pupil status during ophthalmological measurements.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
         "reference" : "StructureDefinition/mii-ex-ophthalmologie-refraction-correction"
       },
       "name" : "MII EX Ophthalmologie Refraction correction",
-      "description" : "Repeatable complex extension containing the correction type, refraction values and pinhole use.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-test-distance"
-      },
-      "name" : "MII EX Ophthalmologie Test distance",
-      "description" : "Either an exact distance as a Quantity or the category near, intermediate or far as a CodeableConcept.",
+      "description" : "Complex extension containing refraction values and pinhole use for a refraction correction component.",
       "exampleBoolean" : false
     },
     {

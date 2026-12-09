@@ -8,11 +8,11 @@
     "description" : "Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests.",
     "uses" : {
     },
-    "ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.html" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]",
-    "ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.html" : "MII VS Ophthalmologie IOP palpation finding [Local]",
-    "ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.html" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
-    "ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.html" : "MII VS Ophthalmologie IOP correction method [Local]",
     "ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.html" : "MII VS Ophthalmologie Ocular inspection finding [Local]",
-    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]"
+    "ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.html" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.html" : "MII VS Ophthalmologie IOP correction method [Local]",
+    "ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.html" : "MII VS Ophthalmologie IOP palpation finding [Local]",
+    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.html" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]"
   }]
 }

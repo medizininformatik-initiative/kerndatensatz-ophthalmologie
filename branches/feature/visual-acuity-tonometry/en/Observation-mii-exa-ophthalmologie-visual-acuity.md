@@ -16,14 +16,6 @@ Profile: [MII PR Ophthalmologie Visual acuity](StructureDefinition-mii-pr-ophtha
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
 
-**MII EX Ophthalmologie Test distance**: Far
-
-**MII EX Ophthalmologie Optotype**: Snellen
-
-> **MII EX Ophthalmologie Refraction correction**
-* correctionType: Eyeglasses
-* pinholeUse: Not used (qualifier value)
-
 **status**: Final
 
 **code**: Visual acuity (observable entity)
@@ -37,6 +29,16 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 **value**: 0.8 1 (Details: UCUM code1 = '1')
 
 **bodySite**: Structure of right eye proper (body structure)
+
+> **component****code**: Test distance**value**: Far
+
+> **component****code**: Optotype**value**: Snellen
+
+> **component**
+> **MII EX Ophthalmologie Refraction correction**
+* pinholeUse: Not used (qualifier value)
+
+**code**: Refraction correction**value**: Eyeglasses
 
 
 
@@ -54,49 +56,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "display" : "test health data"
     }]
   },
-  "extension" : [{
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-test-distance",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "LA32577-1",
-        "display" : "Far"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-optotype",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://loinc.org",
-        "code" : "LA25498-9",
-        "display" : "Snellen"
-      }]
-    }
-  },
-  {
-    "extension" : [{
-      "url" : "correctionType",
-      "valueCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "50121007",
-          "display" : "Eyeglasses"
-        }]
-      }
-    },
-    {
-      "url" : "pinholeUse",
-      "valueCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "262009000",
-          "display" : "Not used (qualifier value)"
-        }]
-      }
-    }],
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction"
-  }],
   "status" : "final",
   "code" : {
     "coding" : [{
@@ -124,7 +83,67 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "code" : "1290032005",
       "display" : "Structure of right eye proper (body structure)"
     }]
-  }
+  },
+  "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "252124009"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "LA32577-1",
+        "display" : "Far"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "optotype",
+        "display" : "Optotype"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "LA25498-9",
+        "display" : "Snellen"
+      }]
+    }
+  },
+  {
+    "extension" : [{
+      "extension" : [{
+        "url" : "pinholeUse",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://snomed.info/sct",
+            "code" : "262009000",
+            "display" : "Not used (qualifier value)"
+          }]
+        }
+      }],
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction"
+    }],
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "refraction-correction",
+        "display" : "Refraction correction"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "50121007",
+        "display" : "Eyeglasses"
+      }]
+    }
+  }]
 }
 
 ```

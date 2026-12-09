@@ -13,20 +13,6 @@
   "name" : "MII_IG_Ophthalmologie"
 },
 {
-  "id" : "mii-ex-ophthalmologie-body-position",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-body-position",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Body_Position"
-},
-{
-  "id" : "mii-ex-ophthalmologie-eccentric-fixation",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Eccentric_Fixation"
-},
-{
   "id" : "mii-ex-ophthalmologie-iop-correction-method",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method",
@@ -34,46 +20,11 @@
   "name" : "MII_EX_Ophthalmologie_IOP_Correction_Method"
 },
 {
-  "id" : "mii-ex-ophthalmologie-ocular-inspection-finding",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Ocular_Inspection_Finding"
-},
-{
-  "id" : "mii-ex-ophthalmologie-optotype",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-optotype",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Optotype"
-},
-{
-  "id" : "mii-ex-ophthalmologie-palpation-finding",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-palpation-finding",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Palpation_Finding"
-},
-{
-  "id" : "mii-ex-ophthalmologie-pupil-status",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Pupil_Status"
-},
-{
   "id" : "mii-ex-ophthalmologie-refraction-correction",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction",
   "version" : "2028.0.0-alpha.1",
   "name" : "MII_EX_Ophthalmologie_Refraction_Correction"
-},
-{
-  "id" : "mii-ex-ophthalmologie-test-distance",
-  "type" : "StructureDefinition",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-test-distance",
-  "version" : "2028.0.0-alpha.1",
-  "name" : "MII_EX_Ophthalmologie_Test_Distance"
 },
 {
   "id" : "mii-pr-ophthalmologie-tonometry",

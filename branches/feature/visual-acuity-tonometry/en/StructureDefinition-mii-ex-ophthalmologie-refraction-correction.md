@@ -11,7 +11,7 @@
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction | *Version*:2028.0.0-alpha.1 |
 | Draft as of 2026-12-09 | *Computable Name*:MII_EX_Ophthalmologie_Refraction_Correction |
 
-Repeatable complex extension containing the correction type, refraction values and pinhole use.
+Complex extension containing refraction values and pinhole use for a refraction correction component.
 
 **Context of Use**
 
@@ -89,7 +89,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -111,7 +111,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-ophthalmol
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Repeatable complex extension containing the correction type, refraction values and pinhole use.",
+  "description" : "Complex extension containing refraction values and pinhole use for a refraction correction component.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -120,7 +120,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-ophthalmol
       },
       {
         "url" : "content",
-        "valueString" : "Wiederholbare komplexe Extension mit Korrekturtyp, Refraktionswerten und Lochblendenverwendung."
+        "valueString" : "Komplexe Extension mit Refraktionswerten und Lochblendenverwendung für einen Refraktionskorrektur-Component."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -137,7 +137,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-ophthalmol
   "abstract" : false,
   "context" : [{
     "type" : "element",
-    "expression" : "Observation"
+    "expression" : "Observation.component"
   }],
   "type" : "Extension",
   "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Extension",
@@ -147,35 +147,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-ophthalmol
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX Ophthalmologie Refraction correction",
-      "definition" : "Repeatable complex extension containing the correction type, refraction values and pinhole use."
-    },
-    {
-      "id" : "Extension.extension:correctionType",
-      "path" : "Extension.extension",
-      "sliceName" : "correctionType",
-      "min" : 0,
-      "max" : "1"
-    },
-    {
-      "id" : "Extension.extension:correctionType.extension",
-      "path" : "Extension.extension.extension",
-      "max" : "0"
-    },
-    {
-      "id" : "Extension.extension:correctionType.url",
-      "path" : "Extension.extension.url",
-      "fixedUri" : "correctionType"
-    },
-    {
-      "id" : "Extension.extension:correctionType.value[x]",
-      "path" : "Extension.extension.value[x]",
-      "type" : [{
-        "code" : "CodeableConcept"
-      }],
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-refraction-correction-type-snomedct-local"
-      }
+      "definition" : "Complex extension containing refraction values and pinhole use for a refraction correction component."
     },
     {
       "id" : "Extension.extension:sphere",

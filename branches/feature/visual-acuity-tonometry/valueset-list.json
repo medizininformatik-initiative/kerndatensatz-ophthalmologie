@@ -9,7 +9,7 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-body-position.html" : "MII EX Ophthalmologie Body position"
+    "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct",
@@ -57,7 +57,7 @@
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-palpation-finding.html" : "MII EX Ophthalmologie Palpation finding"
+    "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
@@ -69,7 +69,7 @@
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.html" : "MII EX Ophthalmologie Ocular inspection finding"
+    "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local",
@@ -83,7 +83,7 @@
     "http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-optotype.html" : "MII EX Ophthalmologie Optotype"
+    "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pinhole-use-snomedct",
@@ -107,7 +107,7 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.html" : "MII EX Ophthalmologie Eccentric fixation"
+    "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local",
@@ -120,7 +120,8 @@
     "http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-pupil-status.html" : "MII EX Ophthalmologie Pupil status"
+    "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
+    "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc",
@@ -145,7 +146,7 @@
     "http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-refraction-correction.html" : "MII EX Ophthalmologie Refraction correction"
+    "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
@@ -157,7 +158,7 @@
     "systems" : ["http://loinc.org"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-ophthalmologie-test-distance.html" : "MII EX Ophthalmologie Test distance"
+    "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-tonometry-measurement-method-snomedct",

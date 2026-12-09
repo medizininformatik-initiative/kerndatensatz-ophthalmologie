@@ -86,7 +86,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -167,73 +167,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "path" : "Observation"
     },
     {
-      "id" : "Observation.extension",
-      "path" : "Observation.extension",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "url"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Observation.extension:excentricFixation",
-      "path" : "Observation.extension",
-      "sliceName" : "excentricFixation",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:testDistance",
-      "path" : "Observation.extension",
-      "sliceName" : "testDistance",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-test-distance"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:pupilStatus",
-      "path" : "Observation.extension",
-      "sliceName" : "pupilStatus",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:optotype",
-      "path" : "Observation.extension",
-      "sliceName" : "optotype",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-optotype"]
-      }]
-    },
-    {
-      "id" : "Observation.extension:refractionCorrection",
-      "path" : "Observation.extension",
-      "sliceName" : "refractionCorrection",
-      "min" : 0,
-      "max" : "*",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction"]
-      }]
-    },
-    {
       "id" : "Observation.status",
       "path" : "Observation.status",
       "fixedCode" : "final"
@@ -304,6 +237,272 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct"
+      }
+    },
+    {
+      "id" : "Observation.component",
+      "path" : "Observation.component",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "code"
+        }],
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.component:excentricFixation",
+      "path" : "Observation.component",
+      "sliceName" : "excentricFixation",
+      "definition" : "Presence status of eccentric fixation during a visual acuity examination.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Angabe zum Vorhandensein einer exzentrischen Fixation während einer Sehschärfeuntersuchung."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:excentricFixation.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "eccentric-fixation",
+          "display" : "Eccentric fixation"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:excentricFixation.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-presence-status-snomedct"
+      }
+    },
+    {
+      "id" : "Observation.component:testDistance",
+      "path" : "Observation.component",
+      "sliceName" : "testDistance",
+      "definition" : "Either an exact distance as a Quantity or the category near, intermediate or far as a CodeableConcept.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Entweder eine genaue Distanz als Quantity oder die Kategorie nah, intermediär, fern als CodeableConcept."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:testDistance.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "252124009"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:testDistance.value[x]",
+      "path" : "Observation.component.value[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      },
+      "min" : 1,
+      "type" : [{
+        "code" : "Quantity"
+      },
+      {
+        "code" : "CodeableConcept"
+      }]
+    },
+    {
+      "id" : "Observation.component:testDistance.value[x]:valueCodeableConcept",
+      "path" : "Observation.component.value[x]",
+      "sliceName" : "valueCodeableConcept",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc"
+      }
+    },
+    {
+      "id" : "Observation.component:pupilStatus",
+      "path" : "Observation.component",
+      "sliceName" : "pupilStatus",
+      "definition" : "Contextual information on pupil status during ophthalmological measurements.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Kontextangabe zum Pupillenstatus bei ophthalmologischen Messungen."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:pupilStatus.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "pupil-status",
+          "display" : "Pupil status"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:pupilStatus.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local"
+      }
+    },
+    {
+      "id" : "Observation.component:optotype",
+      "path" : "Observation.component",
+      "sliceName" : "optotype",
+      "definition" : "Optotype or visual acuity chart used during a visual acuity examination.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Verwendeter Optotyp oder verwendete Visustesttafel während einer Sehschärfeuntersuchung."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1"
+    },
+    {
+      "id" : "Observation.component:optotype.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "optotype",
+          "display" : "Optotype"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:optotype.value[x]",
+      "path" : "Observation.component.value[x]",
+      "min" : 1,
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"
+      }
+    },
+    {
+      "id" : "Observation.component:refractionCorrection",
+      "path" : "Observation.component",
+      "sliceName" : "refractionCorrection",
+      "min" : 0,
+      "max" : "*",
+      "constraint" : [{
+        "key" : "mii-ophthalmologie-refraction-correction-content",
+        "severity" : "error",
+        "human" : "A refraction correction must contain a correction type or additional correction parameters.",
+        "expression" : "value.exists() or extension.where(url = 'https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction').exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-visual-acuity"
+      }]
+    },
+    {
+      "id" : "Observation.component:refractionCorrection.extension",
+      "path" : "Observation.component.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.component:refractionCorrection.extension:refractionCorrection",
+      "path" : "Observation.component.extension",
+      "sliceName" : "refractionCorrection",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction"]
+      }]
+    },
+    {
+      "id" : "Observation.component:refractionCorrection.code",
+      "path" : "Observation.component.code",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "refraction-correction",
+          "display" : "Refraction correction"
+        }]
+      }
+    },
+    {
+      "id" : "Observation.component:refractionCorrection.value[x]",
+      "path" : "Observation.component.value[x]",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-refraction-correction-type-snomedct-local"
       }
     }]
   }

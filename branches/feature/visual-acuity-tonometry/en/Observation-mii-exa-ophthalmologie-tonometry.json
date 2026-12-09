@@ -12,48 +12,8 @@
   "language" : "en",
   "text" : {
     "status" : "extensions",
-    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-ophthalmologie-tonometry</b></p><a name=\"mii-exa-ophthalmologie-tonometry\"> </a><a name=\"hcmii-exa-ophthalmologie-tonometry\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-ophthalmologie-tonometry.html\">MII PR Ophthalmologie Tonometry</a> version: 2028.0.0-alpha.1</p><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>MII EX Ophthalmologie Body position</b>: <span title=\"Codes:{http://snomed.info/sct 33586001}\">Sitting position (finding)</span></p><p><b>MII EX Ophthalmologie Palpation finding</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts palpation-normal}\">Normal tension on digital palpation</span></p><p><b>MII EX Ophthalmologie Pupil status</b>: <span title=\"Codes:{http://snomed.info/sct 301950001}\">Pupil normal (finding)</span></p><p><b>MII EX Ophthalmologie Ocular inspection finding</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts inspection-no-low-pressure-signs}\">Eye shows no signs of absent intraocular pressure on inspection</span></p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 56844-4}\">Intraocular pressure of Eye</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-ophthalmologie-patient.html\">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-11-24 12:00:00+0100</p><p><b>performer</b>: <a href=\"Practitioner-mii-exa-ophthalmologie-practitioner.html\">Practitioner</a></p><p><b>value</b>: 16 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p><p><b>bodySite</b>: <span title=\"Codes:{http://snomed.info/sct 1290031003}\">Structure of left eye proper (body structure)</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 389152008}\">Goldmann applanation tonometry (procedure)</span></p><h3>Components</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Extension</b></td><td><b>Code</b></td><td><b>Value[x]</b></td></tr><tr><td style=\"display: none\">*</td><td/><td><span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts iop-corrected}\">Corrected intraocular pressure</span></td><td>15 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></td></tr></table></div>"
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-ophthalmologie-tonometry</b></p><a name=\"mii-exa-ophthalmologie-tonometry\"> </a><a name=\"hcmii-exa-ophthalmologie-tonometry\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-ophthalmologie-tonometry.html\">MII PR Ophthalmologie Tonometry</a> version: 2028.0.0-alpha.1</p><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 56844-4}\">Intraocular pressure of Eye</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-ophthalmologie-patient.html\">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-11-24 12:00:00+0100</p><p><b>performer</b>: <a href=\"Practitioner-mii-exa-ophthalmologie-practitioner.html\">Practitioner</a></p><p><b>value</b>: 16 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p><p><b>bodySite</b>: <span title=\"Codes:{http://snomed.info/sct 1290031003}\">Structure of left eye proper (body structure)</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 389152008}\">Goldmann applanation tonometry (procedure)</span></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8361-8}\">Body position with respect to gravity</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 33586001}\">Sitting position (finding)</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts palpation-finding}\">Finding of digital palpation of intraocular pressure</span></p><p><b>value</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts palpation-normal}\">Normal tension on digital palpation</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts pupil-status}\">Pupil status</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 301950001}\">Pupil normal (finding)</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts ocular-inspection-finding}\">Ocular inspection finding regarding intraocular pressure</span></p><p><b>value</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts inspection-no-low-pressure-signs}\">Eye shows no signs of absent intraocular pressure on inspection</span></p></blockquote><blockquote><p><b>component</b></p><p><b>MII EX Ophthalmologie IOP correction method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts iop-cc}\">Corneal-compensated intraocular pressure (IOPcc)</span></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts iop-corrected}\">Corrected intraocular pressure</span></p><p><b>value</b>: 15 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote></div>"
   },
-  "extension" : [{
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-body-position",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "33586001",
-        "display" : "Sitting position (finding)"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-palpation-finding",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
-        "code" : "palpation-normal",
-        "display" : "Normal tension on digital palpation"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "301950001",
-        "display" : "Pupil normal (finding)"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
-        "code" : "inspection-no-low-pressure-signs",
-        "display" : "Eye shows no signs of absent intraocular pressure on inspection"
-      }]
-    }
-  }],
   "status" : "final",
   "code" : {
     "coding" : [{
@@ -90,6 +50,70 @@
     }]
   },
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "8361-8",
+        "display" : "Body position with respect to gravity"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "33586001",
+        "display" : "Sitting position (finding)"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "palpation-finding",
+        "display" : "Finding of digital palpation of intraocular pressure"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "palpation-normal",
+        "display" : "Normal tension on digital palpation"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "pupil-status",
+        "display" : "Pupil status"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "301950001",
+        "display" : "Pupil normal (finding)"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "ocular-inspection-finding",
+        "display" : "Ocular inspection finding regarding intraocular pressure"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "inspection-no-low-pressure-signs",
+        "display" : "Eye shows no signs of absent intraocular pressure on inspection"
+      }]
+    }
+  },
+  {
     "extension" : [{
       "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method",
       "valueCodeableConcept" : {

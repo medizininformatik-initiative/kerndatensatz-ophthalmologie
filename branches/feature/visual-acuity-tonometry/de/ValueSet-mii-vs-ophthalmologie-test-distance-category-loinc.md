@@ -16,7 +16,7 @@ Answer codes for near, intermediate and far; an exact test distance should be sp
 
  **References** 
 
-* [MII EX Ophthalmologie Test distance](StructureDefinition-mii-ex-ophthalmologie-test-distance.md)
+* [MII PR Ophthalmologie Visual acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)
 
 ### Logical Definition (CLD)
 
@@ -85,7 +85,7 @@ Answer codes for near, intermediate and far; an exact test distance should be sp
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

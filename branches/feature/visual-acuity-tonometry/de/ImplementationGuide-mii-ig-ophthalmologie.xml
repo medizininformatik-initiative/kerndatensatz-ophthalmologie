@@ -916,28 +916,6 @@
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-body-position"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Body position"/>
-      <description value="Body position of the patient during an ophthalmological examination."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Eccentric fixation"/>
-      <description value="Presence status of eccentric fixation during a visual acuity examination."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
         <reference value="StructureDefinition/mii-ex-ophthalmologie-iop-correction-method"/>
       </reference>
       <name value="MII EX Ophthalmologie IOP correction method"/>
@@ -949,65 +927,10 @@
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Ocular inspection finding"/>
-      <description value="Ocular inspection finding regarding signs of absent intraocular pressure."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-optotype"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Optotype"/>
-      <description value="Optotype or visual acuity chart used during a visual acuity examination."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-palpation-finding"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Palpation finding"/>
-      <description value="Finding of intraocular pressure assessment by digital palpation."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-pupil-status"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Pupil status"/>
-      <description value="Contextual information on pupil status during ophthalmological measurements."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
         <reference value="StructureDefinition/mii-ex-ophthalmologie-refraction-correction"/>
       </reference>
       <name value="MII EX Ophthalmologie Refraction correction"/>
-      <description value="Repeatable complex extension containing the correction type, refraction values and pinhole use."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-ex-ophthalmologie-test-distance"/>
-      </reference>
-      <name value="MII EX Ophthalmologie Test distance"/>
-      <description value="Either an exact distance as a Quantity or the category near, intermediate or far as a CodeableConcept."/>
+      <description value="Complex extension containing refraction values and pinhole use for a refraction correction component."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

@@ -16,7 +16,7 @@ Ocular inspection findings regarding signs of absent intraocular pressure.
 
  **References** 
 
-* [MII EX Ophthalmologie Ocular inspection finding](StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.md)
+* [MII PR Ophthalmologie Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md)
 
 ### Logical Definition (CLD)
 
@@ -85,7 +85,7 @@ Ocular inspection findings regarding signs of absent intraocular pressure.
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T14:59:19+00:00",
+  "date" : "2026-12-09T15:23:14+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

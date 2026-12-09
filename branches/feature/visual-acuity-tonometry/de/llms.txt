@@ -55,15 +55,8 @@
 
 ### Extensions
 
-* [MII EX Ophthalmologie Body position](StructureDefinition-mii-ex-ophthalmologie-body-position.md)
-* [MII EX Ophthalmologie Eccentric fixation](StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.md)
 * [MII EX Ophthalmologie IOP correction method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)
-* [MII EX Ophthalmologie Ocular inspection finding](StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.md)
-* [MII EX Ophthalmologie Optotype](StructureDefinition-mii-ex-ophthalmologie-optotype.md)
-* [MII EX Ophthalmologie Palpation finding](StructureDefinition-mii-ex-ophthalmologie-palpation-finding.md)
-* [MII EX Ophthalmologie Pupil status](StructureDefinition-mii-ex-ophthalmologie-pupil-status.md)
 * [MII EX Ophthalmologie Refraction correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md)
-* [MII EX Ophthalmologie Test distance](StructureDefinition-mii-ex-ophthalmologie-test-distance.md)
 
 ### ImplementationGuides
 

@@ -16,14 +16,6 @@ Profile: [MII PR Ophthalmologie Tonometry](StructureDefinition-mii-pr-ophthalmol
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
 
-**MII EX Ophthalmologie Body position**: Sitting position (finding)
-
-**MII EX Ophthalmologie Palpation finding**: Normal tension on digital palpation
-
-**MII EX Ophthalmologie Pupil status**: Pupil normal (finding)
-
-**MII EX Ophthalmologie Ocular inspection finding**: Eye shows no signs of absent intraocular pressure on inspection
-
 **status**: Final
 
 **code**: Intraocular pressure of Eye
@@ -40,12 +32,15 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **method**: Goldmann applanation tonometry (procedure)
 
-### Components
+> **component****code**: Body position with respect to gravity**value**: Sitting position (finding)
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| - | **Extension** | **Code** | **Value[x]** |
-| * |  | Corrected intraocular pressure | 15 mmHg (Details: UCUM codemm[Hg] = 'mm[Hg]') |
+> **component****code**: Finding of digital palpation of intraocular pressure**value**: Normal tension on digital palpation
+
+> **component****code**: Pupil status**value**: Pupil normal (finding)
+
+> **component****code**: Ocular inspection finding regarding intraocular pressure**value**: Eye shows no signs of absent intraocular pressure on inspection
+
+> **component****MII EX Ophthalmologie IOP correction method**: Corneal-compensated intraocular pressure (IOPcc)**code**: Corrected intraocular pressure**value**: 15 mmHg (Details: UCUM codemm[Hg] = 'mm[Hg]')
 
 
 
@@ -63,46 +58,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "display" : "test health data"
     }]
   },
-  "extension" : [{
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-body-position",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "33586001",
-        "display" : "Sitting position (finding)"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-palpation-finding",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
-        "code" : "palpation-normal",
-        "display" : "Normal tension on digital palpation"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-pupil-status",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "301950001",
-        "display" : "Pupil normal (finding)"
-      }]
-    }
-  },
-  {
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
-        "code" : "inspection-no-low-pressure-signs",
-        "display" : "Eye shows no signs of absent intraocular pressure on inspection"
-      }]
-    }
-  }],
   "status" : "final",
   "code" : {
     "coding" : [{
@@ -139,6 +94,70 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
     }]
   },
   "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "8361-8",
+        "display" : "Body position with respect to gravity"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "33586001",
+        "display" : "Sitting position (finding)"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "palpation-finding",
+        "display" : "Finding of digital palpation of intraocular pressure"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "palpation-normal",
+        "display" : "Normal tension on digital palpation"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "pupil-status",
+        "display" : "Pupil status"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "301950001",
+        "display" : "Pupil normal (finding)"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "ocular-inspection-finding",
+        "display" : "Ocular inspection finding regarding intraocular pressure"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "inspection-no-low-pressure-signs",
+        "display" : "Eye shows no signs of absent intraocular pressure on inspection"
+      }]
+    }
+  },
+  {
     "extension" : [{
       "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method",
       "valueCodeableConcept" : {

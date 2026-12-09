@@ -43,7 +43,7 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Ophthalmologie_Provisional_Local_Concepts](CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md), [MII_EX_Ophthalmologie_Body_Position](StructureDefinition-mii-ex-ophthalmologie-body-position.md)... Show 25 more, [MII_EX_Ophthalmologie_Eccentric_Fixation](StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.md), [MII_EX_Ophthalmologie_IOP_Correction_Method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md), [MII_EX_Ophthalmologie_Ocular_Inspection_Finding](StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.md), [MII_EX_Ophthalmologie_Optotype](StructureDefinition-mii-ex-ophthalmologie-optotype.md), [MII_EX_Ophthalmologie_Palpation_Finding](StructureDefinition-mii-ex-ophthalmologie-palpation-finding.md), [MII_EX_Ophthalmologie_Pupil_Status](StructureDefinition-mii-ex-ophthalmologie-pupil-status.md), [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_EX_Ophthalmologie_Test_Distance](StructureDefinition-mii-ex-ophthalmologie-test-distance.md), [MII_IG_Ophthalmologie](index.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_IOP_Correction_Method_Local](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md), [MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md), [MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md) and [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Ophthalmologie_Provisional_Local_Concepts](CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md), [MII_EX_Ophthalmologie_IOP_Correction_Method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)... Show 18 more, [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_IG_Ophthalmologie](index.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_IOP_Correction_Method_Local](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md), [MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md), [MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md) and [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
@@ -53,12 +53,12 @@ This publication includes IP covered under the following statements.
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* [LOINC](http://terminology.hl7.org/6.2.0/CodeSystem-v3-loinc.html): [MII_EX_Ophthalmologie_Optotype](StructureDefinition-mii-ex-ophthalmologie-optotype.md), [MII_EX_Ophthalmologie_Test_Distance](StructureDefinition-mii-ex-ophthalmologie-test-distance.md)... Show 7 more, [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [LOINC](http://terminology.hl7.org/6.2.0/CodeSystem-v3-loinc.html): [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)... Show 5 more, [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Ophthalmologie_Body_Position](StructureDefinition-mii-ex-ophthalmologie-body-position.md), [MII_EX_Ophthalmologie_Eccentric_Fixation](StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.md)... Show 18 more, [MII_EX_Ophthalmologie_Optotype](StructureDefinition-mii-ex-ophthalmologie-optotype.md), [MII_EX_Ophthalmologie_Pupil_Status](StructureDefinition-mii-ex-ophthalmologie-pupil-status.md), [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md)... Show 14 more, [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
@@ -1318,38 +1318,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-body-position.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-body-position"
-      },
-      "name" : "MII EX Ophthalmologie Body position",
-      "description" : "Body position of the patient during an ophthalmological examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation"
-      },
-      "name" : "MII EX Ophthalmologie Eccentric fixation",
-      "description" : "Presence status of eccentric fixation during a visual acuity examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.html"
       }],
       "reference" : {
@@ -1366,93 +1334,13 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-ocular-inspection-finding"
-      },
-      "name" : "MII EX Ophthalmologie Ocular inspection finding",
-      "description" : "Ocular inspection finding regarding signs of absent intraocular pressure.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-optotype.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-optotype"
-      },
-      "name" : "MII EX Ophthalmologie Optotype",
-      "description" : "Optotype or visual acuity chart used during a visual acuity examination.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-palpation-finding.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-palpation-finding"
-      },
-      "name" : "MII EX Ophthalmologie Palpation finding",
-      "description" : "Finding of intraocular pressure assessment by digital palpation.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-pupil-status.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-pupil-status"
-      },
-      "name" : "MII EX Ophthalmologie Pupil status",
-      "description" : "Contextual information on pupil status during ophthalmological measurements.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-refraction-correction.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/mii-ex-ophthalmologie-refraction-correction"
       },
       "name" : "MII EX Ophthalmologie Refraction correction",
-      "description" : "Repeatable complex extension containing the correction type, refraction values and pinhole use.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-ex-ophthalmologie-test-distance.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-ex-ophthalmologie-test-distance"
-      },
-      "name" : "MII EX Ophthalmologie Test distance",
-      "description" : "Either an exact distance as a Quantity or the category near, intermediate or far as a CodeableConcept.",
+      "description" : "Complex extension containing refraction values and pinhole use for a refraction correction component.",
       "exampleBoolean" : false
     },
     {

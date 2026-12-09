@@ -22,15 +22,8 @@ These define constraints on FHIR data types for systems conforming to this imple
 
 | | |
 | :--- | :--- |
-| [ MII EX Ophthalmologie Body position  ](StructureDefinition-mii-ex-ophthalmologie-body-position.md) | Body position of the patient during an ophthalmological examination. |
-| [ MII EX Ophthalmologie Eccentric fixation  ](StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.md) | Presence status of eccentric fixation during a visual acuity examination. |
 | [ MII EX Ophthalmologie IOP correction method  ](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md) | Method used to correct the measured intraocular pressure. |
-| [ MII EX Ophthalmologie Ocular inspection finding  ](StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.md) | Ocular inspection finding regarding signs of absent intraocular pressure. |
-| [ MII EX Ophthalmologie Optotype  ](StructureDefinition-mii-ex-ophthalmologie-optotype.md) | Optotype or visual acuity chart used during a visual acuity examination. |
-| [ MII EX Ophthalmologie Palpation finding  ](StructureDefinition-mii-ex-ophthalmologie-palpation-finding.md) | Finding of intraocular pressure assessment by digital palpation. |
-| [ MII EX Ophthalmologie Pupil status  ](StructureDefinition-mii-ex-ophthalmologie-pupil-status.md) | Contextual information on pupil status during ophthalmological measurements. |
-| [ MII EX Ophthalmologie Refraction correction  ](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md) | Repeatable complex extension containing the correction type, refraction values and pinhole use. |
-| [ MII EX Ophthalmologie Test distance  ](StructureDefinition-mii-ex-ophthalmologie-test-distance.md) | Either an exact distance as a Quantity or the category near, intermediate or far as a CodeableConcept. |
+| [ MII EX Ophthalmologie Refraction correction  ](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md) | Complex extension containing refraction values and pinhole use for a refraction correction component. |
 
 ### Terminology: Value Sets 
 

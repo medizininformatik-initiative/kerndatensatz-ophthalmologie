@@ -16,8 +16,6 @@ Profile: [MII PR Ophthalmologie Visual acuity](StructureDefinition-mii-pr-ophtha
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
 
-**MII EX Ophthalmologie Eccentric fixation**: Absent (qualifier value)
-
 **status**: Final
 
 **code**: Visual acuity (observable entity)
@@ -31,6 +29,13 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 **value**: Sees hand movements (finding)
 
 **bodySite**: Structure of left eye proper (body structure)
+
+### Components
+
+| | | |
+| :--- | :--- | :--- |
+| - | **Code** | **Value[x]** |
+| * | Eccentric fixation | Absent (qualifier value) |
 
 
 
@@ -48,16 +53,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "display" : "test health data"
     }]
   },
-  "extension" : [{
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://snomed.info/sct",
-        "code" : "2667000",
-        "display" : "Absent (qualifier value)"
-      }]
-    }
-  }],
   "status" : "final",
   "code" : {
     "coding" : [{
@@ -86,7 +81,23 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "code" : "1290031003",
       "display" : "Structure of left eye proper (body structure)"
     }]
-  }
+  },
+  "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "eccentric-fixation",
+        "display" : "Eccentric fixation"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "2667000",
+        "display" : "Absent (qualifier value)"
+      }]
+    }
+  }]
 }
 
 ```
