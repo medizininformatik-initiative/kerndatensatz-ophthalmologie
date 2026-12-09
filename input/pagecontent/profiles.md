@@ -1,16 +1,18 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Split from the former combined profiles-and-extensions.md per the TF-KDS-agreed
-     menu structure (one page per artifact type); naming convention from the
-     meta wiki page "Namenskonventionen für FHIR-Ressourcen in der MII".
-     German mirror: input/translations/de/pagecontent/profiles.md. -->
-This page lists the FHIR profiles of the **Ophthalmologie** module. As a
-starting point the template ships one minimal example profile,
-[Example Patient](StructureDefinition-example-patient.html) — replace it with
-your module's profiles (naming convention `MII_PR_<Module>_<Name>`, see the
-[`docs/recipes/add-a-profile.md`](https://github.com/medizininformatik-initiative/kerndatensatz-ophthalmologie/blob/main/docs/recipes/add-a-profile.md) in this repository, and the MII naming
-conventions). The module's extensions are listed on the
-[Extensions](extensions.html) page.
+<!-- German mirror: input/translations/de/pagecontent/profiles.md. -->
 
-> [TODO: Describe your module's profiles and how they relate to each other. The
-> IG Publisher generates the technical detail pages automatically.]
-{: .ig-highlight .ig-highlight-grey}
+This page lists the FHIR profiles of the **Ophthalmology** module.
+
+### Visual Acuity
+
+The [Visual Acuity profile](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html)
+represents quantitative and qualitative assessments of visual acuity.
+
+### Tonometry
+
+The [Tonometry profile](StructureDefinition-mii-pr-ophthalmologie-tonometry.html)
+represents measurements of intraocular pressure.
+
+The module's extensions are listed on the [Extensions](extensions.html)
+page. Corresponding example instances are available on the
+[Examples](examples.html) page.

@@ -1,11 +1,17 @@
 <!-- markdownlint-disable MD041 -->
-Diese Seite führt die Beispielinstanzen des Moduls **Ophthalmologie** auf. Die
-Vorlage enthält das synthetische Beispiel
-[Max Mustermann-Testpatient](Patient-ExamplePatientInstance.html).
+<!-- Deutsche Übersetzung von input/pagecontent/examples.md. -->
+
+Diese Seite führt die Beispielinstanzen des Moduls **Ophthalmologie** auf.
+
+### Visus
+
+- [Quantitative Visusbestimmung](Observation-mii-exa-ophthalmologie-visual-acuity.html)
+- [Qualitative Visusbestimmung](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.html)
+
+### Tonometrie
+
+- [Messung des Augeninnendrucks](Observation-mii-exa-ophthalmologie-tonometry.html)
 
 {:.bg-warning}
-**Nur synthetische Daten** — niemals echte oder realistisch wirkende
-Patientendaten in Beispielen verwenden.
-
-> [TODO: Ergänzen Sie aussagekräftige Beispielinstanzen zu Ihren Profilen.]
-{: .ig-highlight .ig-highlight-grey}
+**Nur synthetische Daten** — alle Beispielinstanzen enthalten ausschließlich
+synthetische Daten.

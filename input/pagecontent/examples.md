@@ -1,13 +1,16 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Source: kerndatensatz-basis input/pagecontent/examples.md.
-     German mirror: input/translations/de/pagecontent/examples.md. -->
-This page lists the example instances of the **Ophthalmologie** module. The
-template ships the synthetic example
-[Max Mustermann-Testpatient](Patient-ExamplePatientInstance.html).
+<!-- German mirror: input/translations/de/pagecontent/examples.md. -->
+
+This page lists the example instances of the **Ophthalmology** module.
+
+### Visual Acuity
+
+- [Quantitative visual acuity](Observation-mii-exa-ophthalmologie-visual-acuity.html)
+- [Qualitative visual acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.html)
+
+### Tonometry
+
+- [Intraocular pressure measurement](Observation-mii-exa-ophthalmologie-tonometry.html)
 
 {:.bg-warning}
-**Synthetic data only** — never use real or realistic-looking patient data in
-examples.
-
-> [TODO: Add meaningful example instances for your profiles.]
-{: .ig-highlight .ig-highlight-grey}
+**Synthetic data only** — all example instances contain synthetic data.

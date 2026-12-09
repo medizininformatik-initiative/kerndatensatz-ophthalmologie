@@ -364,10 +364,11 @@ pages:
   translationinfo.md:
     title: Translation Information
 
-  # DEMONSTRATION page shipped with the scaffold — delete this entry, the page
-  # and its German mirror once you have taken what you need from it.
-  rendering-artifacts.md:
-    title: Rendering Artifacts (demo)
+resources:
+  Parameters/mii-param-ophthalmologie-manifest:
+    name: Expansion Parameters Manifest
+    description: Defines the pinned terminology versions used for reproducible ValueSet expansions.
+    exampleBoolean: false
 
 #
 #

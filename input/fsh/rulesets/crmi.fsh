@@ -169,6 +169,7 @@ RuleSet: CRMIArtifactUsageCapabilityStatement
 
 RuleSet: CRMIShareableCodeSystem
 * ^meta.profile[+] = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem"
+* ^experimental = false
 
 RuleSet: CRMIPublishableCodeSystem
 * ^meta.profile[+] = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"
@@ -187,6 +188,7 @@ RuleSet: CRMIKnowledgeCapabilitiesCodeSystemPublishable
 
 RuleSet: CRMIShareableValueSet
 * ^meta.profile[+] = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"
+* ^experimental = false
 
 RuleSet: CRMIPublishableValueSet
 * ^meta.profile[+] = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"
