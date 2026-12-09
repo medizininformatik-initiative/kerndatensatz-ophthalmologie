@@ -1,0 +1,1320 @@
+{
+  "resourceType" : "Bundle",
+  "id" : "b8f6df4e-2c15-4a09-a592-04ac290a3983",
+  "meta" : {
+    "lastUpdated" : "2026-12-09T14:59:19.394+00:00"
+  },
+  "type" : "collection",
+  "entry" : [{
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\">iop-cc</a></td><td>Corneal-compensated intraocular pressure (IOPcc)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-cc&quot;, &quot;display&quot;: &quot;Corneal-compensated intraocular pressure (IOPcc)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-cc&quot;&gt;&lt;display value=&quot;Corneal-compensated intraocular pressure (IOPcc)&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\">iop-biomechanical</a></td><td>Biomechanically corrected intraocular pressure (bIOP)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-biomechanical&quot;, &quot;display&quot;: &quot;Biomechanically corrected intraocular pressure (bIOP)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-biomechanical&quot;&gt;&lt;display value=&quot;Biomechanically corrected intraocular pressure (bIOP)&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\">iop-cct-corrected</a></td><td>Intraocular pressure corrected for central corneal thickness</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-cct-corrected&quot;, &quot;display&quot;: &quot;Intraocular pressure corrected for central corneal thickness&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-cct-corrected&quot;&gt;&lt;display value=&quot;Intraocular pressure corrected for central corneal thickness&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_IOP_Correction_Method_Local",
+      "title" : "MII VS Ophthalmologie IOP correction method [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Korrekturmethode für Augeninnendruck [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:d21f507d-c9ba-41c7-bc94-c3bbebcaf915",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-cc",
+          "display" : "Corneal-compensated intraocular pressure (IOPcc)"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-biomechanical",
+          "display" : "Biomechanically corrected intraocular pressure (bIOP)"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-cct-corrected",
+          "display" : "Intraocular pressure corrected for central corneal thickness"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\">iop-cc</a></td><td>Corneal-compensated intraocular pressure (IOPcc)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-cc&quot;, &quot;display&quot;: &quot;Corneal-compensated intraocular pressure (IOPcc)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-cc&quot;&gt;&lt;display value=&quot;Corneal-compensated intraocular pressure (IOPcc)&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\">iop-biomechanical</a></td><td>Biomechanically corrected intraocular pressure (bIOP)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-biomechanical&quot;, &quot;display&quot;: &quot;Biomechanically corrected intraocular pressure (bIOP)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-biomechanical&quot;&gt;&lt;display value=&quot;Biomechanically corrected intraocular pressure (bIOP)&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\">iop-cct-corrected</a></td><td>Intraocular pressure corrected for central corneal thickness</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-cct-corrected&quot;, &quot;display&quot;: &quot;Intraocular pressure corrected for central corneal thickness&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-cct-corrected&quot;&gt;&lt;display value=&quot;Intraocular pressure corrected for central corneal thickness&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_IOP_Correction_Method_Local",
+      "title" : "MII VS Ophthalmologie IOP correction method [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Korrekturmethode für Augeninnendruck [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:d21f507d-c9ba-41c7-bc94-c3bbebcaf915",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-cc",
+          "display" : "Corneal-compensated intraocular pressure (IOPcc)"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-biomechanical",
+          "display" : "Biomechanically corrected intraocular pressure (bIOP)"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-cct-corrected",
+          "display" : "Intraocular pressure corrected for central corneal thickness"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\">iop-cc</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-cc&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-cc&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\">iop-biomechanical</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-biomechanical&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-biomechanical&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\">iop-cct-corrected</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;iop-cct-corrected&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;iop-cct-corrected&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_IOP_Correction_Method_Local",
+      "title" : "MII VS Ophthalmologie IOP correction method [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Korrekturmethode für Augeninnendruck [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:54d5d049-f8ad-4c2a-ad79-37d3911d7ca6",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-cc"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-biomechanical"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "iop-cct-corrected"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\">palpation-untensioned</a></td><td>Not tonized on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-untensioned&quot;, &quot;display&quot;: &quot;Not tonized on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-untensioned&quot;&gt;&lt;display value=&quot;Not tonized on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\">palpation-softer-than-normal</a></td><td>Softer than normal on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-softer-than-normal&quot;, &quot;display&quot;: &quot;Softer than normal on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-softer-than-normal&quot;&gt;&lt;display value=&quot;Softer than normal on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\">palpation-normal</a></td><td>Normal tension on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-normal&quot;, &quot;display&quot;: &quot;Normal tension on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-normal&quot;&gt;&lt;display value=&quot;Normal tension on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\">palpation-harder-than-normal</a></td><td>Harder than normal on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-harder-than-normal&quot;, &quot;display&quot;: &quot;Harder than normal on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-harder-than-normal&quot;&gt;&lt;display value=&quot;Harder than normal on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\">palpation-very-hard</a></td><td>Very hard eye on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-very-hard&quot;, &quot;display&quot;: &quot;Very hard eye on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-very-hard&quot;&gt;&lt;display value=&quot;Very hard eye on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local",
+      "title" : "MII VS Ophthalmologie IOP palpation finding [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Palpationsbefund des Augeninnendrucks [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:264fd78b-9d22-4219-8045-b2041739031c",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-untensioned",
+          "display" : "Not tonized on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-softer-than-normal",
+          "display" : "Softer than normal on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-normal",
+          "display" : "Normal tension on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-harder-than-normal",
+          "display" : "Harder than normal on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-very-hard",
+          "display" : "Very hard eye on digital palpation"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\">palpation-untensioned</a></td><td>Not tonized on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-untensioned&quot;, &quot;display&quot;: &quot;Not tonized on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-untensioned&quot;&gt;&lt;display value=&quot;Not tonized on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\">palpation-softer-than-normal</a></td><td>Softer than normal on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-softer-than-normal&quot;, &quot;display&quot;: &quot;Softer than normal on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-softer-than-normal&quot;&gt;&lt;display value=&quot;Softer than normal on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\">palpation-normal</a></td><td>Normal tension on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-normal&quot;, &quot;display&quot;: &quot;Normal tension on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-normal&quot;&gt;&lt;display value=&quot;Normal tension on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\">palpation-harder-than-normal</a></td><td>Harder than normal on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-harder-than-normal&quot;, &quot;display&quot;: &quot;Harder than normal on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-harder-than-normal&quot;&gt;&lt;display value=&quot;Harder than normal on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\">palpation-very-hard</a></td><td>Very hard eye on digital palpation</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-very-hard&quot;, &quot;display&quot;: &quot;Very hard eye on digital palpation&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-very-hard&quot;&gt;&lt;display value=&quot;Very hard eye on digital palpation&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local",
+      "title" : "MII VS Ophthalmologie IOP palpation finding [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Palpationsbefund des Augeninnendrucks [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:264fd78b-9d22-4219-8045-b2041739031c",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-untensioned",
+          "display" : "Not tonized on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-softer-than-normal",
+          "display" : "Softer than normal on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-normal",
+          "display" : "Normal tension on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-harder-than-normal",
+          "display" : "Harder than normal on digital palpation"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-very-hard",
+          "display" : "Very hard eye on digital palpation"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\">palpation-untensioned</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-untensioned&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-untensioned&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\">palpation-softer-than-normal</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-softer-than-normal&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-softer-than-normal&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\">palpation-normal</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-normal&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-normal&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\">palpation-harder-than-normal</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-harder-than-normal&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-harder-than-normal&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\">palpation-very-hard</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;palpation-very-hard&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;palpation-very-hard&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local",
+      "title" : "MII VS Ophthalmologie IOP palpation finding [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Palpationsbefund des Augeninnendrucks [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:881904ee-1833-46bf-b597-db88dd8edc64",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-untensioned"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-softer-than-normal"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-normal"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-harder-than-normal"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "palpation-very-hard"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\">inspection-low-pressure-signs</a></td><td>Eye shows signs of absent intraocular pressure on inspection</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-low-pressure-signs&quot;, &quot;display&quot;: &quot;Eye shows signs of absent intraocular pressure on inspection&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-low-pressure-signs&quot;&gt;&lt;display value=&quot;Eye shows signs of absent intraocular pressure on inspection&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\">inspection-no-low-pressure-signs</a></td><td>Eye shows no signs of absent intraocular pressure on inspection</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-no-low-pressure-signs&quot;, &quot;display&quot;: &quot;Eye shows no signs of absent intraocular pressure on inspection&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-no-low-pressure-signs&quot;&gt;&lt;display value=&quot;Eye shows no signs of absent intraocular pressure on inspection&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\">inspection-uncertain</a></td><td>Uncertain ocular inspection finding regarding absent intraocular pressure</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-uncertain&quot;, &quot;display&quot;: &quot;Uncertain ocular inspection finding regarding absent intraocular pressure&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-uncertain&quot;&gt;&lt;display value=&quot;Uncertain ocular inspection finding regarding absent intraocular pressure&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local",
+      "title" : "MII VS Ophthalmologie Ocular inspection finding [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Inspektionsbefund des Auges [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:79c91995-0634-4c47-8980-33a746cb2a51",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-low-pressure-signs",
+          "display" : "Eye shows signs of absent intraocular pressure on inspection"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-no-low-pressure-signs",
+          "display" : "Eye shows no signs of absent intraocular pressure on inspection"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-uncertain",
+          "display" : "Uncertain ocular inspection finding regarding absent intraocular pressure"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\">inspection-low-pressure-signs</a></td><td>Eye shows signs of absent intraocular pressure on inspection</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-low-pressure-signs&quot;, &quot;display&quot;: &quot;Eye shows signs of absent intraocular pressure on inspection&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-low-pressure-signs&quot;&gt;&lt;display value=&quot;Eye shows signs of absent intraocular pressure on inspection&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\">inspection-no-low-pressure-signs</a></td><td>Eye shows no signs of absent intraocular pressure on inspection</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-no-low-pressure-signs&quot;, &quot;display&quot;: &quot;Eye shows no signs of absent intraocular pressure on inspection&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-no-low-pressure-signs&quot;&gt;&lt;display value=&quot;Eye shows no signs of absent intraocular pressure on inspection&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\">inspection-uncertain</a></td><td>Uncertain ocular inspection finding regarding absent intraocular pressure</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-uncertain&quot;, &quot;display&quot;: &quot;Uncertain ocular inspection finding regarding absent intraocular pressure&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-uncertain&quot;&gt;&lt;display value=&quot;Uncertain ocular inspection finding regarding absent intraocular pressure&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local",
+      "title" : "MII VS Ophthalmologie Ocular inspection finding [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Inspektionsbefund des Auges [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:79c91995-0634-4c47-8980-33a746cb2a51",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-low-pressure-signs",
+          "display" : "Eye shows signs of absent intraocular pressure on inspection"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-no-low-pressure-signs",
+          "display" : "Eye shows no signs of absent intraocular pressure on inspection"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-uncertain",
+          "display" : "Uncertain ocular inspection finding regarding absent intraocular pressure"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html\">codesystem MII CS Ophthalmologie Provisional local concepts v2028.0.0-alpha.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\">inspection-low-pressure-signs</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-low-pressure-signs&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-low-pressure-signs&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\">inspection-no-low-pressure-signs</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-no-low-pressure-signs&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-no-low-pressure-signs&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\"> </a><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\">inspection-uncertain</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;, &quot;version&quot;: &quot;2028.0.0-alpha.1&quot;, &quot;code&quot;: &quot;inspection-uncertain&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts&quot;&gt;&lt;version value=&quot;2028.0.0-alpha.1&quot;&gt;&lt;code value=&quot;inspection-uncertain&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local",
+      "title" : "MII VS Ophthalmologie Ocular inspection finding [Local]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Inspektionsbefund des Auges [Lokal]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:058257b1-e56e-47e3-ac24-0ff5756d2e78",
+        "timestamp" : "2026-12-09T15:02:32+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-low-pressure-signs"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-no-low-pressure-signs"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+          "code" : "inspection-uncertain"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on Loinc v2.83<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://loinc.org|2.83\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://loinc.org-LA32578-9\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA32578-9/\">LA32578-9</a></td><td>Near</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA32578-9&quot;, &quot;display&quot;: &quot;Near&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA32578-9&quot;&gt;&lt;display value=&quot;Near&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-http://loinc.org-LA16550-8\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA16550-8/\">LA16550-8</a></td><td>Intermediate</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA16550-8&quot;, &quot;display&quot;: &quot;Intermediate&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA16550-8&quot;&gt;&lt;display value=&quot;Intermediate&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-http://loinc.org-LA32577-1\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA32577-1/\">LA32577-1</a></td><td>Far</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA32577-1&quot;, &quot;display&quot;: &quot;Far&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA32577-1&quot;&gt;&lt;display value=&quot;Far&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_Test_Distance_Category_LOINC",
+      "title" : "MII VS Ophthalmologie Test distance category [LOINC]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Prüfdistanz-Kategorie [LOINC]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:a650353e-1655-44d1-a7c1-322c72e0a66b",
+        "timestamp" : "2026-12-09T15:02:35+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-valueset",
+          "valueUri" : "null"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://loinc.org|2.83"
+        },
+        {
+          "name" : "version",
+          "valueUri" : "http://loinc.org|2.83"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "http://loinc.org",
+          "code" : "LA32578-9",
+          "display" : "Near"
+        },
+        {
+          "system" : "http://loinc.org",
+          "code" : "LA16550-8",
+          "display" : "Intermediate"
+        },
+        {
+          "system" : "http://loinc.org",
+          "code" : "LA32577-1",
+          "display" : "Far"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on Loinc v2.83<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://loinc.org|2.83\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://loinc.org-LA32578-9\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA32578-9/\">LA32578-9</a></td><td>Near</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA32578-9&quot;, &quot;display&quot;: &quot;Near&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA32578-9&quot;&gt;&lt;display value=&quot;Near&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-http://loinc.org-LA16550-8\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA16550-8/\">LA16550-8</a></td><td>Intermediate</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA16550-8&quot;, &quot;display&quot;: &quot;Intermediate&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA16550-8&quot;&gt;&lt;display value=&quot;Intermediate&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-http://loinc.org-LA32577-1\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA32577-1/\">LA32577-1</a></td><td>Far</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA32577-1&quot;, &quot;display&quot;: &quot;Far&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA32577-1&quot;&gt;&lt;display value=&quot;Far&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_Test_Distance_Category_LOINC",
+      "title" : "MII VS Ophthalmologie Test distance category [LOINC]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Prüfdistanz-Kategorie [LOINC]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:a650353e-1655-44d1-a7c1-322c72e0a66b",
+        "timestamp" : "2026-12-09T15:02:35+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-valueset",
+          "valueUri" : "null"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://loinc.org|2.83"
+        },
+        {
+          "name" : "version",
+          "valueUri" : "http://loinc.org|2.83"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "http://loinc.org",
+          "code" : "LA32578-9",
+          "display" : "Near"
+        },
+        {
+          "system" : "http://loinc.org",
+          "code" : "LA16550-8",
+          "display" : "Intermediate"
+        },
+        {
+          "system" : "http://loinc.org",
+          "code" : "LA32577-1",
+          "display" : "Far"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2028.0.0-alpha.1"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on Loinc v2.83<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://loinc.org|2.83\" title=\"Click to Copy URL\" class=\"btn-copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://loinc.org-LA32578-9\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA32578-9/\">LA32578-9</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA32578-9&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA32578-9&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-http://loinc.org-LA16550-8\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA16550-8/\">LA16550-8</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA16550-8&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA16550-8&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr><tr><td><a name=\"x-http://loinc.org-LA32577-1\"> </a><code>http://loinc.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://loinc.org/LA32577-1/\">LA32577-1</a></td><td/><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://loinc.org&quot;, &quot;version&quot;: &quot;2.83&quot;, &quot;code&quot;: &quot;LA32577-1&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://loinc.org&quot;&gt;&lt;version value=&quot;2.83&quot;&gt;&lt;code value=&quot;LA32577-1&quot;&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc",
+      "version" : "2028.0.0-alpha.1",
+      "name" : "MII_VS_Ophthalmologie_Test_Distance_Category_LOINC",
+      "title" : "MII VS Ophthalmologie Test distance category [LOINC]",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Ophthalmologie Prüfdistanz-Kategorie [LOINC]"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-09T14:59:19+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:24f52a25-5afe-4d37-9a94-2af259516df7",
+        "timestamp" : "2026-12-09T15:02:36+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-valueset",
+          "valueUri" : "null"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://loinc.org|2.83"
+        },
+        {
+          "name" : "version",
+          "valueUri" : "http://loinc.org|2.83"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts|2028.0.0-alpha.1"
+        }],
+        "contains" : [{
+          "system" : "http://loinc.org",
+          "code" : "LA32578-9"
+        },
+        {
+          "system" : "http://loinc.org",
+          "code" : "LA16550-8"
+        },
+        {
+          "system" : "http://loinc.org",
+          "code" : "LA32577-1"
+        }]
+      }
+    }
+  }]
+}

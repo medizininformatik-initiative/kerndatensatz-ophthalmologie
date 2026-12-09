@@ -1,0 +1,18 @@
+{
+  "codeSystems" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+    "version" : "2028.0.0-alpha.1",
+    "status" : "draft",
+    "name" : "MII_CS_Ophthalmologie_Provisional_Local_Concepts",
+    "title" : "MII CS Ophthalmologie Provisional local concepts",
+    "description" : "Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests.",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.html" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.html" : "MII VS Ophthalmologie IOP palpation finding [Local]",
+    "ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.html" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
+    "ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.html" : "MII VS Ophthalmologie IOP correction method [Local]",
+    "ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.html" : "MII VS Ophthalmologie Ocular inspection finding [Local]",
+    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]"
+  }]
+}

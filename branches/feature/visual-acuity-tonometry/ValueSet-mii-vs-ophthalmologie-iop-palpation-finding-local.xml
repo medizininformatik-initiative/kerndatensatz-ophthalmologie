@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="mii-vs-ophthalmologie-iop-palpation-finding-local"/>
+  <meta>
+    <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+      <valueCode value="CC-BY-4.0"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+      <extension url="packageId">
+        <valueId value="de.medizininformatikinitiative.kerndatensatz.ophthalmologie"/>
+      </extension>
+      <extension url="version">
+        <valueString value="2028.0.0-alpha.1"/>
+      </extension>
+      <extension url="uri">
+        <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"/>
+      </extension>
+    </extension>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-iop-palpation-finding-local</b></p><a name="mii-vs-ophthalmologie-iop-palpation-finding-local"> </a><a name="hcmii-vs-ophthalmologie-iop-palpation-finding-local"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><ul><li>Include these codes as defined in <a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html"><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2028.0.0-alpha.1</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned">palpation-untensioned</a></td><td>Not tonized on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal">palpation-softer-than-normal</a></td><td>Softer than normal on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal">palpation-normal</a></td><td>Normal tension on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal">palpation-harder-than-normal</a></td><td>Harder than normal on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard">palpation-very-hard</a></td><td>Very hard eye on digital palpation</td></tr></table></li></ul></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-iop-palpation-finding-local</b></p><a name="de-mii-vs-ophthalmologie-iop-palpation-finding-local"> </a><a name="de-hcmii-vs-ophthalmologie-iop-palpation-finding-local"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><ul><li>Include these codes as defined in <a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html"><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2028.0.0-alpha.1</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned">palpation-untensioned</a></td><td>Not tonized on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal">palpation-softer-than-normal</a></td><td>Softer than normal on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal">palpation-normal</a></td><td>Normal tension on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal">palpation-harder-than-normal</a></td><td>Harder than normal on digital palpation</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard">palpation-very-hard</a></td><td>Very hard eye on digital palpation</td></tr></table></li></ul></div></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <url value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local"/>
+  <version value="2028.0.0-alpha.1"/>
+  <name value="MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local"/>
+  <title value="MII VS Ophthalmologie IOP palpation finding [Local]">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="MII VS Ophthalmologie Palpationsbefund des Augeninnendrucks [Lokal]"/>
+      </extension>
+    </extension>
+  </title>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-09T14:59:19+00:00"/>
+  <publisher value="NUM-DIZ">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de"/>
+      </extension>
+      <extension url="content">
+        <valueString value="NUM-DIZ"/>
+      </extension>
+    </extension>
+  </publisher>
+  <contact>
+    <name value="NUM-DIZ"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.netzwerk-universitaetsmedizin.de"/>
+    </telecom>
+  </contact>
+  <description value="Five categories from the information model; provisional local codes are used because no specific SNOMED CT concepts for the palpation findings have been confirmed.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang">
+        <valueCode value="de-DE"/>
+      </extension>
+      <extension url="content">
+        <valueString value="Fünf Abstufungen aus dem Informationsmodell; vorläufig lokale Codes, da keine spezifischen SNOMED-Konzepte für den Palpationsbefund bestätigt sind."/>
+      </extension>
+    </extension>
+  </description>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"/>
+      <concept>
+        <code value="palpation-untensioned"/>
+        <display value="Not tonized on digital palpation"/>
+      </concept>
+      <concept>
+        <code value="palpation-softer-than-normal"/>
+        <display value="Softer than normal on digital palpation"/>
+      </concept>
+      <concept>
+        <code value="palpation-normal"/>
+        <display value="Normal tension on digital palpation"/>
+      </concept>
+      <concept>
+        <code value="palpation-harder-than-normal"/>
+        <display value="Harder than normal on digital palpation"/>
+      </concept>
+      <concept>
+        <code value="palpation-very-hard"/>
+        <display value="Very hard eye on digital palpation"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

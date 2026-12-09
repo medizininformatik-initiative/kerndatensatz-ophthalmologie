@@ -1,0 +1,55 @@
+{
+  "resourceType" : "Observation",
+  "id" : "mii-exa-ophthalmologie-qualitative-visual-acuity",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-visual-acuity|2028.0.0-alpha.1"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-ophthalmologie-qualitative-visual-acuity</b></p><a name=\"mii-exa-ophthalmologie-qualitative-visual-acuity\"> </a><a name=\"hcmii-exa-ophthalmologie-qualitative-visual-acuity\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html\">MII PR Ophthalmologie Visual acuity</a> version: 2028.0.0-alpha.1</p><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>MII EX Ophthalmologie Eccentric fixation</b>: <span title=\"Codes:{http://snomed.info/sct 2667000}\">Absent (qualifier value)</span></p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 363983007}\">Visual acuity (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-ophthalmologie-patient.html\">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-11-24 12:20:00+0100</p><p><b>performer</b>: <a href=\"Practitioner-mii-exa-ophthalmologie-practitioner.html\">Practitioner</a></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 260295004}\">Sees hand movements (finding)</span></p><p><b>bodySite</b>: <span title=\"Codes:{http://snomed.info/sct 1290031003}\">Structure of left eye proper (body structure)</span></p></div><div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-ophthalmologie-qualitative-visual-acuity</b></p><a name=\"de-mii-exa-ophthalmologie-qualitative-visual-acuity\"> </a><a name=\"de-hcmii-exa-ophthalmologie-qualitative-visual-acuity\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html\">MII PR Ophthalmologie Visual acuity</a> version: 2028.0.0-alpha.1</p><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>MII EX Ophthalmologie Eccentric fixation</b>: <span title=\"Codes:{http://snomed.info/sct 2667000}\">Absent (qualifier value)</span></p><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 363983007}\">Visual acuity (observable entity)</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-ophthalmologie-patient.html\">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-11-24 12:20:00+0100</p><p><b>performer</b>: <a href=\"Practitioner-mii-exa-ophthalmologie-practitioner.html\">Practitioner</a></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 260295004}\">Sees hand movements (finding)</span></p><p><b>bodySite</b>: <span title=\"Codes:{http://snomed.info/sct 1290031003}\">Structure of left eye proper (body structure)</span></p></div></div>"
+  },
+  "extension" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-eccentric-fixation",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "2667000",
+        "display" : "Absent (qualifier value)"
+      }]
+    }
+  }],
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "363983007",
+      "display" : "Visual acuity (observable entity)"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/mii-exa-ophthalmologie-patient"
+  },
+  "effectiveDateTime" : "2026-11-24T12:20:00+01:00",
+  "performer" : [{
+    "reference" : "Practitioner/mii-exa-ophthalmologie-practitioner"
+  }],
+  "valueCodeableConcept" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "260295004",
+      "display" : "Sees hand movements (finding)"
+    }]
+  },
+  "bodySite" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "1290031003",
+      "display" : "Structure of left eye proper (body structure)"
+    }]
+  }
+}

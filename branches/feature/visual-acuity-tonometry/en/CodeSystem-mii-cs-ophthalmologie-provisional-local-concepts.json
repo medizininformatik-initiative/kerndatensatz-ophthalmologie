@@ -1,0 +1,145 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "mii-cs-ophthalmologie-provisional-local-concepts",
+  "meta" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+      "valueCode" : "CC-BY-4.0"
+    },
+    {
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2028.0.0-alpha.1"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem mii-cs-ophthalmologie-provisional-local-concepts</b></p><a name=\"mii-cs-ophthalmologie-provisional-local-concepts\"> </a><a name=\"hcmii-cs-ophthalmologie-provisional-local-concepts\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html\">CRMI Shareable CodeSystem</a></p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">iop-cc<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-iop-cc\"> </a></td><td>Corneal-compensated intraocular pressure (IOPcc)</td></tr><tr><td style=\"white-space:nowrap\">iop-biomechanical<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-iop-biomechanical\"> </a></td><td>Biomechanically corrected intraocular pressure (bIOP)</td></tr><tr><td style=\"white-space:nowrap\">iop-cct-corrected<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-iop-cct-corrected\"> </a></td><td>Intraocular pressure corrected for central corneal thickness</td></tr><tr><td style=\"white-space:nowrap\">iop-corrected<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-iop-corrected\"> </a></td><td>Corrected intraocular pressure</td></tr><tr><td style=\"white-space:nowrap\">palpation-untensioned<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-palpation-untensioned\"> </a></td><td>Not tonized on digital palpation</td></tr><tr><td style=\"white-space:nowrap\">palpation-softer-than-normal<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-palpation-softer-than-normal\"> </a></td><td>Softer than normal on digital palpation</td></tr><tr><td style=\"white-space:nowrap\">palpation-normal<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-palpation-normal\"> </a></td><td>Normal tension on digital palpation</td></tr><tr><td style=\"white-space:nowrap\">palpation-harder-than-normal<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-palpation-harder-than-normal\"> </a></td><td>Harder than normal on digital palpation</td></tr><tr><td style=\"white-space:nowrap\">palpation-very-hard<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-palpation-very-hard\"> </a></td><td>Very hard eye on digital palpation</td></tr><tr><td style=\"white-space:nowrap\">inspection-low-pressure-signs<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-inspection-low-pressure-signs\"> </a></td><td>Eye shows signs of absent intraocular pressure on inspection</td></tr><tr><td style=\"white-space:nowrap\">inspection-no-low-pressure-signs<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-inspection-no-low-pressure-signs\"> </a></td><td>Eye shows no signs of absent intraocular pressure on inspection</td></tr><tr><td style=\"white-space:nowrap\">inspection-uncertain<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-inspection-uncertain\"> </a></td><td>Uncertain ocular inspection finding regarding absent intraocular pressure</td></tr><tr><td style=\"white-space:nowrap\">drug-mydriasis<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-drug-mydriasis\"> </a></td><td>Medically induced mydriasis</td></tr><tr><td style=\"white-space:nowrap\">drug-miosis<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-drug-miosis\"> </a></td><td>Medically induced miosis</td></tr><tr><td style=\"white-space:nowrap\">optotype-landolt-c<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-optotype-landolt-c\"> </a></td><td>Landolt C optotype</td></tr><tr><td style=\"white-space:nowrap\">optotype-lea<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-optotype-lea\"> </a></td><td>LEA optotype test</td></tr><tr><td style=\"white-space:nowrap\">hard-contact-lenses<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-hard-contact-lenses\"> </a></td><td>Hard contact lenses</td></tr><tr><td style=\"white-space:nowrap\">soft-contact-lenses<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-soft-contact-lenses\"> </a></td><td>Soft contact lenses</td></tr><tr><td style=\"white-space:nowrap\">autorefraction<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-autorefraction\"> </a></td><td>Autorefraction (refraction assessment method)</td></tr><tr><td style=\"white-space:nowrap\">retinoscopy<a name=\"mii-cs-ophthalmologie-provisional-local-concepts-retinoscopy\"> </a></td><td>Retinoscopy (refraction assessment method)</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_CS_Ophthalmologie_Provisional_Local_Concepts",
+  "title" : "MII CS Ophthalmologie Provisional local concepts",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-09T14:59:19+00:00",
+  "publisher" : "NUM-DIZ",
+  "contact" : [{
+    "name" : "NUM-DIZ",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.netzwerk-universitaetsmedizin.de"
+    }]
+  }],
+  "description" : "Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 20,
+  "concept" : [{
+    "code" : "iop-cc",
+    "display" : "Corneal-compensated intraocular pressure (IOPcc)"
+  },
+  {
+    "code" : "iop-biomechanical",
+    "display" : "Biomechanically corrected intraocular pressure (bIOP)"
+  },
+  {
+    "code" : "iop-cct-corrected",
+    "display" : "Intraocular pressure corrected for central corneal thickness"
+  },
+  {
+    "code" : "iop-corrected",
+    "display" : "Corrected intraocular pressure"
+  },
+  {
+    "code" : "palpation-untensioned",
+    "display" : "Not tonized on digital palpation"
+  },
+  {
+    "code" : "palpation-softer-than-normal",
+    "display" : "Softer than normal on digital palpation"
+  },
+  {
+    "code" : "palpation-normal",
+    "display" : "Normal tension on digital palpation"
+  },
+  {
+    "code" : "palpation-harder-than-normal",
+    "display" : "Harder than normal on digital palpation"
+  },
+  {
+    "code" : "palpation-very-hard",
+    "display" : "Very hard eye on digital palpation"
+  },
+  {
+    "code" : "inspection-low-pressure-signs",
+    "display" : "Eye shows signs of absent intraocular pressure on inspection"
+  },
+  {
+    "code" : "inspection-no-low-pressure-signs",
+    "display" : "Eye shows no signs of absent intraocular pressure on inspection"
+  },
+  {
+    "code" : "inspection-uncertain",
+    "display" : "Uncertain ocular inspection finding regarding absent intraocular pressure"
+  },
+  {
+    "code" : "drug-mydriasis",
+    "display" : "Medically induced mydriasis"
+  },
+  {
+    "code" : "drug-miosis",
+    "display" : "Medically induced miosis"
+  },
+  {
+    "code" : "optotype-landolt-c",
+    "display" : "Landolt C optotype"
+  },
+  {
+    "code" : "optotype-lea",
+    "display" : "LEA optotype test"
+  },
+  {
+    "code" : "hard-contact-lenses",
+    "display" : "Hard contact lenses"
+  },
+  {
+    "code" : "soft-contact-lenses",
+    "display" : "Soft contact lenses"
+  },
+  {
+    "code" : "autorefraction",
+    "display" : "Autorefraction (refraction assessment method)"
+  },
+  {
+    "code" : "retinoscopy",
+    "display" : "Retinoscopy (refraction assessment method)"
+  }]
+}

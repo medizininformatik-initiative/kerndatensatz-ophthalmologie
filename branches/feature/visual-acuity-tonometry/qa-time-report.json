@@ -1,0 +1,1898 @@
+{
+  "date" : "Wed, 09 Dec, 2026 14:59:19 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-ophthalmologie.json",
+    "size" : 24278,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 100,
+      "length" : 261
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 11
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 101,
+      "length" : 222
+    },
+    {
+      "activity" : "validate",
+      "start" : 149,
+      "length" : 14305
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 20
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 246
+    },
+    {
+      "activity" : "generate2",
+      "start" : 183,
+      "length" : 327
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.json",
+    "size" : 5032,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 10
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 102,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 112,
+      "length" : 3024
+    },
+    {
+      "activity" : "validate",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 34
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 150
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.json",
+    "size" : 1700,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 102,
+      "length" : 63
+    },
+    {
+      "activity" : "validate",
+      "start" : 163,
+      "length" : 2421
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 43
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-ophthalmologie-tonometry.json",
+    "size" : 4341,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 102,
+      "length" : 1022
+    },
+    {
+      "activity" : "validate",
+      "start" : 166,
+      "length" : 3037
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 36
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-ophthalmologie-visual-acuity.json",
+    "size" : 2744,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 103,
+      "length" : 966
+    },
+    {
+      "activity" : "validate",
+      "start" : 169,
+      "length" : 4704
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 284
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-mii-exa-ophthalmologie-patient.json",
+    "size" : 284,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 104,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-mii-exa-ophthalmologie-practitioner.json",
+    "size" : 294,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 104,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-body-position.json",
+    "size" : 3849,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 104,
+      "length" : 923
+    },
+    {
+      "activity" : "validate",
+      "start" : 136,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 136,
+      "length" : 5316
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 52
+    },
+    {
+      "activity" : "generate2",
+      "start" : 184,
+      "length" : 857
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1224
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 200,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.json",
+    "size" : 3913,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 141,
+      "length" : 673
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 185,
+      "length" : 302
+    },
+    {
+      "activity" : "generate2",
+      "start" : 198,
+      "length" : 62
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.json",
+    "size" : 3889,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 142,
+      "length" : 660
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 64
+    },
+    {
+      "activity" : "generate2",
+      "start" : 185,
+      "length" : 268
+    },
+    {
+      "activity" : "generate2",
+      "start" : 198,
+      "length" : 37
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.json",
+    "size" : 3959,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 11
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 142,
+      "length" : 659
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 174,
+      "length" : 77
+    },
+    {
+      "activity" : "generate2",
+      "start" : 186,
+      "length" : 252
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-optotype.json",
+    "size" : 3849,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 143,
+      "length" : 665
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 175,
+      "length" : 63
+    },
+    {
+      "activity" : "generate2",
+      "start" : 186,
+      "length" : 241
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 29
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-palpation-finding.json",
+    "size" : 3863,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 144,
+      "length" : 669
+    },
+    {
+      "activity" : "generate1",
+      "start" : 175,
+      "length" : 93
+    },
+    {
+      "activity" : "generate2",
+      "start" : 186,
+      "length" : 234
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 25
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-pupil-status.json",
+    "size" : 3852,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 100,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 16
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 144,
+      "length" : 657
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 175,
+      "length" : 76
+    },
+    {
+      "activity" : "generate2",
+      "start" : 186,
+      "length" : 232
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-refraction-correction.json",
+    "size" : 7988,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 100,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 40
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 41
+    },
+    {
+      "activity" : "validate",
+      "start" : 145,
+      "length" : 850
+    },
+    {
+      "activity" : "generate1",
+      "start" : 175,
+      "length" : 197
+    },
+    {
+      "activity" : "generate2",
+      "start" : 187,
+      "length" : 428
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 88
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 8
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-ex-ophthalmologie-test-distance.json",
+    "size" : 4505,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 100,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 18
+    },
+    {
+      "activity" : "validate",
+      "start" : 146,
+      "length" : 658
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 175,
+      "length" : 309
+    },
+    {
+      "activity" : "generate2",
+      "start" : 187,
+      "length" : 249
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 29
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-ophthalmologie-tonometry.json",
+    "size" : 10175,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 100,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 70
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 65
+    },
+    {
+      "activity" : "validate",
+      "start" : 146,
+      "length" : 1334
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 175,
+      "length" : 376
+    },
+    {
+      "activity" : "generate2",
+      "start" : 187,
+      "length" : 2579
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 224
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 18
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-ophthalmologie-visual-acuity.json",
+    "size" : 8008,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 100,
+      "length" : 10
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 100,
+      "length" : 54
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 43
+    },
+    {
+      "activity" : "validate",
+      "start" : 148,
+      "length" : 1217
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 163,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 173,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 388
+    },
+    {
+      "activity" : "generate2",
+      "start" : 190,
+      "length" : 1546
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 122
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 12
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 262,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-body-position-snomedct.json",
+    "size" : 3799,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 105,
+      "length" : 1036
+    },
+    {
+      "activity" : "validate",
+      "start" : 115,
+      "length" : 1647
+    },
+    {
+      "activity" : "validate",
+      "start" : 149,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 46
+    },
+    {
+      "activity" : "generate2",
+      "start" : 191,
+      "length" : 616
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.json",
+    "size" : 3499,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 106,
+      "length" : 492
+    },
+    {
+      "activity" : "validate",
+      "start" : 116,
+      "length" : 1614
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 192,
+      "length" : 95
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.json",
+    "size" : 3352,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 106,
+      "length" : 491
+    },
+    {
+      "activity" : "validate",
+      "start" : 118,
+      "length" : 667
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 192,
+      "length" : 208
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.json",
+    "size" : 3473,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 107,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 119,
+      "length" : 680
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 192,
+      "length" : 110
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.json",
+    "size" : 3684,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 107,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 119,
+      "length" : 671
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 192,
+      "length" : 87
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.json",
+    "size" : 3371,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 107,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 120,
+      "length" : 680
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 90
+    },
+    {
+      "activity" : "generate2",
+      "start" : 192,
+      "length" : 155
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.json",
+    "size" : 5293,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 8
+    },
+    {
+      "activity" : "load",
+      "start" : 100,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 107,
+      "length" : 956
+    },
+    {
+      "activity" : "validate",
+      "start" : 121,
+      "length" : 2595
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 111
+    },
+    {
+      "activity" : "generate2",
+      "start" : 193,
+      "length" : 1046
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.json",
+    "size" : 3449,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 108,
+      "length" : 493
+    },
+    {
+      "activity" : "validate",
+      "start" : 123,
+      "length" : 1588
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 194,
+      "length" : 538
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.json",
+    "size" : 3471,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 108,
+      "length" : 489
+    },
+    {
+      "activity" : "validate",
+      "start" : 125,
+      "length" : 1621
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 110
+    },
+    {
+      "activity" : "generate2",
+      "start" : 194,
+      "length" : 559
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 262,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.json",
+    "size" : 3922,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 469
+    },
+    {
+      "activity" : "validate",
+      "start" : 127,
+      "length" : 1644
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 13
+    },
+    {
+      "activity" : "generate2",
+      "start" : 195,
+      "length" : 530
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.json",
+    "size" : 4465,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 6
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 954
+    },
+    {
+      "activity" : "validate",
+      "start" : 128,
+      "length" : 2647
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 176,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 195,
+      "length" : 85
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.json",
+    "size" : 4235,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 110,
+      "length" : 473
+    },
+    {
+      "activity" : "validate",
+      "start" : 131,
+      "length" : 1598
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 177,
+      "length" : 102
+    },
+    {
+      "activity" : "generate2",
+      "start" : 195,
+      "length" : 550
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.json",
+    "size" : 3079,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 111,
+      "length" : 474
+    },
+    {
+      "activity" : "validate",
+      "start" : 132,
+      "length" : 1619
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 177,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 196,
+      "length" : 656
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 248,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.json",
+    "size" : 4634,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 99,
+      "length" : 5
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 111,
+      "length" : 484
+    },
+    {
+      "activity" : "validate",
+      "start" : 134,
+      "length" : 1630
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 177,
+      "length" : 93
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 63
+    },
+    {
+      "activity" : "generate2",
+      "start" : 199,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "input/resources/Parameters-expansion-manifest.json",
+    "size" : 519,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 99,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 17
+    },
+    {
+      "activity" : "translate",
+      "start" : 174,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 177,
+      "length" : 24
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 519
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 5938,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 3583
+  },
+  {
+    "name" : "/input/pagecontent/search-parameters.md",
+    "size" : 1406,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/value-sets.md",
+    "size" : 1408
+  },
+  {
+    "name" : "/input/pagecontent/uml-diagrams.md",
+    "size" : 497,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-ophthalmologie.md",
+    "size" : 3504,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 4518
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 4831,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/metadata.md",
+    "size" : 21885,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/code-systems.md",
+    "size" : 1808,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 986,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/researcher-guidance.md",
+    "size" : 1305,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 4887
+  },
+  {
+    "name" : "/input/pagecontent/security-and-privacy.md",
+    "size" : 4331,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/operations.md",
+    "size" : 1338,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/extensions.md",
+    "size" : 1453
+  },
+  {
+    "name" : "/input/pagecontent/profiles.md",
+    "size" : 666,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/implementer-guidance.md",
+    "size" : 457
+  },
+  {
+    "name" : "/input/pagecontent/examples.md",
+    "size" : 576,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 3291,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/logical-models.md",
+    "size" : 432
+  },
+  {
+    "name" : "/input/pagecontent/capability-statements.md",
+    "size" : 486,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 1651
+  },
+  {
+    "name" : "/input/intro-notes",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 174,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 197,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 25137
+  }]
+}

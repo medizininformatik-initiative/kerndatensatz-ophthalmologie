@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-ophthalmologie-visual-acuity"/>
+  <meta>
+    <profile value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-visual-acuity|2028.0.0-alpha.1"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-ophthalmologie-visual-acuity</b></p><a name="mii-exa-ophthalmologie-visual-acuity"> </a><a name="hcmii-exa-ophthalmologie-visual-acuity"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html">MII PR Ophthalmologie Visual acuity</a> version: 2028.0.0-alpha.1</p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>MII EX Ophthalmologie Test distance</b>: <span title="Codes:{http://loinc.org LA32577-1}">Far</span></p><p><b>MII EX Ophthalmologie Optotype</b>: <span title="Codes:{http://loinc.org LA25498-9}">Snellen</span></p><blockquote><p><b>MII EX Ophthalmologie Refraction correction</b></p><ul><li>correctionType: <span title="Codes:{http://snomed.info/sct 50121007}">Eyeglasses</span></li><li>pinholeUse: <span title="Codes:{http://snomed.info/sct 262009000}">Not used (qualifier value)</span></li></ul></blockquote><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 363983007}">Visual acuity (observable entity)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-ophthalmologie-patient.html">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-11-24 12:15:00+0100</p><p><b>performer</b>: <a href="Practitioner-mii-exa-ophthalmologie-practitioner.html">Practitioner</a></p><p><b>value</b>: 0.8 1<span style="background: LightGoldenRodYellow"> (Details: UCUM  code1 = '1')</span></p><p><b>bodySite</b>: <span title="Codes:{http://snomed.info/sct 1290032005}">Structure of right eye proper (body structure)</span></p></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-ophthalmologie-visual-acuity</b></p><a name="de-mii-exa-ophthalmologie-visual-acuity"> </a><a name="de-hcmii-exa-ophthalmologie-visual-acuity"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html">MII PR Ophthalmologie Visual acuity</a> version: 2028.0.0-alpha.1</p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>MII EX Ophthalmologie Test distance</b>: <span title="Codes:{http://loinc.org LA32577-1}">Far</span></p><p><b>MII EX Ophthalmologie Optotype</b>: <span title="Codes:{http://loinc.org LA25498-9}">Snellen</span></p><blockquote><p><b>MII EX Ophthalmologie Refraction correction</b></p><ul><li>correctionType: <span title="Codes:{http://snomed.info/sct 50121007}">Eyeglasses</span></li><li>pinholeUse: <span title="Codes:{http://snomed.info/sct 262009000}">Not used (qualifier value)</span></li></ul></blockquote><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 363983007}">Visual acuity (observable entity)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-ophthalmologie-patient.html">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-11-24 12:15:00+0100</p><p><b>performer</b>: <a href="Practitioner-mii-exa-ophthalmologie-practitioner.html">Practitioner</a></p><p><b>value</b>: 0.8 1<span style="background: LightGoldenRodYellow"> (Details: UCUM  code1 = '1')</span></p><p><b>bodySite</b>: <span title="Codes:{http://snomed.info/sct 1290032005}">Structure of right eye proper (body structure)</span></p></div></div>
+  </text>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-test-distance">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://loinc.org"/>
+        <code value="LA32577-1"/>
+        <display value="Far"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-optotype">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://loinc.org"/>
+        <code value="LA25498-9"/>
+        <display value="Snellen"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction">
+    <extension url="correctionType">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="50121007"/>
+          <display value="Eyeglasses"/>
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+    <extension url="pinholeUse">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="262009000"/>
+          <display value="Not used (qualifier value)"/>
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+  </extension>
+  <status value="final"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="363983007"/>
+      <display value="Visual acuity (observable entity)"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/mii-exa-ophthalmologie-patient"/>
+  </subject>
+  <effectiveDateTime value="2026-11-24T12:15:00+01:00"/>
+  <performer>
+    <reference value="Practitioner/mii-exa-ophthalmologie-practitioner"/>
+  </performer>
+  <valueQuantity>
+    <value value="0.8"/>
+    <unit value="1"/>
+    <system value="http://unitsofmeasure.org"/>
+    <code value="1"/>
+  </valueQuantity>
+  <bodySite>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="1290032005"/>
+      <display value="Structure of right eye proper (body structure)"/>
+    </coding>
+  </bodySite>
+</Observation>

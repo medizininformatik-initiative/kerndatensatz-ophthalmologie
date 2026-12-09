@@ -1,0 +1,146 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "mii-vs-ophthalmologie-tonometry-measurement-method-snomedct",
+  "meta" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+      "valueCode" : "CC-BY-4.0"
+    },
+    {
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2028.0.0-alpha.1"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-tonometry-measurement-method-snomedct</b></p><a name=\"mii-vs-ophthalmologie-tonometry-measurement-method-snomedct\"> </a><a name=\"hcmii-vs-ophthalmologie-tonometry-measurement-method-snomedct\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html\">CRMI Shareable ValueSet</a></p></div><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/389149000\">389149000</a></td><td>Schiotz tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/389150000\">389150000</a></td><td>Non-contact tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/389151001\">389151001</a></td><td>Perkins applanation tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/389152008\">389152008</a></td><td>Goldmann applanation tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286870002\">1286870002</a></td><td>Rebound tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286913008\">1286913008</a></td><td>Goldmann correlated tonometry using ocular response analyzer (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286917009\">1286917009</a></td><td>Tonometry by palpation (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286918004\">1286918004</a></td><td>Applanation tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286871003\">1286871003</a></td><td>Mackay-Marg tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286902005\">1286902005</a></td><td>Dynamic contour tonometry (procedure)</td></tr></table></li></ul></div><div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-tonometry-measurement-method-snomedct</b></p><a name=\"de-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct\"> </a><a name=\"de-hcmii-vs-ophthalmologie-tonometry-measurement-method-snomedct\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html\">CRMI Shareable ValueSet</a></p></div><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"http://snomed.info/id/389149000\">389149000</a></td><td>Schiotz tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/389150000\">389150000</a></td><td>Non-contact tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/389151001\">389151001</a></td><td>Perkins applanation tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/389152008\">389152008</a></td><td>Goldmann applanation tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286870002\">1286870002</a></td><td>Rebound tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286913008\">1286913008</a></td><td>Goldmann correlated tonometry using ocular response analyzer (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286917009\">1286917009</a></td><td>Tonometry by palpation (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286918004\">1286918004</a></td><td>Applanation tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286871003\">1286871003</a></td><td>Mackay-Marg tonometry (procedure)</td></tr><tr><td><a href=\"http://snomed.info/id/1286902005\">1286902005</a></td><td>Dynamic contour tonometry (procedure)</td></tr></table></li></ul></div></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-tonometry-measurement-method-snomedct",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT",
+  "title" : "MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]",
+  "_title" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "MII VS Ophthalmologie Messmethode der Tonometrie [SNOMED CT]"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-09T14:59:19+00:00",
+  "publisher" : "NUM-DIZ",
+  "_publisher" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de"
+      },
+      {
+        "url" : "content",
+        "valueString" : "NUM-DIZ"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
+  "contact" : [{
+    "name" : "NUM-DIZ",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.netzwerk-universitaetsmedizin.de"
+    }]
+  }],
+  "description" : "Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Aktualisierte Auswahl entsprechend dem Feedback vom 12.11.2026. Tonopen ist durch den Oberbegriff Applanationstonometrie abgedeckt; Goldmann-correlated ORA-Tonometrie ist nicht identisch mit IOPcc."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
+  "compose" : {
+    "include" : [{
+      "system" : "http://snomed.info/sct",
+      "concept" : [{
+        "code" : "389149000",
+        "display" : "Schiotz tonometry (procedure)"
+      },
+      {
+        "code" : "389150000",
+        "display" : "Non-contact tonometry (procedure)"
+      },
+      {
+        "code" : "389151001",
+        "display" : "Perkins applanation tonometry (procedure)"
+      },
+      {
+        "code" : "389152008",
+        "display" : "Goldmann applanation tonometry (procedure)"
+      },
+      {
+        "code" : "1286870002",
+        "display" : "Rebound tonometry (procedure)"
+      },
+      {
+        "code" : "1286913008",
+        "display" : "Goldmann correlated tonometry using ocular response analyzer (procedure)"
+      },
+      {
+        "code" : "1286917009",
+        "display" : "Tonometry by palpation (procedure)"
+      },
+      {
+        "code" : "1286918004",
+        "display" : "Applanation tonometry (procedure)"
+      },
+      {
+        "code" : "1286871003",
+        "display" : "Mackay-Marg tonometry (procedure)"
+      },
+      {
+        "code" : "1286902005",
+        "display" : "Dynamic contour tonometry (procedure)"
+      }]
+    }]
+  }
+}

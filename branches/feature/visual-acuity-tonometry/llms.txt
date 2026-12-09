@@ -1,0 +1,82 @@
+# de.medizininformatikinitiative.kerndatensatz.ophthalmologie#2028.0.0-alpha.1: MII Implementation Guide Ophthalmologie(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Examples](en/examples.md)
+* [Downloads](en/downloads.md)
+* [Guidance for Implementers](en/implementer-guidance.md)
+* [Operations](en/operations.md)
+* [Search Parameters](en/search-parameters.md)
+* [UML Diagrams](en/uml-diagrams.md)
+* [Extensions](en/extensions.md)
+* [Guidance](en/guidance.md)
+* [Value Sets](en/value-sets.md)
+* [Capability Statements](en/capability-statements.md)
+* [Code Systems](en/code-systems.md)
+* [Security and Privacy](en/security-and-privacy.md)
+* [Translation Information](en/translationinfo.md)
+* [Metadata Overview](en/metadata.md)
+* [Profiles](en/profiles.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Changelog](en/changes.md)
+* [](en/validate.md)
+* [Logical Models](en/logical-models.md)
+* [Versioning](en/version-history.md)
+* [Guidance for Researchers](en/researcher-guidance.md)
+
+## Resources
+
+### CodeSystems
+
+* [MII CS Ophthalmologie Provisional local concepts](en/CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md)
+
+### ValueSets
+
+* [MII VS Ophthalmologie Body position [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md)
+* [MII VS Ophthalmologie Eye laterality including binocular [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md)
+* [MII VS Ophthalmologie Eye laterality single eye [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md)
+* [MII VS Ophthalmologie IOP correction method [Local]](en/ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md)
+* [MII VS Ophthalmologie IOP palpation finding [Local]](en/ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md)
+* [MII VS Ophthalmologie Ocular inspection finding [Local]](en/ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md)
+* [MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]](en/ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md)
+* [MII VS Ophthalmologie Pinhole use [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md)
+* [MII VS Ophthalmologie Presence status [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md)
+* [MII VS Ophthalmologie Pupil status [SNOMED CT, Local]](en/ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md)
+* [MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]](en/ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md)
+* [MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]](en/ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md)
+* [MII VS Ophthalmologie Test distance category [LOINC]](en/ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md)
+* [MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
+
+### Resource Profiles
+
+* [MII PR Ophthalmologie Tonometry](en/StructureDefinition-mii-pr-ophthalmologie-tonometry.md)
+* [MII PR Ophthalmologie Visual acuity](en/StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)
+
+### Extensions
+
+* [MII EX Ophthalmologie Body position](en/StructureDefinition-mii-ex-ophthalmologie-body-position.md)
+* [MII EX Ophthalmologie Eccentric fixation](en/StructureDefinition-mii-ex-ophthalmologie-eccentric-fixation.md)
+* [MII EX Ophthalmologie IOP correction method](en/StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)
+* [MII EX Ophthalmologie Ocular inspection finding](en/StructureDefinition-mii-ex-ophthalmologie-ocular-inspection-finding.md)
+* [MII EX Ophthalmologie Optotype](en/StructureDefinition-mii-ex-ophthalmologie-optotype.md)
+* [MII EX Ophthalmologie Palpation finding](en/StructureDefinition-mii-ex-ophthalmologie-palpation-finding.md)
+* [MII EX Ophthalmologie Pupil status](en/StructureDefinition-mii-ex-ophthalmologie-pupil-status.md)
+* [MII EX Ophthalmologie Refraction correction](en/StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md)
+* [MII EX Ophthalmologie Test distance](en/StructureDefinition-mii-ex-ophthalmologie-test-distance.md)
+
+### ImplementationGuides
+
+* [MII Implementation Guide Ophthalmologie](en/ImplementationGuide-mii-ig-ophthalmologie.md)
+
+### Parameters
+
+* [mii-param-ophthalmologie-manifest](en/Parameters-mii-param-ophthalmologie-manifest.md)
+
+### Examples
+
+* [mii-exa-ophthalmologie-qualitative-visual-acuity (Observation)](en/Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md)
+* [mii-exa-ophthalmologie-tonometry (Observation)](en/Observation-mii-exa-ophthalmologie-tonometry.md)
+* [mii-exa-ophthalmologie-visual-acuity (Observation)](en/Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [mii-exa-ophthalmologie-patient (Patient)](en/Patient-mii-exa-ophthalmologie-patient.md)
+* [mii-exa-ophthalmologie-practitioner (Practitioner)](en/Practitioner-mii-exa-ophthalmologie-practitioner.md)
