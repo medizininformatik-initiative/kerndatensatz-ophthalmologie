@@ -21,9 +21,46 @@ Description: "Visual acuity examination with a quantitative value (Quantity or R
 * value[x] 1..1
 * value[x] only Quantity or CodeableConcept or Ratio
 * valueCodeableConcept from MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC (required)
-* extension contains
-    MII_EX_Ophthalmologie_Eccentric_Fixation named excentricFixation 0..1 and
-    MII_EX_Ophthalmologie_Test_Distance named testDistance 0..1 and
-    MII_EX_Ophthalmologie_Pupil_Status named pupilStatus 0..1 and
-    MII_EX_Ophthalmologie_Optotype named optotype 0..1 and
-    MII_EX_Ophthalmologie_Refraction_Correction named refractionCorrection 0..*
+* component ^slicing.discriminator[0].type = #value
+* component ^slicing.discriminator[0].path = "code"
+* component ^slicing.rules = #open
+* component contains
+    excentricFixation 0..1 and
+    testDistance 0..1 and
+    pupilStatus 0..1 and
+    optotype 0..1 and
+    refractionCorrection 0..*
+* component[excentricFixation].code = $MII-Ophthalmologie-Local#eccentric-fixation "Eccentric fixation"
+* component[excentricFixation].value[x] 1..1
+* component[excentricFixation].value[x] only CodeableConcept
+* component[excentricFixation].valueCodeableConcept from MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT (required)
+* component[excentricFixation] ^definition = "Presence status of eccentric fixation during a visual acuity examination."
+* insert Translation(component[excentricFixation] ^definition, de-DE, Angabe zum Vorhandensein einer exzentrischen Fixation während einer Sehschärfeuntersuchung.)
+* component[testDistance].code = $SCT#252124009
+* component[testDistance].value[x] 1..1
+* component[testDistance].value[x] only Quantity or CodeableConcept
+* component[testDistance].valueCodeableConcept from MII_VS_Ophthalmologie_Test_Distance_Category_LOINC (required)
+* component[testDistance] ^definition = "Either an exact distance as a Quantity or the category near, intermediate or far as a CodeableConcept."
+* insert Translation(component[testDistance] ^definition, de-DE, Entweder eine genaue Distanz als Quantity oder die Kategorie nah\, intermediär\, fern als CodeableConcept.)
+* component[pupilStatus].code = $MII-Ophthalmologie-Local#pupil-status "Pupil status"
+* component[pupilStatus].value[x] 1..1
+* component[pupilStatus].value[x] only CodeableConcept
+* component[pupilStatus].valueCodeableConcept from MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local (required)
+* component[pupilStatus] ^definition = "Contextual information on pupil status during ophthalmological measurements."
+* insert Translation(component[pupilStatus] ^definition, de-DE, Kontextangabe zum Pupillenstatus bei ophthalmologischen Messungen.)
+* component[optotype].code = $MII-Ophthalmologie-Local#optotype "Optotype"
+* component[optotype].value[x] 1..1
+* component[optotype].value[x] only CodeableConcept
+* component[optotype].valueCodeableConcept from MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local (required)
+* component[optotype] ^definition = "Optotype or visual acuity chart used during a visual acuity examination."
+* insert Translation(component[optotype] ^definition, de-DE, Verwendeter Optotyp oder verwendete Visustesttafel während einer Sehschärfeuntersuchung.)
+* component[refractionCorrection].code = $MII-Ophthalmologie-Local#refraction-correction "Refraction correction"
+* component[refractionCorrection].value[x] only CodeableConcept
+* component[refractionCorrection].valueCodeableConcept from MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local (required)
+* component[refractionCorrection].extension contains MII_EX_Ophthalmologie_Refraction_Correction named refractionCorrection 0..1
+* component[refractionCorrection] obeys mii-ophthalmologie-refraction-correction-content
+
+Invariant: mii-ophthalmologie-refraction-correction-content
+Description: "A refraction correction must contain a correction type or additional correction parameters."
+Severity: #error
+Expression: "value.exists() or extension.where(url = 'https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction').exists()"

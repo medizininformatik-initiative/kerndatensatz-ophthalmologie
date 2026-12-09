@@ -13,4 +13,5 @@ Description: "Qualitative visual acuity of hand-motion perception in the left ey
 * performer = Reference(MII_EXA_Ophthalmologie_Practitioner)
 * bodySite = $SCT#1290031003 "Structure of left eye proper (body structure)"
 * valueCodeableConcept = $SCT#260295004 "Sees hand movements (finding)"
-* extension[excentricFixation].valueCodeableConcept = $SCT#2667000 "Absent (qualifier value)"
+* component[excentricFixation].code = $MII-Ophthalmologie-Local#eccentric-fixation "Eccentric fixation"
+* component[excentricFixation].valueCodeableConcept = $SCT#2667000 "Absent (qualifier value)"

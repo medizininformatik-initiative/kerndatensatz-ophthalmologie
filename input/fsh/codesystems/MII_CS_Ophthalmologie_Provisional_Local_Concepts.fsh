@@ -36,3 +36,11 @@ Description: "Provisional codes for clinically required concepts without a confi
 * #soft-contact-lenses "Soft contact lenses"
 * #autorefraction "Autorefraction (refraction assessment method)"
 * #retinoscopy "Retinoscopy (refraction assessment method)"
+
+// Component codes (provisional identifiers, not additional answer values)
+* #eccentric-fixation "Eccentric fixation"
+* #pupil-status "Pupil status"
+* #optotype "Optotype"
+* #palpation-finding "Finding of digital palpation of intraocular pressure"
+* #ocular-inspection-finding "Ocular inspection finding regarding intraocular pressure"
+* #refraction-correction "Refraction correction"

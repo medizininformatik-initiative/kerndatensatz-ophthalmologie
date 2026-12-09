@@ -24,18 +24,42 @@ Description: "Intraocular pressure measurement with optional uncorrected and cor
 * valueQuantity.code = #mm[Hg] (exactly)
 * method from MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT (required)
 * device only Reference(Device)
-* extension contains
-    MII_EX_Ophthalmologie_Body_Position named bodyPosition 0..1 and
-    MII_EX_Ophthalmologie_Palpation_Finding named palpationFinding 0..1 and
-    MII_EX_Ophthalmologie_Pupil_Status named pupilStatus 0..1 and
-    MII_EX_Ophthalmologie_Ocular_Inspection_Finding named ocularInspectionFinding 0..1
 * component ^slicing.discriminator[0].type = #value
 * component ^slicing.discriminator[0].path = "code"
 * component ^slicing.rules = #open
-* component contains correctedIOP 0..1
+* component contains
+    correctedIOP 0..1 and
+    bodyPosition 0..1 and
+    palpationFinding 0..1 and
+    pupilStatus 0..1 and
+    ocularInspectionFinding 0..1
 * component[correctedIOP].code = $MII-Ophthalmologie-Local#iop-corrected "Corrected intraocular pressure"
 * component[correctedIOP].value[x] 1..1
 * component[correctedIOP].value[x] only Quantity
 * component[correctedIOP].valueQuantity.system = $UCUM (exactly)
 * component[correctedIOP].valueQuantity.code = #mm[Hg] (exactly)
 * component[correctedIOP].extension contains MII_EX_Ophthalmologie_IOP_Correction_Method named correctionMethod 0..1
+* component[bodyPosition].code = $LNC#8361-8 "Body position with respect to gravity"
+* component[bodyPosition].value[x] 1..1
+* component[bodyPosition].value[x] only CodeableConcept
+* component[bodyPosition].valueCodeableConcept from MII_VS_Ophthalmologie_Body_Position_SNOMEDCT (required)
+* component[bodyPosition] ^definition = "Body position of the patient during an ophthalmological examination."
+* insert Translation(component[bodyPosition] ^definition, de-DE, Körperposition des Patienten während einer ophthalmologischen Untersuchung.)
+* component[palpationFinding].code = $MII-Ophthalmologie-Local#palpation-finding "Finding of digital palpation of intraocular pressure"
+* component[palpationFinding].value[x] 1..1
+* component[palpationFinding].value[x] only CodeableConcept
+* component[palpationFinding].valueCodeableConcept from MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local (required)
+* component[palpationFinding] ^definition = "Finding of intraocular pressure assessment by digital palpation."
+* insert Translation(component[palpationFinding] ^definition, de-DE, Befund der Beurteilung des Augeninnendrucks durch digitale Palpation.)
+* component[pupilStatus].code = $MII-Ophthalmologie-Local#pupil-status "Pupil status"
+* component[pupilStatus].value[x] 1..1
+* component[pupilStatus].value[x] only CodeableConcept
+* component[pupilStatus].valueCodeableConcept from MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local (required)
+* component[pupilStatus] ^definition = "Contextual information on pupil status during ophthalmological measurements."
+* insert Translation(component[pupilStatus] ^definition, de-DE, Kontextangabe zum Pupillenstatus bei ophthalmologischen Messungen.)
+* component[ocularInspectionFinding].code = $MII-Ophthalmologie-Local#ocular-inspection-finding "Ocular inspection finding regarding intraocular pressure"
+* component[ocularInspectionFinding].value[x] 1..1
+* component[ocularInspectionFinding].value[x] only CodeableConcept
+* component[ocularInspectionFinding].valueCodeableConcept from MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local (required)
+* component[ocularInspectionFinding] ^definition = "Ocular inspection finding regarding signs of absent intraocular pressure."
+* insert Translation(component[ocularInspectionFinding] ^definition, de-DE, Inspektionsbefund des Auges hinsichtlich Anzeichen eines fehlenden Augeninnendrucks.)

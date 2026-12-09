@@ -16,7 +16,10 @@ Description: "Decimal visual acuity of 0.8 in the right eye with spectacle corre
 * valueQuantity.system = $UCUM
 * valueQuantity.code = #1
 * valueQuantity.unit = "1"
-* extension[testDistance].valueCodeableConcept = $LNC#LA32577-1 "Far"
-* extension[optotype].valueCodeableConcept = $LNC#LA25498-9 "Snellen"
-* extension[refractionCorrection][0].extension[correctionType].valueCodeableConcept = $SCT#50121007 "Eyeglasses"
-* extension[refractionCorrection][0].extension[pinholeUse].valueCodeableConcept = $SCT#262009000 "Not used (qualifier value)"
+* component[testDistance].code = $SCT#252124009
+* component[testDistance].valueCodeableConcept = $LNC#LA32577-1 "Far"
+* component[optotype].code = $MII-Ophthalmologie-Local#optotype "Optotype"
+* component[optotype].valueCodeableConcept = $LNC#LA25498-9 "Snellen"
+* component[refractionCorrection][0].code = $MII-Ophthalmologie-Local#refraction-correction "Refraction correction"
+* component[refractionCorrection][0].valueCodeableConcept = $SCT#50121007 "Eyeglasses"
+* component[refractionCorrection][0].extension[refractionCorrection].extension[pinholeUse].valueCodeableConcept = $SCT#262009000 "Not used (qualifier value)"
