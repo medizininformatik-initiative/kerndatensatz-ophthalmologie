@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_CS_Ophthalmologie_Provisional_Local_Concepts |
+| Draft as of 2026-12-10 | *Computable Name*:MII_CS_Ophthalmologie_Provisional_Local_Concepts |
 
  
-Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests. 
+Local codes for ophthalmological concepts and observation components. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -84,7 +84,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -106,7 +106,7 @@ This Code system is referenced in the definition of the following value sets:
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests.",
+  "description" : "Local codes for ophthalmological concepts and observation components.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -115,7 +115,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "content",
-        "valueString" : "Vorläufige Codes für fachlich benötigte Konzepte ohne bestätigtes exakt gleichbedeutendes SNOMED-CT-/LOINC-Konzept. Nach Terminologieanträgen zu ersetzen bzw. zu mappen."
+        "valueString" : "Lokale Codes für ophthalmologische Konzepte und Untersuchungskomponenten."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -129,7 +129,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 26,
+  "count" : 24,
   "concept" : [{
     "code" : "iop-cc",
     "display" : "Corneal-compensated intraocular pressure (IOPcc)"
@@ -201,14 +201,6 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "soft-contact-lenses",
     "display" : "Soft contact lenses"
-  },
-  {
-    "code" : "autorefraction",
-    "display" : "Autorefraction (refraction assessment method)"
-  },
-  {
-    "code" : "retinoscopy",
-    "display" : "Retinoscopy (refraction assessment method)"
   },
   {
     "code" : "eccentric-fixation",

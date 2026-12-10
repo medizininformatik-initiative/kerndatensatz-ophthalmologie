@@ -41,7 +41,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_IOP_Correction_Method_Local",
     "title" : "MII VS Ophthalmologie IOP correction method [Local]",
-    "description" : "No equivalent standard codes are currently available for the three generic correction types. Code 1286906008 is specific to the ocular response analyzer (ORA) and is therefore not included.",
+    "description" : "Methods used to calculate corrected intraocular pressure values.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"],
     "uses" : {
     },
@@ -53,7 +53,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local",
     "title" : "MII VS Ophthalmologie IOP palpation finding [Local]",
-    "description" : "Five categories from the information model; provisional local codes are used because no specific SNOMED CT concepts for the palpation findings have been confirmed.",
+    "description" : "Findings of intraocular pressure assessment by digital palpation.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"],
     "uses" : {
     },
@@ -77,7 +77,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local",
     "title" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
-    "description" : "Mixed SNOMED CT device and procedure codes and LOINC answer codes according to the visual acuity slide set. The codes represent different types of concepts and need to be harmonized during a subsequent IG review.",
+    "description" : "Optotypes and visual acuity charts used to assess visual acuity.",
     "systems" : ["http://loinc.org",
     "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
     "http://snomed.info/sct"],
@@ -115,7 +115,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local",
     "title" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
-    "description" : "Medically induced miosis and mydriasis are coded locally pending a SNOMED CT request; generic codes for constricted or dilated pupils are not equivalent.",
+    "description" : "Pupil status during ophthalmological examinations.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
     "http://snomed.info/sct"],
     "uses" : {
@@ -129,7 +129,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC",
     "title" : "MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]",
-    "description" : "Qualitative visual acuity including LOINC answer codes and SNOMED CT findings. LOINC LA codes are answer codes, not Observation.code codes.",
+    "description" : "Qualitative findings of visual acuity examinations.",
     "systems" : ["http://loinc.org", "http://snomed.info/sct"],
     "uses" : {
     },
@@ -141,7 +141,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local",
     "title" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]",
-    "description" : "Autorefraction and retinoscopy are procedures, not corrective aids; they are provisionally included as local codes to maintain compatibility with the information model.",
+    "description" : "Types of corrective aids used during visual acuity examinations.",
     "systems" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
     "http://snomed.info/sct"],
     "uses" : {
@@ -166,7 +166,7 @@
     "status" : "draft",
     "name" : "MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT",
     "title" : "MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]",
-    "description" : "Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc.",
+    "description" : "Methods used to assess intraocular pressure.",
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },

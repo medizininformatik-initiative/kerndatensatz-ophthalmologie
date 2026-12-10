@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-correction-method-local | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_VS_Ophthalmologie_IOP_Correction_Method_Local |
+| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_IOP_Correction_Method_Local |
 
  
-No equivalent standard codes are currently available for the three generic correction types. Code 1286906008 is specific to the ocular response analyzer (ORA) and is therefore not included. 
+Methods used to calculate corrected intraocular pressure values. 
 
  **References** 
 
@@ -85,7 +85,7 @@ No equivalent standard codes are currently available for the three generic corre
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -107,7 +107,7 @@ No equivalent standard codes are currently available for the three generic corre
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "No equivalent standard codes are currently available for the three generic correction types. Code 1286906008 is specific to the ocular response analyzer (ORA) and is therefore not included.",
+  "description" : "Methods used to calculate corrected intraocular pressure values.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -116,7 +116,7 @@ No equivalent standard codes are currently available for the three generic corre
       },
       {
         "url" : "content",
-        "valueString" : "Für die drei generischen Korrekturtypen liegen noch keine gleichbedeutenden Standardcodes vor. 1286906008 ist ORA-spezifisch und deshalb nicht enthalten."
+        "valueString" : "Methoden zur Berechnung korrigierter Augeninnendruckwerte."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

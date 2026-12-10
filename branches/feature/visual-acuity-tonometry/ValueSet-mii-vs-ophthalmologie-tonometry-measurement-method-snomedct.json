@@ -54,7 +54,7 @@
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -76,7 +76,7 @@
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc.",
+  "description" : "Methods used to assess intraocular pressure.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -85,7 +85,7 @@
       },
       {
         "url" : "content",
-        "valueString" : "Aktualisierte Auswahl entsprechend dem Feedback vom 12.11.2026. Tonopen ist durch den Oberbegriff Applanationstonometrie abgedeckt; Goldmann-correlated ORA-Tonometrie ist nicht identisch mit IOPcc."
+        "valueString" : "Methoden zur Bestimmung des Augeninnendrucks."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

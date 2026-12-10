@@ -21,7 +21,7 @@
   </meta>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local</b></p><a name="mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"> </a><a name="hcmii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href="http://loinc.org"><code>http://loinc.org</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="https://loinc.org/LA25497-1/">LA25497-1</a></td><td>Numbers</td></tr><tr><td><a href="https://loinc.org/LA25498-9/">LA25498-9</a></td><td>Snellen</td></tr><tr><td><a href="https://loinc.org/LA25495-5/">LA25495-5</a></td><td>Allen figure</td></tr></table></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/400911007">400911007</a></td><td>E test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/252982005">252982005</a></td><td>Kay picture test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/252977003">252977003</a></td><td>Cambridge crowded letter charts (physical object)</td></tr><tr><td><a href="http://snomed.info/id/252976007">252976007</a></td><td>Sonsken charts (physical object)</td></tr><tr><td><a href="http://snomed.info/id/252978008">252978008</a></td><td>Sheridan Gardiner test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/252884005">252884005</a></td><td>Stycar vision test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/285805006">285805006</a></td><td>Cardiff acuity cards (procedure)</td></tr><tr><td><a href="http://snomed.info/id/285803004">285803004</a></td><td>Teller acuity cards (physical object)</td></tr><tr><td><a href="http://snomed.info/id/285804005">285804005</a></td><td>Keeler acuity cards (physical object)</td></tr></table></li><li>Include these codes as defined in <a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html"><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2028.0.0-alpha.1</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-optotype-landolt-c">optotype-landolt-c</a></td><td>Landolt C optotype</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-optotype-lea">optotype-lea</a></td><td>LEA optotype test</td></tr></table></li></ul></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local</b></p><a name="mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"> </a><a name="hcmii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href="http://loinc.org"><code>http://loinc.org</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="https://loinc.org/LA25497-1/">LA25497-1</a></td><td>Numbers</td></tr><tr><td><a href="https://loinc.org/LA25498-9/">LA25498-9</a></td><td>Snellen</td></tr><tr><td><a href="https://loinc.org/LA25495-5/">LA25495-5</a></td><td>Allen figure</td></tr></table></li><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/400911007">400911007</a></td><td>E test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/252982005">252982005</a></td><td>Kay picture test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/252977003">252977003</a></td><td>Cambridge crowded letter charts (physical object)</td></tr><tr><td><a href="http://snomed.info/id/252978008">252978008</a></td><td>Sheridan Gardiner test (procedure)</td></tr><tr><td><a href="http://snomed.info/id/252884005">252884005</a></td><td>Stycar vision test (procedure)</td></tr></table></li><li>Include these codes as defined in <a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html"><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2028.0.0-alpha.1</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-optotype-landolt-c">optotype-landolt-c</a></td><td>Landolt C optotype</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-optotype-lea">optotype-lea</a></td><td>LEA optotype test</td></tr></table></li></ul></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
     <valueCoding>
@@ -36,7 +36,7 @@
   <title value="MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]"/>
   <status value="draft"/>
   <experimental value="false"/>
-  <date value="2026-12-09T15:23:14+00:00"/>
+  <date value="2026-12-10T13:09:05+00:00"/>
   <publisher value="NUM-DIZ"/>
   <contact>
     <name value="NUM-DIZ"/>
@@ -45,7 +45,7 @@
       <value value="https://www.netzwerk-universitaetsmedizin.de"/>
     </telecom>
   </contact>
-  <description value="Mixed SNOMED CT device and procedure codes and LOINC answer codes according to the visual acuity slide set. The codes represent different types of concepts and need to be harmonized during a subsequent IG review."/>
+  <description value="Optotypes and visual acuity charts used to assess visual acuity."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -85,28 +85,12 @@
         <display value="Cambridge crowded letter charts (physical object)"/>
       </concept>
       <concept>
-        <code value="252976007"/>
-        <display value="Sonsken charts (physical object)"/>
-      </concept>
-      <concept>
         <code value="252978008"/>
         <display value="Sheridan Gardiner test (procedure)"/>
       </concept>
       <concept>
         <code value="252884005"/>
         <display value="Stycar vision test (procedure)"/>
-      </concept>
-      <concept>
-        <code value="285805006"/>
-        <display value="Cardiff acuity cards (procedure)"/>
-      </concept>
-      <concept>
-        <code value="285803004"/>
-        <display value="Teller acuity cards (physical object)"/>
-      </concept>
-      <concept>
-        <code value="285804005"/>
-        <display value="Keeler acuity cards (physical object)"/>
       </concept>
     </include>
     <include>

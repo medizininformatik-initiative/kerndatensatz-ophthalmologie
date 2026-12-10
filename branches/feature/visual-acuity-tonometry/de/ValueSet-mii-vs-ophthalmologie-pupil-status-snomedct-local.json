@@ -42,7 +42,7 @@
   "title" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "contact" : [{
     "name" : "NUM-DIZ",
@@ -51,7 +51,7 @@
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Medically induced miosis and mydriasis are coded locally pending a SNOMED CT request; generic codes for constricted or dilated pupils are not equivalent.",
+  "description" : "Pupil status during ophthalmological examinations.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_PR_Ophthalmologie_Tonometry |
+| Draft as of 2026-12-10 | *Computable Name*:MII_PR_Ophthalmologie_Tonometry |
 
  
 Intraocular pressure measurement with optional uncorrected and corrected intraocular pressure values. The correction method is documented in the corrected pressure component. 
@@ -85,7 +85,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

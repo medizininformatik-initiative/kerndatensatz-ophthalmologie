@@ -9,11 +9,11 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-refraction-correction-type-snomedct-local | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local |
+| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local |
 | **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
  
-Autorefraction and retinoscopy are procedures, not corrective aids; they are provisionally included as local codes to maintain compatibility with the information model. 
+Types of corrective aids used during visual acuity examinations. 
 
  **References** 
 
@@ -88,7 +88,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -110,7 +110,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Autorefraction and retinoscopy are procedures, not corrective aids; they are provisionally included as local codes to maintain compatibility with the information model.",
+  "description" : "Types of corrective aids used during visual acuity examinations.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -119,7 +119,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       },
       {
         "url" : "content",
-        "valueString" : "Autorefraktion und Skiaskopie sind Verfahren, keine Korrekturhilfsmittel; vorläufig modellkompatibel als lokale Codes enthalten."
+        "valueString" : "Arten von Korrekturhilfsmitteln bei Sehschärfeuntersuchungen."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -138,10 +138,6 @@ No Expansion for this valueset (Unsupported Code System Version)
       "concept" : [{
         "code" : "50121007",
         "display" : "Eyeglasses"
-      },
-      {
-        "code" : "257492003",
-        "display" : "Pinhole occluder (physical object)"
       }]
     },
     {
@@ -153,14 +149,6 @@ No Expansion for this valueset (Unsupported Code System Version)
       {
         "code" : "soft-contact-lenses",
         "display" : "Soft contact lenses"
-      },
-      {
-        "code" : "autorefraction",
-        "display" : "Autorefraction (refraction assessment method)"
-      },
-      {
-        "code" : "retinoscopy",
-        "display" : "Retinoscopy (refraction assessment method)"
       }]
     }]
   }

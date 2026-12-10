@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local |
+| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local |
 
  
 Ocular inspection findings regarding signs of absent intraocular pressure. 
@@ -85,7 +85,7 @@ Ocular inspection findings regarding signs of absent intraocular pressure.
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

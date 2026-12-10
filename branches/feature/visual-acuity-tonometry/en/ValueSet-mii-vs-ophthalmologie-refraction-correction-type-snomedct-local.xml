@@ -21,7 +21,7 @@
   </meta>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-refraction-correction-type-snomedct-local</b></p><a name="mii-vs-ophthalmologie-refraction-correction-type-snomedct-local"> </a><a name="hcmii-vs-ophthalmologie-refraction-correction-type-snomedct-local"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/50121007">50121007</a></td><td>Eyeglasses</td></tr><tr><td><a href="http://snomed.info/id/257492003">257492003</a></td><td>Pinhole occluder (physical object)</td></tr></table></li><li>Include these codes as defined in <a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html"><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2028.0.0-alpha.1</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-hard-contact-lenses">hard-contact-lenses</a></td><td>Hard contact lenses</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-soft-contact-lenses">soft-contact-lenses</a></td><td>Soft contact lenses</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-autorefraction">autorefraction</a></td><td>Autorefraction (refraction assessment method)</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-retinoscopy">retinoscopy</a></td><td>Retinoscopy (refraction assessment method)</td></tr></table></li></ul></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-refraction-correction-type-snomedct-local</b></p><a name="mii-vs-ophthalmologie-refraction-correction-type-snomedct-local"> </a><a name="hcmii-vs-ophthalmologie-refraction-correction-type-snomedct-local"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/50121007">50121007</a></td><td>Eyeglasses</td></tr></table></li><li>Include these codes as defined in <a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html"><code>https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;2028.0.0-alpha.1</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-hard-contact-lenses">hard-contact-lenses</a></td><td>Hard contact lenses</td></tr><tr><td><a href="CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.html#mii-cs-ophthalmologie-provisional-local-concepts-soft-contact-lenses">soft-contact-lenses</a></td><td>Soft contact lenses</td></tr></table></li></ul></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
     <valueCoding>
@@ -36,7 +36,7 @@
   <title value="MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]"/>
   <status value="draft"/>
   <experimental value="false"/>
-  <date value="2026-12-09T15:23:14+00:00"/>
+  <date value="2026-12-10T13:09:05+00:00"/>
   <publisher value="NUM-DIZ"/>
   <contact>
     <name value="NUM-DIZ"/>
@@ -45,7 +45,7 @@
       <value value="https://www.netzwerk-universitaetsmedizin.de"/>
     </telecom>
   </contact>
-  <description value="Autorefraction and retinoscopy are procedures, not corrective aids; they are provisionally included as local codes to maintain compatibility with the information model."/>
+  <description value="Types of corrective aids used during visual acuity examinations."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -61,10 +61,6 @@
         <code value="50121007"/>
         <display value="Eyeglasses"/>
       </concept>
-      <concept>
-        <code value="257492003"/>
-        <display value="Pinhole occluder (physical object)"/>
-      </concept>
     </include>
     <include>
       <system value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"/>
@@ -75,14 +71,6 @@
       <concept>
         <code value="soft-contact-lenses"/>
         <display value="Soft contact lenses"/>
-      </concept>
-      <concept>
-        <code value="autorefraction"/>
-        <display value="Autorefraction (refraction assessment method)"/>
-      </concept>
-      <concept>
-        <code value="retinoscopy"/>
-        <display value="Retinoscopy (refraction assessment method)"/>
       </concept>
     </include>
   </compose>

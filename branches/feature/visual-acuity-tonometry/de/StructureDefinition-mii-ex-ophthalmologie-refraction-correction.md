@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_EX_Ophthalmologie_Refraction_Correction |
+| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_EX_Ophthalmologie_Refraction_Correction |
 
 Komplexe Extension mit Refraktionswerten und Lochblendenverwendung für einen Refraktionskorrektur-Component.
 
@@ -126,7 +126,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

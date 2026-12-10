@@ -54,7 +54,7 @@
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -76,7 +76,7 @@
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Qualitative visual acuity including LOINC answer codes and SNOMED CT findings. LOINC LA codes are answer codes, not Observation.code codes.",
+  "description" : "Qualitative findings of visual acuity examinations.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -85,7 +85,7 @@
       },
       {
         "url" : "content",
-        "valueString" : "Qualitative Sehschärfe inklusive LOINC-Antwortcodes und SNOMED-CT-Befunden. LOINC LA-Codes sind Antwortcodes, keine Observation.code-Codes."
+        "valueString" : "Qualitative Befunde von Sehschärfeuntersuchungen."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

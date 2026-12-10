@@ -9,11 +9,11 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-tonometry-measurement-method-snomedct | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT |
+| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT |
 | **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
  
-Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc. 
+Methods used to assess intraocular pressure. 
 
  **References** 
 
@@ -88,7 +88,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -110,7 +110,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc.",
+  "description" : "Methods used to assess intraocular pressure.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -119,7 +119,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       },
       {
         "url" : "content",
-        "valueString" : "Aktualisierte Auswahl entsprechend dem Feedback vom 12.11.2026. Tonopen ist durch den Oberbegriff Applanationstonometrie abgedeckt; Goldmann-correlated ORA-Tonometrie ist nicht identisch mit IOPcc."
+        "valueString" : "Methoden zur Bestimmung des Augeninnendrucks."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

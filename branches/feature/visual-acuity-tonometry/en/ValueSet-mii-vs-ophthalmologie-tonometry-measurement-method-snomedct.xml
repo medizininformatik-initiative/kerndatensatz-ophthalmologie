@@ -36,7 +36,7 @@
   <title value="MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]"/>
   <status value="draft"/>
   <experimental value="false"/>
-  <date value="2026-12-09T15:23:14+00:00"/>
+  <date value="2026-12-10T13:09:05+00:00"/>
   <publisher value="NUM-DIZ"/>
   <contact>
     <name value="NUM-DIZ"/>
@@ -45,7 +45,7 @@
       <value value="https://www.netzwerk-universitaetsmedizin.de"/>
     </telecom>
   </contact>
-  <description value="Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc."/>
+  <description value="Methods used to assess intraocular pressure."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

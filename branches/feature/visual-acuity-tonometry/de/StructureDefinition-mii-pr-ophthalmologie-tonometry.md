@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_Ophthalmologie_Tonometry |
+| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Ophthalmologie_Tonometry |
 
  
 Augeninnendruckmessung mit optional unkorrigiertem und korrigiertem IOD. Die Korrekturmethode wird am korrigierten Component dokumentiert. 
@@ -159,7 +159,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

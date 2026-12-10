@@ -9,11 +9,11 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local |
+| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local |
 | **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
  
-Mixed SNOMED CT device and procedure codes and LOINC answer codes according to the visual acuity slide set. The codes represent different types of concepts and need to be harmonized during a subsequent IG review. 
+Optotypes and visual acuity charts used to assess visual acuity. 
 
  **References** 
 
@@ -88,7 +88,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -110,7 +110,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Mixed SNOMED CT device and procedure codes and LOINC answer codes according to the visual acuity slide set. The codes represent different types of concepts and need to be harmonized during a subsequent IG review.",
+  "description" : "Optotypes and visual acuity charts used to assess visual acuity.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -119,7 +119,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       },
       {
         "url" : "content",
-        "valueString" : "Gemischte SNOMED-Geräte-/Verfahrenscodes und LOINC-Antwortcodes gemäß Visus-Foliensatz. Codes stellen unterschiedliche Arten von Konzepten dar und müssen bei einem späteren IG-Review harmonisiert werden."
+        "valueString" : "Optotypen und Visustesttafeln zur Bestimmung der Sehschärfe."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -163,28 +163,12 @@ No Expansion for this valueset (Unsupported Code System Version)
         "display" : "Cambridge crowded letter charts (physical object)"
       },
       {
-        "code" : "252976007",
-        "display" : "Sonsken charts (physical object)"
-      },
-      {
         "code" : "252978008",
         "display" : "Sheridan Gardiner test (procedure)"
       },
       {
         "code" : "252884005",
         "display" : "Stycar vision test (procedure)"
-      },
-      {
-        "code" : "285805006",
-        "display" : "Cardiff acuity cards (procedure)"
-      },
-      {
-        "code" : "285803004",
-        "display" : "Teller acuity cards (physical object)"
-      },
-      {
-        "code" : "285804005",
-        "display" : "Keeler acuity cards (physical object)"
       }]
     },
     {

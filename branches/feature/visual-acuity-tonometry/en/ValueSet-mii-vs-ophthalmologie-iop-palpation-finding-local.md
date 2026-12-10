@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local |
+| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local |
 
  
-Five categories from the information model; provisional local codes are used because no specific SNOMED CT concepts for the palpation findings have been confirmed. 
+Findings of intraocular pressure assessment by digital palpation. 
 
  **References** 
 
@@ -85,7 +85,7 @@ Five categories from the information model; provisional local codes are used bec
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -107,7 +107,7 @@ Five categories from the information model; provisional local codes are used bec
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Five categories from the information model; provisional local codes are used because no specific SNOMED CT concepts for the palpation findings have been confirmed.",
+  "description" : "Findings of intraocular pressure assessment by digital palpation.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -116,7 +116,7 @@ Five categories from the information model; provisional local codes are used bec
       },
       {
         "url" : "content",
-        "valueString" : "Fünf Abstufungen aus dem Informationsmodell; vorläufig lokale Codes, da keine spezifischen SNOMED-Konzepte für den Palpationsbefund bestätigt sind."
+        "valueString" : "Befunde der Augeninnendruckbeurteilung durch digitale Palpation."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

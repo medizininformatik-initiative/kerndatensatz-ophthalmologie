@@ -44,7 +44,7 @@
   </title>
   <status value="draft"/>
   <experimental value="false"/>
-  <date value="2026-12-09T15:23:14+00:00"/>
+  <date value="2026-12-10T13:09:05+00:00"/>
   <publisher value="NUM-DIZ">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
       <extension url="lang">
@@ -62,13 +62,13 @@
       <value value="https://www.netzwerk-universitaetsmedizin.de"/>
     </telecom>
   </contact>
-  <description value="Medically induced miosis and mydriasis are coded locally pending a SNOMED CT request; generic codes for constricted or dilated pupils are not equivalent.">
+  <description value="Pupil status during ophthalmological examinations.">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
       <extension url="lang">
         <valueCode value="de-DE"/>
       </extension>
       <extension url="content">
-        <valueString value="Medikamentöse Miosis und Mydriasis sind bis zur SNOMED-CT-Anfrage lokal kodiert; generische Kodes für verengte/erweiterte Pupille sind nicht äquivalent."/>
+        <valueString value="Pupillenstatus während ophthalmologischer Untersuchungen."/>
       </extension>
     </extension>
   </description>

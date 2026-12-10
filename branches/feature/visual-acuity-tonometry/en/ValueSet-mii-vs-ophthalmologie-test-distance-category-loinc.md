@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-test-distance-category-loinc | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_VS_Ophthalmologie_Test_Distance_Category_LOINC |
+| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_Test_Distance_Category_LOINC |
 
  
 Answer codes for near, intermediate and far; an exact test distance should be specified as a Quantity using UCUM. 
@@ -85,7 +85,7 @@ Answer codes for near, intermediate and far; an exact test distance should be sp
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-09T15:23:14+00:00",
+  "date" : "2026-12-10T13:09:05+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

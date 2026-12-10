@@ -1308,7 +1308,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts"
       },
       "name" : "MII CS Ophthalmologie Provisional local concepts",
-      "description" : "Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests.",
+      "description" : "Local codes for ophthalmological concepts and observation components.",
       "exampleBoolean" : false
     },
     {
@@ -1372,7 +1372,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-ophthalmologie-tonometry"
       },
       "name" : "MII EXA Ophthalmologie left-eye tonometry",
-      "description" : "16 mmHg uncorrected, 15 mmHg corneal-compensated; adapted to the latest tonometry feedback.",
+      "description" : "Intraocular pressure measurement of the left eye with an uncorrected value of 16 mmHg and a corrected value of 15 mmHg.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry"
     },
     {
@@ -1516,7 +1516,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-iop-correction-method-local"
       },
       "name" : "MII VS Ophthalmologie IOP correction method [Local]",
-      "description" : "No equivalent standard codes are currently available for the three generic correction types. Code 1286906008 is specific to the ocular response analyzer (ORA) and is therefore not included.",
+      "description" : "Methods used to calculate corrected intraocular pressure values.",
       "exampleBoolean" : false
     },
     {
@@ -1532,7 +1532,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local"
       },
       "name" : "MII VS Ophthalmologie IOP palpation finding [Local]",
-      "description" : "Five categories from the information model; provisional local codes are used because no specific SNOMED CT concepts for the palpation findings have been confirmed.",
+      "description" : "Findings of intraocular pressure assessment by digital palpation.",
       "exampleBoolean" : false
     },
     {
@@ -1564,7 +1564,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"
       },
       "name" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
-      "description" : "Mixed SNOMED CT device and procedure codes and LOINC answer codes according to the visual acuity slide set. The codes represent different types of concepts and need to be harmonized during a subsequent IG review.",
+      "description" : "Optotypes and visual acuity charts used to assess visual acuity.",
       "exampleBoolean" : false
     },
     {
@@ -1612,7 +1612,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local"
       },
       "name" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
-      "description" : "Medically induced miosis and mydriasis are coded locally pending a SNOMED CT request; generic codes for constricted or dilated pupils are not equivalent.",
+      "description" : "Pupil status during ophthalmological examinations.",
       "exampleBoolean" : false
     },
     {
@@ -1628,7 +1628,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc"
       },
       "name" : "MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]",
-      "description" : "Qualitative visual acuity including LOINC answer codes and SNOMED CT findings. LOINC LA codes are answer codes, not Observation.code codes.",
+      "description" : "Qualitative findings of visual acuity examinations.",
       "exampleBoolean" : false
     },
     {
@@ -1644,7 +1644,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-refraction-correction-type-snomedct-local"
       },
       "name" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]",
-      "description" : "Autorefraction and retinoscopy are procedures, not corrective aids; they are provisionally included as local codes to maintain compatibility with the information model.",
+      "description" : "Types of corrective aids used during visual acuity examinations.",
       "exampleBoolean" : false
     },
     {
@@ -1676,7 +1676,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-ophthalmologie-tonometry-measurement-method-snomedct"
       },
       "name" : "MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]",
-      "description" : "Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc.",
+      "description" : "Methods used to assess intraocular pressure.",
       "exampleBoolean" : false
     }],
     "page" : {

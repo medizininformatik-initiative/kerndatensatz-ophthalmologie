@@ -1,68 +1,63 @@
 {
-  "date" : "Wed, 09 Dec, 2026 15:23:14 +0000",
+  "date" : "Thu, 10 Dec, 2026 13:09:05 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-ophthalmologie.json",
-    "size" : 22004,
+    "size" : 21124,
     "processes" : [{
       "activity" : "load",
       "start" : 65,
-      "length" : 245
+      "length" : 171
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
-      "length" : 20
+      "start" : 67,
+      "length" : 12
     },
     {
       "activity" : "generateNarratives",
-      "start" : 66,
-      "length" : 87
+      "start" : 67,
+      "length" : 133
     },
     {
       "activity" : "validate",
-      "start" : 98,
-      "length" : 7923
+      "start" : 109,
+      "length" : 10310
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 106,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 106,
+      "start" : 119,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 33
+      "start" : 128,
+      "length" : 23
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 202
+      "start" : 128,
+      "length" : 103
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 404
+      "start" : 133,
+      "length" : 472
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 7
+      "start" : 178,
+      "length" : 6
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 181,
-      "length" : 5
+      "start" : 196,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.json",
-    "size" : 5606,
+    "size" : 5194,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
@@ -71,51 +66,51 @@
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 12
+      "length" : 8
     },
     {
       "activity" : "load-configure",
-      "start" : 66,
+      "start" : 67,
       "length" : 3
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
       "start" : 67,
-      "length" : 14
+      "length" : 13
     },
     {
       "activity" : "validate",
-      "start" : 74,
-      "length" : 2563
+      "start" : 77,
+      "length" : 2884
     },
     {
-      "activity" : "checkConformanceResources",
-      "start" : 106,
+      "activity" : "validate",
+      "start" : 119,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 19
+      "start" : 128,
+      "length" : 10
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 42
+      "start" : 128,
+      "length" : 18
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 167
+      "start" : 134,
+      "length" : 124
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
@@ -125,51 +120,46 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 2
-    },
-    {
-      "activity" : "loadInfo",
-      "start" : 66,
       "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
       "start" : 67,
-      "length" : 34
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 106,
-      "length" : 1
+      "length" : 35
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 1712
+      "start" : 119,
+      "length" : 1991
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 18
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 46
+      "start" : 128,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 34
+      "start" : 134,
+      "length" : 30
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 178,
+      "length" : 1
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 181,
+      "start" : 196,
       "length" : 1
     }]
   },
@@ -184,27 +174,27 @@
     {
       "activity" : "generateNarratives",
       "start" : 67,
-      "length" : 748
+      "length" : 910
     },
     {
       "activity" : "validate",
-      "start" : 108,
-      "length" : 2138
+      "start" : 121,
+      "length" : 2517
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 15
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 32
+      "start" : 128,
+      "length" : 12
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 30
+      "start" : 134,
+      "length" : 27
     }]
   },
   {
@@ -213,37 +203,37 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 3
+      "length" : 2
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 67,
-      "length" : 1325
+      "start" : 68,
+      "length" : 1640
     },
     {
       "activity" : "validate",
-      "start" : 110,
-      "length" : 3234
+      "start" : 124,
+      "length" : 3857
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 16
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 14
+      "start" : 128,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 24
+      "start" : 134,
+      "length" : 22
     }]
   },
   {
@@ -256,28 +246,28 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 70,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 113,
-      "length" : 3
+      "start" : 128,
+      "length" : 2
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 17
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 6
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 43
+      "start" : 134,
+      "length" : 19
     }]
   },
   {
@@ -290,28 +280,28 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
+      "start" : 70,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 113,
-      "length" : 2
+      "start" : 128,
+      "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 13
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 5
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 13
+      "start" : 134,
+      "length" : 10
     }]
   },
   {
@@ -320,57 +310,57 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 3
+      "length" : 2
     },
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 9
+      "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 65,
-      "length" : 22
+      "start" : 66,
+      "length" : 12
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 347
+      "start" : 70,
+      "length" : 797
     },
     {
       "activity" : "validate",
-      "start" : 92,
-      "length" : 2804
+      "start" : 102,
+      "length" : 2395
     },
     {
-      "activity" : "checkConformanceResources",
-      "start" : 106,
+      "activity" : "validate",
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 2
+      "start" : 128,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 60
+      "start" : 128,
+      "length" : 35
     },
     {
       "activity" : "generate2",
-      "start" : 120,
-      "length" : 841
+      "start" : 134,
+      "length" : 823
     },
     {
       "activity" : "generate2",
-      "start" : 131,
-      "length" : 702
+      "start" : 144,
+      "length" : 737
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 3
+      "start" : 178,
+      "length" : 2
     }]
   },
   {
@@ -379,62 +369,52 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 4
+      "length" : 3
     },
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 17
+      "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 65,
-      "length" : 32
-    },
-    {
-      "activity" : "loadDepInfo",
       "start" : 66,
-      "length" : 1
+      "length" : 23
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 50
+      "start" : 71,
+      "length" : 87
     },
     {
       "activity" : "validate",
-      "start" : 95,
-      "length" : 678
+      "start" : 105,
+      "length" : 735
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 106,
+      "start" : 119,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 114,
-      "length" : 199
+      "start" : 128,
+      "length" : 113
     },
     {
       "activity" : "generate2",
-      "start" : 121,
-      "length" : 530
+      "start" : 135,
+      "length" : 475
     },
     {
       "activity" : "generate2",
-      "start" : 132,
-      "length" : 184
+      "start" : 145,
+      "length" : 136
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 9
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 181,
-      "length" : 2
+      "start" : 178,
+      "length" : 8
     }]
   },
   {
@@ -443,82 +423,62 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 7
+      "length" : 5
     },
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 16
+      "length" : 9
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 65,
-      "length" : 129
-    },
-    {
-      "activity" : "load-configure",
       "start" : 66,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 66,
-      "length" : 1
+      "length" : 99
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 105
+      "start" : 71,
+      "length" : 227
     },
     {
       "activity" : "validate",
-      "start" : 95,
-      "length" : 1666
+      "start" : 106,
+      "length" : 1701
     },
     {
       "activity" : "checkConformanceResources",
-      "start" : 106,
+      "start" : 119,
       "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 106,
-      "length" : 2
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
-      "length" : 1
-    },
-    {
-      "activity" : "translate",
-      "start" : 114,
+      "start" : 119,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 115,
-      "length" : 584
+      "start" : 128,
+      "length" : 347
     },
     {
       "activity" : "generate2",
-      "start" : 122,
-      "length" : 3463
+      "start" : 135,
+      "length" : 3450
     },
     {
       "activity" : "generate2",
-      "start" : 132,
-      "length" : 527
+      "start" : 145,
+      "length" : 219
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 30
+      "start" : 178,
+      "length" : 21
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 181,
-      "length" : 3
+      "start" : 196,
+      "length" : 2
     }]
   },
   {
@@ -527,71 +487,66 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 7
+      "length" : 5
     },
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 15
+      "length" : 10
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 65,
-      "length" : 85
+      "start" : 66,
+      "length" : 89
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 67,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 91
+      "start" : 71,
+      "length" : 107
     },
     {
       "activity" : "validate",
-      "start" : 97,
-      "length" : 1574
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 106,
-      "length" : 1
+      "start" : 107,
+      "length" : 1624
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 106,
-      "length" : 1
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
+      "start" : 119,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 115,
-      "length" : 561
+      "start" : 129,
+      "length" : 350
     },
     {
       "activity" : "generate2",
-      "start" : 125,
-      "length" : 3607
+      "start" : 139,
+      "length" : 3647
     },
     {
       "activity" : "generate2",
-      "start" : 132,
-      "length" : 365
+      "start" : 145,
+      "length" : 166
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 26
+      "start" : 178,
+      "length" : 20
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 181,
+      "start" : 196,
       "length" : 1
     }]
   },
@@ -606,46 +561,41 @@
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 8
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 66,
-      "length" : 1
+      "length" : 6
     },
     {
       "activity" : "generateNarratives",
-      "start" : 69,
-      "length" : 841
+      "start" : 71,
+      "length" : 1056
     },
     {
       "activity" : "validate",
-      "start" : 77,
-      "length" : 1198
+      "start" : 80,
+      "length" : 1438
     },
     {
       "activity" : "validate",
-      "start" : 113,
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 14
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 13
+      "start" : 129,
+      "length" : 12
     },
     {
       "activity" : "generate2",
-      "start" : 129,
-      "length" : 134
+      "start" : 142,
+      "length" : 106
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
@@ -655,7 +605,7 @@
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 2
+      "length" : 1
     },
     {
       "activity" : "load",
@@ -664,28 +614,33 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
-      "length" : 342
+      "start" : 72,
+      "length" : 404
     },
     {
       "activity" : "validate",
-      "start" : 78,
-      "length" : 1202
+      "start" : 81,
+      "length" : 6775
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 13
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 13
+      "start" : 129,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 129,
-      "length" : 119
+      "start" : 142,
+      "length" : 68
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 178,
+      "length" : 1
     }]
   },
   {
@@ -699,52 +654,47 @@
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 5
+      "length" : 4
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
-      "length" : 370
+      "start" : 72,
+      "length" : 416
     },
     {
       "activity" : "validate",
-      "start" : 79,
-      "length" : 493
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
-      "length" : 1
+      "start" : 88,
+      "length" : 579
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 12
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 10
+      "start" : 129,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 129,
-      "length" : 107
+      "start" : 142,
+      "length" : 68
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.json",
-    "size" : 3473,
+    "size" : 3252,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
@@ -757,47 +707,42 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
-      "length" : 7
+      "start" : 73,
+      "length" : 5
     },
     {
       "activity" : "validate",
-      "start" : 80,
-      "length" : 534
+      "start" : 89,
+      "length" : 586
     },
     {
       "activity" : "validate",
-      "start" : 113,
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 9
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 17
+      "start" : 129,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 129,
-      "length" : 109
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 1
+      "start" : 142,
+      "length" : 94
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.json",
-    "size" : 3684,
+    "size" : 3499,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 2
+      "length" : 1
     },
     {
       "activity" : "load",
@@ -805,38 +750,38 @@
       "length" : 5
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 71,
-      "length" : 6
-    },
-    {
-      "activity" : "validate",
-      "start" : 80,
-      "length" : 470
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
+      "activity" : "checkR4R4B",
+      "start" : 67,
       "length" : 1
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 73,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 89,
+      "length" : 567
+    },
+    {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 6
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 15
+      "start" : 129,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 129,
-      "length" : 94
+      "start" : 143,
+      "length" : 70
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
@@ -851,90 +796,80 @@
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 5
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 66,
-      "length" : 1
+      "length" : 4
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
-      "length" : 6
+      "start" : 73,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 484
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
-      "length" : 1
+      "start" : 90,
+      "length" : 553
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 6
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 13
+      "start" : 129,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 129,
-      "length" : 90
+      "start" : 143,
+      "length" : 68
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.json",
-    "size" : 5293,
+    "size" : 4524,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 3
+      "length" : 2
     },
     {
       "activity" : "load",
       "start" : 65,
-      "length" : 7
+      "length" : 6
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 71,
-      "length" : 715
+      "start" : 73,
+      "length" : 825
     },
     {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 1820
+      "start" : 90,
+      "length" : 2163
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 8
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 19
+      "start" : 129,
+      "length" : 12
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 104
+      "start" : 143,
+      "length" : 71
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
@@ -953,37 +888,37 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 346
+      "start" : 74,
+      "length" : 415
     },
     {
       "activity" : "validate",
-      "start" : 83,
-      "length" : 1128
+      "start" : 92,
+      "length" : 1387
     },
     {
       "activity" : "validate",
-      "start" : 113,
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 5
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 13
+      "start" : 129,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 399
+      "start" : 143,
+      "length" : 463
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
@@ -1002,52 +937,42 @@
     },
     {
       "activity" : "load-configure",
-      "start" : 66,
-      "length" : 1
-    },
-    {
-      "activity" : "scan",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 327
+      "start" : 74,
+      "length" : 408
     },
     {
       "activity" : "validate",
-      "start" : 84,
-      "length" : 1184
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
-      "length" : 1
+      "start" : 94,
+      "length" : 1346
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 6
+      "start" : 128,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 11
+      "start" : 129,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 73
+      "start" : 143,
+      "length" : 60
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.json",
-    "size" : 3922,
+    "size" : 3722,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
-      "length" : 2
+      "length" : 1
     },
     {
       "activity" : "load",
@@ -1055,93 +980,49 @@
       "length" : 5
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 72,
-      "length" : 328
-    },
-    {
-      "activity" : "validate",
-      "start" : 85,
-      "length" : 1168
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
+      "activity" : "scan",
+      "start" : 67,
       "length" : 1
     },
     {
+      "activity" : "checkR4R4B",
+      "start" : 67,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 74,
+      "length" : 425
+    },
+    {
+      "activity" : "validate",
+      "start" : 95,
+      "length" : 1363
+    },
+    {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 9
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 14
+      "start" : 129,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 84
+      "start" : 143,
+      "length" : 106
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.json",
-    "size" : 4465,
-    "processes" : [{
-      "activity" : "loadResources",
-      "start" : 65,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 65,
-      "length" : 4
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 66,
-      "length" : 1
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 686
-    },
-    {
-      "activity" : "validate",
-      "start" : 86,
-      "length" : 1861
-    },
-    {
-      "activity" : "translate",
-      "start" : 114,
-      "length" : 9
-    },
-    {
-      "activity" : "generate1",
-      "start" : 116,
-      "length" : 15
-    },
-    {
-      "activity" : "generate2",
-      "start" : 130,
-      "length" : 94
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.json",
-    "size" : 4235,
+    "size" : 4287,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
@@ -1154,38 +1035,87 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 73,
-      "length" : 340
+      "start" : 75,
+      "length" : 803
     },
     {
       "activity" : "validate",
-      "start" : 88,
-      "length" : 1141
+      "start" : 97,
+      "length" : 2175
+    },
+    {
+      "activity" : "translate",
+      "start" : 128,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 129,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 143,
+      "length" : 67
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 178,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.json",
+    "size" : 3684,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 65,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 65,
+      "length" : 4
+    },
+    {
+      "activity" : "scan",
+      "start" : 67,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 67,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 76,
+      "length" : 401
     },
     {
       "activity" : "validate",
-      "start" : 113,
+      "start" : 99,
+      "length" : 965
+    },
+    {
+      "activity" : "validate",
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 7
+      "start" : 128,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 15
+      "start" : 129,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 86
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 165,
-      "length" : 1
+      "start" : 143,
+      "length" : 61
     }]
   },
   {
@@ -1203,43 +1133,38 @@
     },
     {
       "activity" : "generateNarratives",
-      "start" : 74,
-      "length" : 344
+      "start" : 76,
+      "length" : 385
     },
     {
       "activity" : "validate",
-      "start" : 89,
-      "length" : 1103
-    },
-    {
-      "activity" : "validate",
-      "start" : 113,
-      "length" : 1
+      "start" : 100,
+      "length" : 1359
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 5
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 11
+      "start" : 129,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 80
+      "start" : 144,
+      "length" : 59
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 165,
+      "start" : 178,
       "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.json",
-    "size" : 4634,
+    "size" : 4338,
     "processes" : [{
       "activity" : "loadResources",
       "start" : 65,
@@ -1252,33 +1177,33 @@
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 66,
+      "start" : 67,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 74,
-      "length" : 339
+      "start" : 76,
+      "length" : 415
     },
     {
       "activity" : "validate",
-      "start" : 91,
-      "length" : 1129
+      "start" : 101,
+      "length" : 1378
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 5
+      "start" : 128,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 16
+      "start" : 129,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 130,
-      "length" : 81
+      "start" : 144,
+      "length" : 46
     }]
   },
   {
@@ -1291,59 +1216,54 @@
     },
     {
       "activity" : "validate",
-      "start" : 113,
-      "length" : 22
+      "start" : 128,
+      "length" : 14
     },
     {
       "activity" : "translate",
-      "start" : 114,
-      "length" : 5
+      "start" : 128,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 116,
-      "length" : 12
+      "start" : 129,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 131,
-      "length" : 372
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 181,
-      "length" : 1
+      "start" : 144,
+      "length" : 433
     }]
   },
   {
     "name" : "/input/includes/menu.xml",
     "size" : 5938,
     "processes" : [{
+      "activity" : "validate",
+      "start" : 128,
+      "length" : 1
+    },
+    {
       "activity" : "generate2",
-      "start" : 131,
+      "start" : 144,
       "length" : 1
     }]
   },
   {
     "name" : "/fsh-generated/includes/fsh-link-references.md",
-    "size" : 2853,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
+    "size" : 2853
   },
   {
-    "name" : "/input/pagecontent/search-parameters.md",
-    "size" : 1406,
+    "name" : "/input/pagecontent/operations.md",
+    "size" : 1338,
     "processes" : [{
       "activity" : "validate",
-      "start" : 114,
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 131,
+      "start" : 144,
       "length" : 1
     }]
   },
@@ -1352,130 +1272,101 @@
     "size" : 1408
   },
   {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 3291
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 986
+  },
+  {
+    "name" : "/input/pagecontent/implementer-guidance.md",
+    "size" : 457
+  },
+  {
+    "name" : "/input/pagecontent/logical-models.md",
+    "size" : 432,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 128,
+      "length" : 1
+    }]
+  },
+  {
     "name" : "/input/pagecontent/uml-diagrams.md",
-    "size" : 497,
+    "size" : 497
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 4887,
     "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 131,
+      "start" : 144,
       "length" : 1
     }]
   },
   {
-    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-ophthalmologie.md",
-    "size" : 3504,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/version-history.md",
-    "size" : 4518,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    },
-    {
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/changes.md",
-    "size" : 4831,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 1651
   },
   {
     "name" : "/input/pagecontent/metadata.md",
     "size" : 21885,
     "processes" : [{
       "activity" : "validate",
-      "start" : 114,
+      "start" : 128,
       "length" : 1
     },
     {
       "activity" : "generate2",
-      "start" : 131,
-      "length" : 3
+      "start" : 144,
+      "length" : 2
     }]
+  },
+  {
+    "name" : "/input/pagecontent/extensions.md",
+    "size" : 1453
+  },
+  {
+    "name" : "/input/pagecontent/search-parameters.md",
+    "size" : 1406
+  },
+  {
+    "name" : "/input/pagecontent/capability-statements.md",
+    "size" : 486
+  },
+  {
+    "name" : "/input/pagecontent/examples.md",
+    "size" : 576
+  },
+  {
+    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-ophthalmologie.md",
+    "size" : 3504,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 128,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 144,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/security-and-privacy.md",
+    "size" : 4331
   },
   {
     "name" : "/input/pagecontent/code-systems.md",
-    "size" : 1808,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/translationinfo.md",
-    "size" : 986,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
+    "size" : 1808
   },
   {
     "name" : "/input/pagecontent/researcher-guidance.md",
     "size" : 1305,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/index.md",
-    "size" : 4887,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/security-and-privacy.md",
-    "size" : 4331,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 106,
-      "length" : 1
-    },
-    {
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/operations.md",
-    "size" : 1338,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/extensions.md",
-    "size" : 1453,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 131,
+      "start" : 144,
       "length" : 1
     }]
   },
@@ -1484,56 +1375,20 @@
     "size" : 666,
     "processes" : [{
       "activity" : "validate",
-      "start" : 114,
+      "start" : 128,
       "length" : 1
     }]
   },
   {
-    "name" : "/input/pagecontent/implementer-guidance.md",
-    "size" : 457
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 4831
   },
   {
-    "name" : "/input/pagecontent/examples.md",
-    "size" : 576,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/downloads.md",
-    "size" : 3291,
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 4518,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/logical-models.md",
-    "size" : 432,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/capability-statements.md",
-    "size" : 486
-  },
-  {
-    "name" : "/input/pagecontent/guidance.md",
-    "size" : 1651,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    },
-    {
-      "activity" : "generate2",
-      "start" : 131,
+      "start" : 144,
       "length" : 1
     }]
   },
@@ -1543,33 +1398,23 @@
   },
   {
     "name" : "/template/config",
-    "size" : 0,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
+    "size" : 0
   },
   {
     "name" : "/template/config/_config.yml",
-    "size" : 140
+    "size" : 140,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 128,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/images",
-    "size" : 0,
-    "processes" : [{
-      "activity" : "validate",
-      "start" : 114,
-      "length" : 1
-    }]
+    "size" : 0
   },
   {
     "name" : "/temp/pages/_includes/artifacts.xml",
-    "size" : 20614,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 131,
-      "length" : 1
-    }]
+    "size" : 19734
   }]
 }
