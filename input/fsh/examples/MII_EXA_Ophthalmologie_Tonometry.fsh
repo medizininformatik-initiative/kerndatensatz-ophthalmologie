@@ -2,7 +2,7 @@ Instance: MII_EXA_Ophthalmologie_Tonometry
 InstanceOf: MII_PR_Ophthalmologie_Tonometry
 Usage: #example
 Title: "MII EXA Ophthalmologie left-eye tonometry"
-Description: "16 mmHg uncorrected, 15 mmHg corneal-compensated; adapted to the latest tonometry feedback."
+Description: "Intraocular pressure measurement of the left eye with an uncorrected value of 16 mmHg and a corrected value of 15 mmHg."
 * insert TestDataLabel
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry)
 * id = "mii-exa-ophthalmologie-tonometry"

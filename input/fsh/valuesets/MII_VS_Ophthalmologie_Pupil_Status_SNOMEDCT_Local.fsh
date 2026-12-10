@@ -1,9 +1,9 @@
 ValueSet: MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local
 Id: mii-vs-ophthalmologie-pupil-status-snomedct-local
 Title: "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]"
-Description: "Medically induced miosis and mydriasis are coded locally pending a SNOMED CT request; generic codes for constricted or dilated pupils are not equivalent."
+Description: "Pupil status during ophthalmological examinations."
 * insert Translation(^title, de-DE, MII VS Ophthalmologie Pupillenstatus [SNOMED CT\, Lokal])
-* insert Translation(^description, de-DE, Medikamentöse Miosis und Mydriasis sind bis zur SNOMED-CT-Anfrage lokal kodiert; generische Kodes für verengte/erweiterte Pupille sind nicht äquivalent.)
+* insert Translation(^description, de-DE, Pupillenstatus während ophthalmologischer Untersuchungen.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40

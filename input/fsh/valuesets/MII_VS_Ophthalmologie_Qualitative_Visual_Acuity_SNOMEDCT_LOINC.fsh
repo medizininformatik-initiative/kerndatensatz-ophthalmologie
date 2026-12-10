@@ -1,9 +1,9 @@
 ValueSet: MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC
 Id: mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc
 Title: "MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]"
-Description: "Qualitative visual acuity including LOINC answer codes and SNOMED CT findings. LOINC LA codes are answer codes, not Observation.code codes."
+Description: "Qualitative findings of visual acuity examinations."
 * insert Translation(^title, de-DE, MII VS Ophthalmologie Qualitative Visusangaben [SNOMED CT\, LOINC])
-* insert Translation(^description, de-DE, Qualitative Sehschärfe inklusive LOINC-Antwortcodes und SNOMED-CT-Befunden. LOINC LA-Codes sind Antwortcodes\, keine Observation.code-Codes.)
+* insert Translation(^description, de-DE, Qualitative Befunde von Sehschärfeuntersuchungen.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40

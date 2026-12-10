@@ -1,9 +1,9 @@
 ValueSet: MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local
 Id: mii-vs-ophthalmologie-iop-palpation-finding-local
 Title: "MII VS Ophthalmologie IOP palpation finding [Local]"
-Description: "Five categories from the information model; provisional local codes are used because no specific SNOMED CT concepts for the palpation findings have been confirmed."
+Description: "Findings of intraocular pressure assessment by digital palpation."
 * insert Translation(^title, de-DE, MII VS Ophthalmologie Palpationsbefund des Augeninnendrucks [Lokal])
-* insert Translation(^description, de-DE, Fünf Abstufungen aus dem Informationsmodell; vorläufig lokale Codes\, da keine spezifischen SNOMED-Konzepte für den Palpationsbefund bestätigt sind.)
+* insert Translation(^description, de-DE, Befunde der Augeninnendruckbeurteilung durch digitale Palpation.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40

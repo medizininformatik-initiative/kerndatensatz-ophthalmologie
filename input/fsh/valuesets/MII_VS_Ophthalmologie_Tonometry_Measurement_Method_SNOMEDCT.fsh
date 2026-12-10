@@ -1,9 +1,9 @@
 ValueSet: MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT
 Id: mii-vs-ophthalmologie-tonometry-measurement-method-snomedct
 Title: "MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]"
-Description: "Updated selection based on feedback from 12 November 2026. Tono-Pen is covered by the broader concept of applanation tonometry; Goldmann-correlated ORA tonometry is not identical to IOPcc."
+Description: "Methods used to assess intraocular pressure."
 * insert Translation(^title, de-DE, MII VS Ophthalmologie Messmethode der Tonometrie [SNOMED CT])
-* insert Translation(^description, de-DE, Aktualisierte Auswahl entsprechend dem Feedback vom 12.11.2026. Tonopen ist durch den Oberbegriff Applanationstonometrie abgedeckt; Goldmann-correlated ORA-Tonometrie ist nicht identisch mit IOPcc.)
+* insert Translation(^description, de-DE, Methoden zur Bestimmung des Augeninnendrucks.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40

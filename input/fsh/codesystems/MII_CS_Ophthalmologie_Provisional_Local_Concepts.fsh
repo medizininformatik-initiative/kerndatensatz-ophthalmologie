@@ -1,9 +1,9 @@
 CodeSystem: MII_CS_Ophthalmologie_Provisional_Local_Concepts
 Id: mii-cs-ophthalmologie-provisional-local-concepts
 Title: "MII CS Ophthalmologie Provisional local concepts"
-Description: "Provisional codes for clinically required concepts without a confirmed exact equivalent in SNOMED CT or LOINC. To be replaced or mapped following terminology requests."
+Description: "Local codes for ophthalmological concepts and observation components."
 * insert Translation(^title, de-DE, MII CS Ophthalmologie vorläufige lokale Konzepte)
-* insert Translation(^description, de-DE, Vorläufige Codes für fachlich benötigte Konzepte ohne bestätigtes exakt gleichbedeutendes SNOMED-CT-/LOINC-Konzept. Nach Terminologieanträgen zu ersetzen bzw. zu mappen.)
+* insert Translation(^description, de-DE, Lokale Codes für ophthalmologische Konzepte und Untersuchungskomponenten.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * insert LicenseCodeableCCBY40
@@ -34,8 +34,6 @@ Description: "Provisional codes for clinically required concepts without a confi
 * #optotype-lea "LEA optotype test"
 * #hard-contact-lenses "Hard contact lenses"
 * #soft-contact-lenses "Soft contact lenses"
-* #autorefraction "Autorefraction (refraction assessment method)"
-* #retinoscopy "Retinoscopy (refraction assessment method)"
 
 // Component codes (provisional identifiers, not additional answer values)
 * #eccentric-fixation "Eccentric fixation"
