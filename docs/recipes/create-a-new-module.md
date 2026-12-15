@@ -123,8 +123,8 @@
    ```sh
    sushi .
    curl -L -o publisher.jar \
-     https://github.com/HL7/fhir-ig-publisher/releases/download/2.3.2/publisher.jar
-   java -Xmx6g -jar publisher.jar -ig ig.ini
+     https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.11/publisher.jar
+   java -Xmx6g -jar publisher.jar -ig ig.ini -trust-template "https://github.com/medizininformatik-initiative/ig-template-mii-kds"
    ```
 
    then read `output/qa.html`. The dev container brings SUSHI, Java and Jekyll —
