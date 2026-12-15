@@ -17,6 +17,7 @@ Description: "Measurement of the axial length of the eye."
 * code MS
 * code = $SCT#251692002 "Ocular axial length"
 * subject 1..1 MS
+* subject only Reference(Patient)
 * effective[x] only dateTime
 * effective[x] MS
 * bodySite 1..1 MS

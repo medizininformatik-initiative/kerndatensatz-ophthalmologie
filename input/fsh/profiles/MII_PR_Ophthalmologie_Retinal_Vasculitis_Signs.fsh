@@ -17,6 +17,7 @@ Description: "Assessment of clinical signs of retinal vasculitis."
 * code MS
 * code = $SCT#77628002 "Retinal vasculitis (disorder)"
 * subject 1..1 MS
+* subject only Reference(Patient)
 * effective[x] only dateTime
 * effective[x] MS
 * bodySite 1..1 MS

@@ -23,15 +23,15 @@ Das [Tyndall-Reaktion-Profil](StructureDefinition-mii-pr-ophthalmologie-anterior
 
 ### Makulaödem
 
-Das [Makulaödem-Profil](StructureDefinition-mii-pr-ophthalmologie-macular-edema.html) dient der Erfassung des Befundstatus eines Makulaödems.
+Das [Makulaödem-Profil](StructureDefinition-mii-pr-ophthalmologie-macular-edema.html) dient der Erfassung des Befundstatus eines Makulaödems einschließlich der Untersuchungsmethode und des Verweises auf eine Bildgebungsstudie.
 
 ### Vaskulitiszeichen
 
 Das [Vaskulitiszeichen-Profil](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html) dient der Erfassung von Vaskulitiszeichen.
 
-### Papillenschwellung
+### Papillendurchmesser
 
-Das [Papillenschwellung-Profil](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html) dient der Erfassung des Befundstatus einer Papillenschwellung.
+Das [Papillendurchmesser-Profil](StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html) bildet die OCT-basierte Messung des vertikalen Papillendurchmessers in Millimetern mit Referenzen auf die Bildgebungsstudie und das Messgerät ab.
 
 ### Achsenlänge
 

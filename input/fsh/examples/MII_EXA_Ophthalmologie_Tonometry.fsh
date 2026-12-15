@@ -30,4 +30,4 @@ Description: "Intraocular pressure measurement of the left eye with an uncorrect
 * component[correctedIOP].valueQuantity.system = $UCUM
 * component[correctedIOP].valueQuantity.code = #mm[Hg]
 * component[correctedIOP].valueQuantity.unit = "mmHg"
-* component[correctedIOP].extension[correctionMethod].valueCodeableConcept = $MII-Ophthalmologie-Local#iop-cc "Corneal-compensated intraocular pressure (IOPcc)"
+* component[correctedIOP].extension[correctionMethod].valueCodeableConcept = $MII-Ophthalmologie-Local#iop-cct-corrected "Intraocular pressure corrected for central corneal thickness"

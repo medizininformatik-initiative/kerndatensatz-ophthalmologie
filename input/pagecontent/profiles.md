@@ -23,15 +23,15 @@ The [Anterior chamber flare profile](StructureDefinition-mii-pr-ophthalmologie-a
 
 ### Macular edema
 
-The [Macular edema profile](StructureDefinition-mii-pr-ophthalmologie-macular-edema.html) represents the presence status of macular edema.
+The [Macular edema profile](StructureDefinition-mii-pr-ophthalmologie-macular-edema.html) represents the presence status of macular edema, with the examination method and an imaging study reference.
 
 ### Retinal vasculitis signs
 
 The [Retinal vasculitis signs profile](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html) represents the presence status of retinal vasculitis signs.
 
-### Optic disc swelling
+### Optic disc diameter
 
-The [Optic disc swelling profile](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html) represents the presence status of optic disc swelling.
+The [Optic disc diameter profile](StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html) represents the vertical optic disc diameter measured by OCT in millimeters, with references to the imaging study and device.
 
 ### Axial length
 

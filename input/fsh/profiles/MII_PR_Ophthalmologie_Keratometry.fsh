@@ -17,6 +17,7 @@ Description: "Keratometry measurements of one eye including corneal power, curva
 * code MS
 * code = $LNC#95298-6 "Keratometry panel"
 * subject 1..1 MS
+* subject only Reference(Patient)
 * effective[x] only dateTime
 * effective[x] MS
 * bodySite 1..1 MS

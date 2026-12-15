@@ -17,6 +17,7 @@ Description: "Assessment of anterior chamber cells according to the SUN grading 
 * code MS
 * code = $SCT#246993000 "Anterior chamber cells (finding)"
 * subject 1..1 MS
+* subject only Reference(Patient)
 * effective[x] only dateTime
 * effective[x] MS
 * bodySite 1..1 MS
