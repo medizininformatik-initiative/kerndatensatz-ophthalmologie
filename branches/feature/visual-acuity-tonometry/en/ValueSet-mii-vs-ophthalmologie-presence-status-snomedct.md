@@ -5,7 +5,6 @@
  **References** 
 
 * [MII PR Ophthalmologie Macular edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md)
-* [MII PR Ophthalmologie Optic disc swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md)
 * [MII PR Ophthalmologie Retinal vasculitis signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md)
 * [MII PR Ophthalmologie Visual acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)
 
@@ -78,7 +77,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T14:25:44+00:00",
+  "date" : "2026-12-15T15:01:08+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

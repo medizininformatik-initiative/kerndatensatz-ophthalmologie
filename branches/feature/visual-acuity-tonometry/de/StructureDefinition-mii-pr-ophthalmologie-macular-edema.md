@@ -113,7 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T14:25:44+00:00",
+  "date" : "2026-12-15T15:01:08+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -135,7 +135,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Assessment of the presence or absence of macular edema.",
+  "description" : "Assessment of the presence status of macular edema, including the examination method and reference to an imaging study.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -144,7 +144,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       },
       {
         "url" : "content",
-        "valueString" : "Beurteilung des Vorhandenseins oder Fehlens eines Makulaödems."
+        "valueString" : "Beurteilung des Befundstatus eines Makulaödems einschließlich der Untersuchungsmethode und des Verweises auf eine Bildgebungsstudie."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -215,6 +215,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "id" : "Observation.subject",
       "path" : "Observation.subject",
       "min" : 1,
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Patient"]
+      }],
       "mustSupport" : true
     },
     {
@@ -247,6 +251,24 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct"
       }
+    },
+    {
+      "id" : "Observation.method",
+      "path" : "Observation.method",
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "required",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-macular-edema-method-snomedct"
+      }
+    },
+    {
+      "id" : "Observation.derivedFrom",
+      "path" : "Observation.derivedFrom",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/ImagingStudy"]
+      }],
+      "mustSupport" : true
     }]
   }
 }

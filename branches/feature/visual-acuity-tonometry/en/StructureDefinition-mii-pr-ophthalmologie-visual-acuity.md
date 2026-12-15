@@ -73,7 +73,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T14:25:44+00:00",
+  "date" : "2026-12-15T15:01:08+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -156,7 +156,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
     {
       "id" : "Observation.status",
       "path" : "Observation.status",
-      "fixedCode" : "final"
+      "fixedCode" : "final",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.code",
@@ -167,19 +168,26 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
           "code" : "363983007",
           "display" : "Visual acuity (observable entity)"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.subject",
       "path" : "Observation.subject",
-      "min" : 1
+      "min" : 1,
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Patient"]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.effective[x]",
       "path" : "Observation.effective[x]",
       "type" : [{
         "code" : "dateTime"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.value[x]",
@@ -201,7 +209,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       },
       {
         "code" : "Ratio"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.value[x]:valueCodeableConcept",
@@ -221,6 +230,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "id" : "Observation.bodySite",
       "path" : "Observation.bodySite",
       "min" : 1,
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct"
@@ -256,7 +266,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:excentricFixation.code",
@@ -267,7 +278,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
           "code" : "eccentric-fixation",
           "display" : "Eccentric fixation"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:excentricFixation.value[x]",
@@ -276,6 +288,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-presence-status-snomedct"
@@ -300,7 +313,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:testDistance.code",
@@ -310,7 +324,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
           "system" : "http://snomed.info/sct",
           "code" : "252124009"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:testDistance.value[x]",
@@ -329,7 +344,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       },
       {
         "code" : "CodeableConcept"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:testDistance.value[x]:valueCodeableConcept",
@@ -364,7 +380,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:pupilStatus.code",
@@ -375,7 +392,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
           "code" : "pupil-status",
           "display" : "Pupil status"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:pupilStatus.value[x]",
@@ -384,6 +402,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local"
@@ -408,7 +427,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:optotype.code",
@@ -419,7 +439,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
           "code" : "optotype",
           "display" : "Optotype"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:optotype.value[x]",
@@ -428,6 +449,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local"
@@ -445,7 +467,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
         "human" : "A refraction correction must contain a correction type or additional correction parameters.",
         "expression" : "value.exists() or extension.where(url = 'https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction').exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-visual-acuity"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:refractionCorrection.extension",
@@ -468,7 +491,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "type" : [{
         "code" : "Extension",
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction"]
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:refractionCorrection.code",
@@ -479,7 +503,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
           "code" : "refraction-correction",
           "display" : "Refraction correction"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:refractionCorrection.value[x]",
@@ -487,6 +512,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-refraction-correction-type-snomedct-local"

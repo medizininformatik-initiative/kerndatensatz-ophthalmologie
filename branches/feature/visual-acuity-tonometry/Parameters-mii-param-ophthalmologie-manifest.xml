@@ -71,7 +71,7 @@
   </parameter>
   <parameter>
     <name value="default-canonical-version"/>
-    <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling|2028.0.0-alpha.1"/>
+    <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter|2028.0.0-alpha.1"/>
   </parameter>
   <parameter>
     <name value="default-canonical-version"/>
@@ -108,6 +108,10 @@
   <parameter>
     <name value="default-valueset-version"/>
     <valueCanonical value="http://hl7.org/fhir/ValueSet/all-languages|4.0.1"/>
+  </parameter>
+  <parameter>
+    <name value="default-canonical-version"/>
+    <valueCanonical value="http://hl7.org/fhir/StructureDefinition/Patient|4.0.1"/>
   </parameter>
   <parameter>
     <name value="default-valueset-version"/>
@@ -148,6 +152,14 @@
   <parameter>
     <name value="default-valueset-version"/>
     <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-presence-status-snomedct|2028.0.0-alpha.1"/>
+  </parameter>
+  <parameter>
+    <name value="default-valueset-version"/>
+    <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-macular-edema-method-snomedct|2028.0.0-alpha.1"/>
+  </parameter>
+  <parameter>
+    <name value="default-canonical-version"/>
+    <valueCanonical value="http://hl7.org/fhir/StructureDefinition/ImagingStudy|4.0.1"/>
   </parameter>
   <parameter>
     <name value="default-valueset-version"/>

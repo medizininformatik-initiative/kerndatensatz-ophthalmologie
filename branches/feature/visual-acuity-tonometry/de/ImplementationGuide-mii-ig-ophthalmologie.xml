@@ -682,19 +682,41 @@
         <reference value="Observation/mii-exa-ophthalmologie-macular-edema"/>
       </reference>
       <name value="MII EXA Ophthalmologie Macular edema"/>
-      <description value="Macular edema present in the right eye."/>
+      <description value="Macular edema detected by optical coherence tomography in the right eye."/>
       <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-macular-edema"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/mii-exa-ophthalmologie-oct-device"/>
+      </reference>
+      <name value="MII EXA Ophthalmologie OCT device"/>
+      <description value="Synthetic optical coherence tomography device."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ImagingStudy"/>
+      </extension>
+      <reference>
+        <reference value="ImagingStudy/mii-exa-ophthalmologie-oct-imaging-study"/>
+      </reference>
+      <name value="MII EXA Ophthalmologie OCT imaging study"/>
+      <description value="Synthetic posterior segment OCT study of the right eye referenced by the macular edema and optic disc diameter examples."/>
+      <exampleBoolean value="true"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Observation"/>
       </extension>
       <reference>
-        <reference value="Observation/mii-exa-ophthalmologie-optic-disc-swelling"/>
+        <reference value="Observation/mii-exa-ophthalmologie-optic-disc-diameter"/>
       </reference>
-      <name value="MII EXA Ophthalmologie Optic disc swelling"/>
-      <description value="Optic disc swelling absent in the right eye."/>
-      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"/>
+      <name value="MII EXA Ophthalmologie Optic disc diameter"/>
+      <description value="Vertical optic disc diameter of 1.90 mm measured by OCT in the right eye."/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -792,7 +814,7 @@
         <reference value="StructureDefinition/mii-pr-ophthalmologie-macular-edema"/>
       </reference>
       <name value="MII PR Ophthalmologie Macular edema"/>
-      <description value="Assessment of the presence or absence of macular edema."/>
+      <description value="Assessment of the presence status of macular edema, including the examination method and reference to an imaging study."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -800,10 +822,10 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"/>
+        <reference value="StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter"/>
       </reference>
-      <name value="MII PR Ophthalmologie Optic disc swelling"/>
-      <description value="Assessment of the presence or absence of optic disc swelling."/>
+      <name value="MII PR Ophthalmologie Optic disc diameter"/>
+      <description value="Measurement of the vertical diameter of the optic disc in millimeters using optical coherence tomography (OCT)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -925,6 +947,17 @@
       </reference>
       <name value="MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]"/>
       <description value="Methods used to acquire keratometry measurements."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mii-vs-ophthalmologie-macular-edema-method-snomedct"/>
+      </reference>
+      <name value="MII VS Ophthalmologie Macular edema examination method [SNOMED CT]"/>
+      <description value="Examination methods used to assess macular edema."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

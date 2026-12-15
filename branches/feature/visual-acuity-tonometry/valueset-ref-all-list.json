@@ -11,13 +11,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -33,13 +33,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -55,13 +55,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.403"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -77,13 +77,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.396"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -99,13 +99,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.399"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -121,11 +121,10 @@
     "sources" : ["2.16.840.1.113883.4.642.3.395"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {
@@ -140,13 +139,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.400"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -162,6 +161,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.59"],
     "uses" : {
     },
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry"
@@ -179,13 +179,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.407"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -201,13 +201,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.397"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
@@ -269,13 +269,13 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
-    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html" : "MII PR Ophthalmologie Optic disc diameter",
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
-    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
+    "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry",
     "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html" : "MII PR Ophthalmologie Anterior chamber cells",
+    "StructureDefinition-mii-pr-ophthalmologie-axial-length.html" : "MII PR Ophthalmologie Axial length",
+    "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html" : "MII PR Ophthalmologie Anterior chamber flare",
     "StructureDefinition-mii-pr-ophthalmologie-tonometry.html" : "MII PR Ophthalmologie Tonometry"
   },
   {
@@ -314,6 +314,18 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-ophthalmologie-keratometry.html" : "MII PR Ophthalmologie Keratometry"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-macular-edema-method-snomedct",
+    "version" : "2028.0.0-alpha.1",
+    "status" : "draft",
+    "name" : "MII_VS_Ophthalmologie_Macular_Edema_Method_SNOMEDCT",
+    "title" : "MII VS Ophthalmologie Macular edema examination method [SNOMED CT]",
+    "description" : "Examination methods used to assess macular edema.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-measurement-quality-loinc-local",
@@ -378,7 +390,6 @@
     },
     "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html" : "MII PR Ophthalmologie Macular edema",
     "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html" : "MII PR Ophthalmologie Retinal vasculitis signs",
-    "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html" : "MII PR Ophthalmologie Optic disc swelling",
     "StructureDefinition-mii-pr-ophthalmologie-visual-acuity.html" : "MII PR Ophthalmologie Visual acuity"
   },
   {

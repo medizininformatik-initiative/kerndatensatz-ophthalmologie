@@ -40,17 +40,17 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Ophthalmologie_Provisional_Local_Concepts](CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md), [MII_EX_Ophthalmologie_IOP_Correction_Method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)... Show 31 more, [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_IG_Ophthalmologie](index.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Macular_Edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md), [MII_PR_Ophthalmologie_Optic_Disc_Swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md), [MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Axial_Length_Method_DICOM](ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_IOP_Correction_Method_Local](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md), [MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md), [MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md), [MII_VS_Ophthalmologie_Measurement_Quality_LOINC_Local](ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.md), [MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md) and [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Ophthalmologie_Provisional_Local_Concepts](CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md), [MII_EX_Ophthalmologie_IOP_Correction_Method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)... Show 32 more, [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_IG_Ophthalmologie](index.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Macular_Edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md), [MII_PR_Ophthalmologie_Optic_Disc_Diameter](StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.md), [MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Axial_Length_Method_DICOM](ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_IOP_Correction_Method_Local](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md), [MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md), [MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md), [MII_VS_Ophthalmologie_Macular_Edema_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-macular-edema-method-snomedct.md), [MII_VS_Ophthalmologie_Measurement_Quality_LOINC_Local](ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.md), [MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md) and [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-optic-disc-diameter](Observation-mii-exa-ophthalmologie-optic-disc-diameter.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 
 * These codes are excerpted from Digital Imaging and Communications in Medicine (DICOM) Standard, Part 16: Content Mapping Resource, Copyright © 2011 by the National Electrical Manufacturers Association.
 
-* [DICOM Controlled Terminology Definitions](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html): [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_VS_Ophthalmologie_Axial_Length_Method_DICOM](ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md) and [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md)
+* [DICOM Controlled Terminology Definitions](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html): [ImagingStudy/mii-exa-ophthalmologie-oct-imaging-study](ImagingStudy-mii-exa-ophthalmologie-oct-imaging-study.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_VS_Ophthalmologie_Axial_Length_Method_DICOM](ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md) and [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md)
 
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
@@ -60,12 +60,12 @@ This publication includes IP covered under the following statements.
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md)... Show 32 more, [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Macular_Edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md), [MII_PR_Ophthalmologie_Optic_Disc_Swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md), [MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-cells](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-flare](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md), [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-macular-edema](Observation-mii-exa-ophthalmologie-macular-edema.md), [Observation/mii-exa-ophthalmologie-optic-disc-swelling](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md)... Show 33 more, [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Macular_Edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md), [MII_PR_Ophthalmologie_Optic_Disc_Diameter](StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.md), [MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md), [MII_VS_Ophthalmologie_Macular_Edema_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-macular-edema-method-snomedct.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-cells](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-flare](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md), [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-macular-edema](Observation-mii-exa-ophthalmologie-macular-edema.md), [Observation/mii-exa-ophthalmologie-optic-disc-diameter](Observation-mii-exa-ophthalmologie-optic-disc-diameter.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [ActReason](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html): [Device/mii-exa-ophthalmologie-biometry-device](Device-mii-exa-ophthalmologie-biometry-device.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-cells](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md)... Show 11 more, [Observation/mii-exa-ophthalmologie-anterior-chamber-flare](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md), [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-macular-edema](Observation-mii-exa-ophthalmologie-macular-edema.md), [Observation/mii-exa-ophthalmologie-optic-disc-swelling](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md), [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md), [Patient/mii-exa-ophthalmologie-patient](Patient-mii-exa-ophthalmologie-patient.md) and [Practitioner/mii-exa-ophthalmologie-practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
+* [ActReason](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html): [Device/mii-exa-ophthalmologie-biometry-device](Device-mii-exa-ophthalmologie-biometry-device.md), [Device/mii-exa-ophthalmologie-oct-device](Device-mii-exa-ophthalmologie-oct-device.md)... Show 13 more, [ImagingStudy/mii-exa-ophthalmologie-oct-imaging-study](ImagingStudy-mii-exa-ophthalmologie-oct-imaging-study.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-cells](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-flare](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md), [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-macular-edema](Observation-mii-exa-ophthalmologie-macular-edema.md), [Observation/mii-exa-ophthalmologie-optic-disc-diameter](Observation-mii-exa-ophthalmologie-optic-disc-diameter.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md), [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md), [Patient/mii-exa-ophthalmologie-patient](Patient-mii-exa-ophthalmologie-patient.md) and [Practitioner/mii-exa-ophthalmologie-practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
 
 
 ### IG-Parametereinstellungen und Expansionsparameter
@@ -1008,8 +1008,40 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-ophthalmologie-macular-edema"
       },
       "name" : "MII EXA Ophthalmologie Macular edema",
-      "description" : "Macular edema present in the right eye.",
+      "description" : "Macular edema detected by optical coherence tomography in the right eye.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-macular-edema"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Device"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Device-mii-exa-ophthalmologie-oct-device.html"
+      }],
+      "reference" : {
+        "reference" : "Device/mii-exa-ophthalmologie-oct-device"
+      },
+      "name" : "MII EXA Ophthalmologie OCT device",
+      "description" : "Synthetic optical coherence tomography device.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ImagingStudy"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ImagingStudy-mii-exa-ophthalmologie-oct-imaging-study.html"
+      }],
+      "reference" : {
+        "reference" : "ImagingStudy/mii-exa-ophthalmologie-oct-imaging-study"
+      },
+      "name" : "MII EXA Ophthalmologie OCT imaging study",
+      "description" : "Synthetic posterior segment OCT study of the right eye referenced by the macular edema and optic disc diameter examples.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -1018,14 +1050,14 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-ophthalmologie-optic-disc-swelling.html"
+        "valueUri" : "Observation-mii-exa-ophthalmologie-optic-disc-diameter.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-ophthalmologie-optic-disc-swelling"
+        "reference" : "Observation/mii-exa-ophthalmologie-optic-disc-diameter"
       },
-      "name" : "MII EXA Ophthalmologie Optic disc swelling",
-      "description" : "Optic disc swelling absent in the right eye.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"
+      "name" : "MII EXA Ophthalmologie Optic disc diameter",
+      "description" : "Vertical optic disc diameter of 1.90 mm measured by OCT in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter"
     },
     {
       "extension" : [{
@@ -1168,7 +1200,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-ophthalmologie-macular-edema"
       },
       "name" : "MII PR Ophthalmologie Macular edema",
-      "description" : "Assessment of the presence or absence of macular edema.",
+      "description" : "Assessment of the presence status of macular edema, including the examination method and reference to an imaging study.",
       "exampleBoolean" : false
     },
     {
@@ -1178,13 +1210,13 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html"
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter"
       },
-      "name" : "MII PR Ophthalmologie Optic disc swelling",
-      "description" : "Assessment of the presence or absence of optic disc swelling.",
+      "name" : "MII PR Ophthalmologie Optic disc diameter",
+      "description" : "Measurement of the vertical diameter of the optic disc in millimeters using optical coherence tomography (OCT).",
       "exampleBoolean" : false
     },
     {
@@ -1361,6 +1393,22 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]",
       "description" : "Methods used to acquire keratometry measurements.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-macular-edema-method-snomedct.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-macular-edema-method-snomedct"
+      },
+      "name" : "MII VS Ophthalmologie Macular edema examination method [SNOMED CT]",
+      "description" : "Examination methods used to assess macular edema.",
       "exampleBoolean" : false
     },
     {

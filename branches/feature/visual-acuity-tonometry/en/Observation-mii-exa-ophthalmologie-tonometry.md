@@ -36,7 +36,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 > **component****code**: Ocular inspection finding regarding intraocular pressure**value**: Eye shows no signs of absent intraocular pressure on inspection
 
-> **component****MII EX Ophthalmologie IOP correction method**: Corneal-compensated intraocular pressure (IOPcc)**code**: Corrected intraocular pressure**value**: 15 mmHg (Details: UCUM codemm[Hg] = 'mm[Hg]')
+> **component****MII EX Ophthalmologie IOP correction method**: Intraocular pressure corrected for central corneal thickness**code**: Corrected intraocular pressure**value**: 15 mmHg (Details: UCUM codemm[Hg] = 'mm[Hg]')
 
 
 
@@ -159,8 +159,8 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "valueCodeableConcept" : {
         "coding" : [{
           "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
-          "code" : "iop-cc",
-          "display" : "Corneal-compensated intraocular pressure (IOPcc)"
+          "code" : "iop-cct-corrected",
+          "display" : "Intraocular pressure corrected for central corneal thickness"
         }]
       }
     }],

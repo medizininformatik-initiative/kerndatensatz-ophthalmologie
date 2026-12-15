@@ -885,8 +885,32 @@
         "reference" : "Observation/mii-exa-ophthalmologie-macular-edema"
       },
       "name" : "MII EXA Ophthalmologie Macular edema",
-      "description" : "Macular edema present in the right eye.",
+      "description" : "Macular edema detected by optical coherence tomography in the right eye.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-macular-edema"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Device"
+      }],
+      "reference" : {
+        "reference" : "Device/mii-exa-ophthalmologie-oct-device"
+      },
+      "name" : "MII EXA Ophthalmologie OCT device",
+      "description" : "Synthetic optical coherence tomography device.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ImagingStudy"
+      }],
+      "reference" : {
+        "reference" : "ImagingStudy/mii-exa-ophthalmologie-oct-imaging-study"
+      },
+      "name" : "MII EXA Ophthalmologie OCT imaging study",
+      "description" : "Synthetic posterior segment OCT study of the right eye referenced by the macular edema and optic disc diameter examples.",
+      "exampleBoolean" : true
     },
     {
       "extension" : [{
@@ -894,11 +918,11 @@
         "valueString" : "Observation"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-ophthalmologie-optic-disc-swelling"
+        "reference" : "Observation/mii-exa-ophthalmologie-optic-disc-diameter"
       },
-      "name" : "MII EXA Ophthalmologie Optic disc swelling",
-      "description" : "Optic disc swelling absent in the right eye.",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"
+      "name" : "MII EXA Ophthalmologie Optic disc diameter",
+      "description" : "Vertical optic disc diameter of 1.90 mm measured by OCT in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter"
     },
     {
       "extension" : [{
@@ -1005,7 +1029,7 @@
         "reference" : "StructureDefinition/mii-pr-ophthalmologie-macular-edema"
       },
       "name" : "MII PR Ophthalmologie Macular edema",
-      "description" : "Assessment of the presence or absence of macular edema.",
+      "description" : "Assessment of the presence status of macular edema, including the examination method and reference to an imaging study.",
       "exampleBoolean" : false
     },
     {
@@ -1014,10 +1038,10 @@
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter"
       },
-      "name" : "MII PR Ophthalmologie Optic disc swelling",
-      "description" : "Assessment of the presence or absence of optic disc swelling.",
+      "name" : "MII PR Ophthalmologie Optic disc diameter",
+      "description" : "Measurement of the vertical diameter of the optic disc in millimeters using optical coherence tomography (OCT).",
       "exampleBoolean" : false
     },
     {
@@ -1150,6 +1174,18 @@
       },
       "name" : "MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]",
       "description" : "Methods used to acquire keratometry measurements.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-macular-edema-method-snomedct"
+      },
+      "name" : "MII VS Ophthalmologie Macular edema examination method [SNOMED CT]",
+      "description" : "Examination methods used to assess macular edema.",
       "exampleBoolean" : false
     },
     {

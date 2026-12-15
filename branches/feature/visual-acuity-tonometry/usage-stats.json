@@ -96,8 +96,8 @@
         "title": "MII PR Ophthalmologie Macular edema"
       },
       {
-        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling",
-        "title": "MII PR Ophthalmologie Optic disc swelling"
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-diameter",
+        "title": "MII PR Ophthalmologie Optic disc diameter"
       },
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-retinal-vasculitis-signs",

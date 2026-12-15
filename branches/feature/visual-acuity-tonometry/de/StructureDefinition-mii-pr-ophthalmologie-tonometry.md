@@ -113,7 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T14:25:44+00:00",
+  "date" : "2026-12-15T15:01:08+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -156,6 +156,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "display" : "Germany"
     }]
   }],
+  "copyright" : "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "workflow",
@@ -195,7 +196,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
     {
       "id" : "Observation.status",
       "path" : "Observation.status",
-      "fixedCode" : "final"
+      "fixedCode" : "final",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.code",
@@ -206,19 +208,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
           "code" : "56844-4",
           "display" : "Intraocular pressure of Eye"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.subject",
       "path" : "Observation.subject",
-      "min" : 1
+      "min" : 1,
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Patient"]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.effective[x]",
       "path" : "Observation.effective[x]",
       "type" : [{
         "code" : "dateTime"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.value[x]",
@@ -239,7 +248,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       },
       "type" : [{
         "code" : "Quantity"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.value[x].system",
@@ -255,6 +265,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "id" : "Observation.bodySite",
       "path" : "Observation.bodySite",
       "min" : 1,
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct"
@@ -263,6 +274,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
     {
       "id" : "Observation.method",
       "path" : "Observation.method",
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-tonometry-measurement-method-snomedct"
@@ -274,7 +286,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "type" : [{
         "code" : "Reference",
         "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Device"]
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component",
@@ -292,7 +305,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "path" : "Observation.component",
       "sliceName" : "correctedIOP",
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:correctedIOP.extension",
@@ -315,7 +329,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "type" : [{
         "code" : "Extension",
         "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method"]
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:correctedIOP.code",
@@ -326,7 +341,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
           "code" : "iop-corrected",
           "display" : "Corrected intraocular pressure"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:correctedIOP.value[x]",
@@ -334,7 +350,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "min" : 1,
       "type" : [{
         "code" : "Quantity"
-      }]
+      }],
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:correctedIOP.value[x].system",
@@ -365,7 +382,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:bodyPosition.code",
@@ -376,7 +394,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
           "code" : "8361-8",
           "display" : "Body position with respect to gravity"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:bodyPosition.value[x]",
@@ -385,6 +404,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-body-position-snomedct"
@@ -409,7 +429,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:palpationFinding.code",
@@ -420,7 +441,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
           "code" : "palpation-finding",
           "display" : "Finding of digital palpation of intraocular pressure"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:palpationFinding.value[x]",
@@ -429,6 +451,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local"
@@ -453,7 +476,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:pupilStatus.code",
@@ -464,7 +488,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
           "code" : "pupil-status",
           "display" : "Pupil status"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:pupilStatus.value[x]",
@@ -473,6 +498,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local"
@@ -497,7 +523,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
         }]
       },
       "min" : 0,
-      "max" : "1"
+      "max" : "1",
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:ocularInspectionFinding.code",
@@ -508,7 +535,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
           "code" : "ocular-inspection-finding",
           "display" : "Ocular inspection finding regarding intraocular pressure"
         }]
-      }
+      },
+      "mustSupport" : true
     },
     {
       "id" : "Observation.component:ocularInspectionFinding.value[x]",
@@ -517,6 +545,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
       "type" : [{
         "code" : "CodeableConcept"
       }],
+      "mustSupport" : true,
       "binding" : {
         "strength" : "required",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local"

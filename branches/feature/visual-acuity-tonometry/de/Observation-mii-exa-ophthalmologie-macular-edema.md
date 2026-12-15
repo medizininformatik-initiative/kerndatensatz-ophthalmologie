@@ -26,6 +26,10 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **bodySite**: Structure of right eye proper (body structure)
 
+**method**: Optical coherence tomography of retina (procedure)
+
+**derivedFrom**: [ImagingStudy: identifier = urn:dicom:uid#DICOM Unique Id#urn:oid:2.25.295676331147342089450171443507354600049; status = available; modality = Ophthalmic Tomography (DICOM#OPT); started = 2026-12-10 10:05:00+0100](ImagingStudy-mii-exa-ophthalmologie-oct-imaging-study.md)
+
 
 
 ## Resource Content
@@ -70,7 +74,17 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       "code" : "1290032005",
       "display" : "Structure of right eye proper (body structure)"
     }]
-  }
+  },
+  "method" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "700070005",
+      "display" : "Optical coherence tomography of retina (procedure)"
+    }]
+  },
+  "derivedFrom" : [{
+    "reference" : "ImagingStudy/mii-exa-ophthalmologie-oct-imaging-study"
+  }]
 }
 
 ```

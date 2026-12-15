@@ -25,15 +25,15 @@ Diese Seite führt die Beispielinstanzen des Moduls **Ophthalmologie** auf.
 
 ### Makulaödem
 
-* [Makulaödem vorhanden](Observation-mii-exa-ophthalmologie-macular-edema.md)
+* [Makulaödem im OCT nachgewiesen](Observation-mii-exa-ophthalmologie-macular-edema.md)
 
 ### Vaskulitiszeichen
 
 * [Vaskulitiszeichen nicht vorhanden](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md)
 
-### Papillenschwellung
+### Papillendurchmesser
 
-* [Papillenschwellung nicht vorhanden](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md)
+* [Vertikaler Papillendurchmesser im OCT](Observation-mii-exa-ophthalmologie-optic-disc-diameter.md)
 
 ### Achsenlänge
 
@@ -43,9 +43,14 @@ Diese Seite führt die Beispielinstanzen des Moduls **Ophthalmologie** auf.
 
 * [Keratometrie des rechten Auges](Observation-mii-exa-ophthalmologie-keratometry.md)
 
+### Bildgebungsstudie
+
+* [Synthetische OCT-Bildgebungsstudie](ImagingStudy-mii-exa-ophthalmologie-oct-imaging-study.md)
+
 ### Gerät
 
 * [Synthetisches ophthalmologisches Messgerät](Device-mii-exa-ophthalmologie-biometry-device.md)
+* [Synthetisches OCT-Gerät](Device-mii-exa-ophthalmologie-oct-device.md)
 
 **Nur synthetische Daten** — alle Beispielinstanzen enthalten ausschließlich synthetische Daten.
 

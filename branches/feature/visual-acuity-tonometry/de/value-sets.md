@@ -49,7 +49,7 @@ Die Expansionsparameter sind im [Expansion Parameters Manifest](Parameters-mii-p
 * Parameter: default-canonical-version
   * Value: [MII PR Ophthalmologie Macular edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md)
 * Parameter: default-canonical-version
-  * Value: [MII PR Ophthalmologie Optic disc swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md)
+  * Value: [MII PR Ophthalmologie Optic disc diameter](StructureDefinition-mii-pr-ophthalmologie-optic-disc-diameter.md)
 * Parameter: default-canonical-version
   * Value: [MII PR Ophthalmologie Retinal vasculitis signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md)
 

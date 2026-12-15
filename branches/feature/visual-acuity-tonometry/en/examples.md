@@ -23,15 +23,15 @@ This page lists the example instances of the **Ophthalmology** module.
 
 ### Macular edema
 
-* [Macular edema present](Observation-mii-exa-ophthalmologie-macular-edema.md)
+* [Macular edema detected by OCT](Observation-mii-exa-ophthalmologie-macular-edema.md)
 
 ### Retinal vasculitis signs
 
 * [Retinal vasculitis signs absent](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md)
 
-### Optic disc swelling
+### Optic disc diameter
 
-* [Optic disc swelling absent](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md)
+* [Vertical optic disc diameter measured by OCT](Observation-mii-exa-ophthalmologie-optic-disc-diameter.md)
 
 ### Axial length
 
@@ -41,9 +41,14 @@ This page lists the example instances of the **Ophthalmology** module.
 
 * [Keratometry of the right eye](Observation-mii-exa-ophthalmologie-keratometry.md)
 
+### Imaging study
+
+* [Synthetic OCT imaging study](ImagingStudy-mii-exa-ophthalmologie-oct-imaging-study.md)
+
 ### Device
 
 * [Synthetic ophthalmic measurement device](Device-mii-exa-ophthalmologie-biometry-device.md)
+* [Synthetic OCT device](Device-mii-exa-ophthalmologie-oct-device.md)
 
 **Synthetic data only** — all example instances contain synthetic data.
 

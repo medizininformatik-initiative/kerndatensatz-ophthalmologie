@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImagingStudy xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-ophthalmologie-oct-imaging-study"/>
+  <meta>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImagingStudy mii-exa-ophthalmologie-oct-imaging-study</b></p><a name="mii-exa-ophthalmologie-oct-imaging-study"> </a><a name="hcmii-exa-ophthalmologie-oct-imaging-study"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>identifier</b>: <a href="http://terminology.hl7.org/6.2.0/NamingSystem-dui.html" title="An OID issued under DICOM OID rules. DICOM OIDs are represented as plain OIDs, with a prefix of &quot;urn:oid:&quot;. See https://www.dicomstandard.org/">DICOM Unique Id</a>/urn:oid:2.25.295676331147342089450171443507354600049</p><p><b>status</b>: Available</p><p><b>modality</b>: <a href="http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-OPT">DICOM: OPT</a> (Ophthalmic Tomography)</p><p><b>subject</b>: <a href="Patient-mii-exa-ophthalmologie-patient.html">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>started</b>: 2026-12-10 10:05:00+0100</p></div>
+  </text>
+  <identifier>
+    <system value="urn:dicom:uid"/>
+    <value value="urn:oid:2.25.295676331147342089450171443507354600049"/>
+  </identifier>
+  <status value="available"/>
+  <modality>
+    <system value="http://dicom.nema.org/resources/ontology/DCM"/>
+    <code value="OPT"/>
+    <display value="Ophthalmic Tomography"/>
+  </modality>
+  <subject>
+    <reference value="Patient/mii-exa-ophthalmologie-patient"/>
+  </subject>
+  <started value="2026-12-10T10:05:00+01:00"/>
+</ImagingStudy>
