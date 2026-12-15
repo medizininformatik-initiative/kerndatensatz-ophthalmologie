@@ -1,17 +1,6 @@
 # MII EX Ophthalmologie Refraction correction - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX Ophthalmologie Refraction correction**
-
 ## Extension: MII EX Ophthalmologie Refraktionskorrektur 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_EX_Ophthalmologie_Refraction_Correction |
-
-Komplexe Extension mit Refraktionswerten und Lochblendenverwendung für einen Refraktionskorrektur-Component.
 
 **Context of Use**
 
@@ -31,7 +20,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -43,11 +32,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Complex Extension: Complex extension containing refraction values and pinhole use for a refraction correction component.
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -60,10 +45,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Complex Extension: Complex extension containing refraction values and pinhole use for a refraction correction component.
 
  
 
@@ -126,7 +107,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

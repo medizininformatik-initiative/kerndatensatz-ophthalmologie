@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-ophthalmologie-anterior-chamber-cells"/>
+  <meta>
+    <profile value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-cells|2028.0.0-alpha.1"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-ophthalmologie-anterior-chamber-cells</b></p><a name="de-mii-exa-ophthalmologie-anterior-chamber-cells"> </a><a name="de-hcmii-exa-ophthalmologie-anterior-chamber-cells"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html">MII PR Ophthalmologie Anterior chamber cells</a> version: 2028.0.0-alpha.1</p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 246993000}">Anterior chamber cells (finding)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-ophthalmologie-patient.html">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-12-10 10:00:00+0100</p><p><b>performer</b>: <a href="Practitioner-mii-exa-ophthalmologie-practitioner.html">Anonymous Practitioner</a></p><p><b>value</b>: <span title="Codes:{http://snomed.info/sct 260405006}">Trace (qualifier value)</span></p><p><b>bodySite</b>: <span title="Codes:{http://snomed.info/sct 1290032005}">Structure of right eye proper (body structure)</span></p></div>
+  </text>
+  <status value="final"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="246993000"/>
+      <display value="Anterior chamber cells (finding)"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/mii-exa-ophthalmologie-patient"/>
+  </subject>
+  <effectiveDateTime value="2026-12-10T10:00:00+01:00"/>
+  <performer>
+    <reference value="Practitioner/mii-exa-ophthalmologie-practitioner"/>
+  </performer>
+  <valueCodeableConcept>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="260405006"/>
+      <display value="Trace (qualifier value)"/>
+    </coding>
+  </valueCodeableConcept>
+  <bodySite>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="1290032005"/>
+      <display value="Structure of right eye proper (body structure)"/>
+    </coding>
+  </bodySite>
+</Observation>

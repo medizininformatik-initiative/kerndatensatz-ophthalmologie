@@ -1,14 +1,6 @@
 # Home - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ImplementationGuide/mii-ig-ophthalmologie | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-11-12 | *Computable Name*:MII_IG_Ophthalmologie |
 
 ### Introduction
 
@@ -25,12 +17,12 @@ This specification describes the FHIR representation of the Core Dataset (CDS) m
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance for Researchers](researcher-guidance.md).

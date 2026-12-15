@@ -1,23 +1,10 @@
 # MII PR Ophthalmologie Visual acuity - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Ophthalmologie Visual acuity**
-
 ## Ressourcenprofil: MII PR Ophthalmologie Visual acuity 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-visual-acuity | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Ophthalmologie_Visual_Acuity |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Sehschärfeuntersuchung mit quantitativem Visuswert als Quantity oder Ratio oder qualitativem Visuswert als CodeableConcept. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* Examples for this Profil: [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.ophthalmologie|current/StructureDefinition/StructureDefinition-mii-pr-ophthalmologie-visual-acuity.json)
 
@@ -47,25 +34,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 3 elements(4 nested mandatory elements)
- Fixed: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x]
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -87,25 +55,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 3 elements(4 nested mandatory elements)
- Fixed: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.value[x]
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.value[x]
 
  
 
@@ -168,7 +117,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

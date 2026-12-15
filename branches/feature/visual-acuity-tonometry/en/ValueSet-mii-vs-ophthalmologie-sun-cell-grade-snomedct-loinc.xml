@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc"/>
+  <meta>
+    <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+      <valueCode value="CC-BY-4.0"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+      <extension url="packageId">
+        <valueId value="de.medizininformatikinitiative.kerndatensatz.ophthalmologie"/>
+      </extension>
+      <extension url="version">
+        <valueString value="2028.0.0-alpha.1"/>
+      </extension>
+      <extension url="uri">
+        <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"/>
+      </extension>
+    </extension>
+    <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc</b></p><a name="mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc"> </a><a name="hcmii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html">CRMI Shareable ValueSet</a></p></div><p>This value set includes codes based on the following rules:</p><ul><li>Include these codes as defined in <a href="http://www.snomed.org/"><code>http://snomed.info/sct</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="http://snomed.info/id/260413007">260413007</a></td><td>None (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/260405006">260405006</a></td><td>Trace (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/260347006">260347006</a></td><td>Present + out of ++++ (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/260348001">260348001</a></td><td>Present ++ out of ++++ (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/260349009">260349009</a></td><td>Present +++ out of ++++ (qualifier value)</td></tr><tr><td><a href="http://snomed.info/id/260350009">260350009</a></td><td>Present ++++ out of ++++ (qualifier value)</td></tr></table></li><li>Include these codes as defined in <a href="http://loinc.org"><code>http://loinc.org</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span><table class="none"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href="https://loinc.org/LA6577-6/">LA6577-6</a></td><td>Negative</td></tr><tr><td><a href="https://loinc.org/LA11832-5/">LA11832-5</a></td><td>Trace</td></tr><tr><td><a href="https://loinc.org/LA11841-6/">LA11841-6</a></td><td>1+</td></tr><tr><td><a href="https://loinc.org/LA11842-4/">LA11842-4</a></td><td>2+</td></tr><tr><td><a href="https://loinc.org/LA11843-2/">LA11843-2</a></td><td>3+</td></tr><tr><td><a href="https://loinc.org/LA11844-0/">LA11844-0</a></td><td>4+</td></tr></table></li></ul></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+    <valueCoding>
+      <system value="http://hl7.org/fhir/version-algorithm"/>
+      <code value="semver"/>
+      <display value="SemVer"/>
+    </valueCoding>
+  </extension>
+  <url value="https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc"/>
+  <version value="2028.0.0-alpha.1"/>
+  <name value="MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC"/>
+  <title value="MII VS Ophthalmologie SUN anterior chamber cell grade [SNOMED CT, LOINC]"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-15T14:25:44+00:00"/>
+  <publisher value="NUM-DIZ"/>
+  <contact>
+    <name value="NUM-DIZ"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.netzwerk-universitaetsmedizin.de"/>
+    </telecom>
+  </contact>
+  <description value="Grades of anterior chamber cells according to the SUN grading scale: 0, 0.5+, 1+, 2+, 3+ and 4+."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license."/>
+  <compose>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <concept>
+        <code value="260413007"/>
+        <display value="None (qualifier value)"/>
+      </concept>
+      <concept>
+        <code value="260405006"/>
+        <display value="Trace (qualifier value)"/>
+      </concept>
+      <concept>
+        <code value="260347006"/>
+        <display value="Present + out of ++++ (qualifier value)"/>
+      </concept>
+      <concept>
+        <code value="260348001"/>
+        <display value="Present ++ out of ++++ (qualifier value)"/>
+      </concept>
+      <concept>
+        <code value="260349009"/>
+        <display value="Present +++ out of ++++ (qualifier value)"/>
+      </concept>
+      <concept>
+        <code value="260350009"/>
+        <display value="Present ++++ out of ++++ (qualifier value)"/>
+      </concept>
+    </include>
+    <include>
+      <system value="http://loinc.org"/>
+      <concept>
+        <code value="LA6577-6"/>
+        <display value="Negative"/>
+      </concept>
+      <concept>
+        <code value="LA11832-5"/>
+        <display value="Trace"/>
+      </concept>
+      <concept>
+        <code value="LA11841-6"/>
+        <display value="1+"/>
+      </concept>
+      <concept>
+        <code value="LA11842-4"/>
+        <display value="2+"/>
+      </concept>
+      <concept>
+        <code value="LA11843-2"/>
+        <display value="3+"/>
+      </concept>
+      <concept>
+        <code value="LA11844-0"/>
+        <display value="4+"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

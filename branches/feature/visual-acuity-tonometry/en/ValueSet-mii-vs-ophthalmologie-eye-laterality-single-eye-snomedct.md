@@ -1,22 +1,16 @@
 # MII VS Ophthalmologie Eye laterality single eye [SNOMED CT] - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Ophthalmologie Eye laterality single eye [SNOMED CT]**
-
 ## ValueSet: MII VS Ophthalmologie Eye laterality single eye [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Anatomical location of the examined eye. 
 
  **References** 
 
+* [MII PR Ophthalmologie Anterior chamber cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md)
+* [MII PR Ophthalmologie Anterior chamber flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md)
+* [MII PR Ophthalmologie Axial length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md)
+* [MII PR Ophthalmologie Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md)
+* [MII PR Ophthalmologie Macular edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md)
+* [MII PR Ophthalmologie Optic disc swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md)
+* [MII PR Ophthalmologie Retinal vasculitis signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md)
 * [MII PR Ophthalmologie Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md)
 
 ### Logical Definition (CLD)
@@ -88,7 +82,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

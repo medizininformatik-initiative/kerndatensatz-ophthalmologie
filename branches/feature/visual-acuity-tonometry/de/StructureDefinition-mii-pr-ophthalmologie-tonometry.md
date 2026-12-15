@@ -1,22 +1,10 @@
 # MII PR Ophthalmologie Tonometry - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Ophthalmologie Tonometry**
-
 ## Ressourcenprofil: MII PR Ophthalmologie Tonometry 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Ophthalmologie_Tonometry |
-
- 
-Augeninnendruckmessung mit optional unkorrigiertem und korrigiertem IOD. Die Korrekturmethode wird am korrigierten Component dokumentiert. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md)
+* Examples for this Profil: [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.ophthalmologie|current/StructureDefinition/StructureDefinition-mii-pr-ophthalmologie-tonometry.json)
 
@@ -44,23 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 2 elements(5 nested mandatory elements)
- Fixed: 5 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -80,23 +51,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 2 elements(5 nested mandatory elements)
- Fixed: 5 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-iop-correction-method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component
 
  
 
@@ -159,7 +113,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-ophth
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

@@ -1,9 +1,5 @@
 # MII EXA Ophthalmologie patient - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Ophthalmologie patient**
-
 ## Example Patient: MII EXA Ophthalmologie patient
 
 -------

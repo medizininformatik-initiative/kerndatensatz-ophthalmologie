@@ -1,18 +1,6 @@
 # MII VS Ophthalmologie Ocular inspection finding [Local] - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Ophthalmologie Ocular inspection finding [Local]**
-
 ## ValueSet: MII VS Ophthalmologie Inspektionsbefund des Auges [Lokal] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-ocular-inspection-finding-local | *Version*:2028.0.0-alpha.1 |
-| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local |
-
- 
-Ocular inspection findings regarding signs of absent intraocular pressure. 
 
  **References** 
 
@@ -85,7 +73,7 @@ Ocular inspection findings regarding signs of absent intraocular pressure.
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

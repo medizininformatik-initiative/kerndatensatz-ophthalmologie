@@ -1,0 +1,79 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "mii-vs-ophthalmologie-axial-length-method-dicom",
+  "meta" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+      "valueCode" : "CC-BY-4.0"
+    },
+    {
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.ophthalmologie"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2028.0.0-alpha.1"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset"]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mii-vs-ophthalmologie-axial-length-method-dicom</b></p><a name=\"de-mii-vs-ophthalmologie-axial-length-method-dicom\"> </a><a name=\"de-hcmii-vs-ophthalmologie-axial-length-method-dicom\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html\">CRMI Shareable ValueSet</a></p></div><ul><li>Include these codes as defined in <a href=\"http://dicom.nema.org/resources/ontology/DCM\"><code>http://dicom.nema.org/resources/ontology/DCM</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 01, the version found through the package references\"> version &#x1F4E6;01</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a href=\"http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-111752\">111752</a></td><td>Optical</td><td>A method of obtaining ophthalmic axial measurements that uses light</td></tr><tr><td><a href=\"http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-111750\">111750</a></td><td>Ultrasound Contact</td><td>A method of obtaining ophthalmic axial measurements that uses ultrasound, and that requires applanation of the cornea</td></tr><tr><td><a href=\"http://hl7.org/fhir/R4/codesystem-dicom-dcim.html#dicom-dcim-111751\">111751</a></td><td>Ultrasound Immersion</td><td>A method of obtaining ophthalmic axial measurements that uses ultrasound, and that requires immersion of the patient's eye in fluid as he lies in a supine position</td></tr></table></li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  }],
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-axial-length-method-dicom",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_Axial_Length_Method_DICOM",
+  "title" : "MII VS Ophthalmologie Axial length measurement method [DICOM]",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-15T14:25:44+00:00",
+  "publisher" : "NUM-DIZ",
+  "contact" : [{
+    "name" : "NUM-DIZ",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.netzwerk-universitaetsmedizin.de"
+    }]
+  }],
+  "description" : "Methods used to measure ocular axial length: optical biometry, contact ultrasound and immersion ultrasound.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "http://dicom.nema.org/resources/ontology/DCM",
+      "concept" : [{
+        "code" : "111752",
+        "display" : "Optical"
+      },
+      {
+        "code" : "111750",
+        "display" : "Ultrasound Contact"
+      },
+      {
+        "code" : "111751",
+        "display" : "Ultrasound Immersion"
+      }]
+    }]
+  }
+}

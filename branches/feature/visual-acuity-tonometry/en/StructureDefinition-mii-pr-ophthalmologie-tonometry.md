@@ -1,18 +1,6 @@
 # MII PR Ophthalmologie Tonometry - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Ophthalmologie Tonometry**
-
 ## Resource Profile: MII PR Ophthalmologie Tonometry 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-10 | *Computable Name*:MII_PR_Ophthalmologie_Tonometry |
-
- 
-Intraocular pressure measurement with optional uncorrected and corrected intraocular pressure values. The correction method is documented in the corrected pressure component. 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -85,7 +73,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

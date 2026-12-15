@@ -1,19 +1,6 @@
 # MII VS Ophthalmologie Pupil status [SNOMED CT, Local] - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Ophthalmologie Pupil status [SNOMED CT, Local]**
-
 ## ValueSet: MII VS Ophthalmologie Pupil status [SNOMED CT, Local] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-pupil-status-snomedct-local | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-10 | *Computable Name*:MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Pupil status during ophthalmological examinations. 
 
  **References** 
 
@@ -89,7 +76,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

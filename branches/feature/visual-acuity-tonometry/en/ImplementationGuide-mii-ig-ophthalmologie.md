@@ -1,8 +1,5 @@
 # MII ImplementationGuide Resource - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* **MII ImplementationGuide Resource**
-
 ## MII ImplementationGuide Resource
 
 This ImplementationGuide resource defines the technical details of this publication, including dependencies and publishing parameters.
@@ -41,27 +38,32 @@ This publication includes IP covered under the following statements.
 
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Ophthalmologie_Provisional_Local_Concepts](CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md), [MII_EX_Ophthalmologie_IOP_Correction_Method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)... Show 18 more, [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_IG_Ophthalmologie](index.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_IOP_Correction_Method_Local](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md), [MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md), [MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md) and [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.2.0/CodeSystem-ISO3166Part1.html): [MII_CS_Ophthalmologie_Provisional_Local_Concepts](CodeSystem-mii-cs-ophthalmologie-provisional-local-concepts.md), [MII_EX_Ophthalmologie_IOP_Correction_Method](StructureDefinition-mii-ex-ophthalmologie-iop-correction-method.md)... Show 31 more, [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_IG_Ophthalmologie](index.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Macular_Edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md), [MII_PR_Ophthalmologie_Optic_Disc_Swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md), [MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Axial_Length_Method_DICOM](ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_IOP_Correction_Method_Local](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md), [MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md), [MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md), [MII_VS_Ophthalmologie_Measurement_Quality_LOINC_Local](ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.md), [MII_VS_Ophthalmologie_Ocular_Inspection_Finding_Local](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md) and [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+
+
+* These codes are excerpted from Digital Imaging and Communications in Medicine (DICOM) Standard, Part 16: Content Mapping Resource, Copyright © 2011 by the National Electrical Manufacturers Association.
+
+* [DICOM Controlled Terminology Definitions](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html): [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_VS_Ophthalmologie_Axial_Length_Method_DICOM](ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md) and [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md)
 
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* [LOINC](http://terminology.hl7.org/6.2.0/CodeSystem-v3-loinc.html): [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)... Show 5 more, [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [LOINC](http://terminology.hl7.org/6.2.0/CodeSystem-v3-loinc.html): [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md)... Show 12 more, [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Measurement_Quality_LOINC_Local](ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Test_Distance_Category_LOINC](ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md)... Show 14 more, [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [MII_EX_Ophthalmologie_Refraction_Correction](StructureDefinition-mii-ex-ophthalmologie-refraction-correction.md), [MII_PR_Ophthalmologie_Anterior_Chamber_Cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md)... Show 32 more, [MII_PR_Ophthalmologie_Anterior_Chamber_Flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md), [MII_PR_Ophthalmologie_Axial_Length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md), [MII_PR_Ophthalmologie_Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md), [MII_PR_Ophthalmologie_Macular_Edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md), [MII_PR_Ophthalmologie_Optic_Disc_Swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md), [MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md), [MII_PR_Ophthalmologie_Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md), [MII_PR_Ophthalmologie_Visual_Acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md), [MII_VS_Ophthalmologie_Body_Position_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md), [MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Including_Binocular_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md), [MII_VS_Ophthalmologie_Eye_Laterality_Single_Eye_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md), [MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md), [MII_VS_Ophthalmologie_Optotype_And_Chart_SNOMEDCT_LOINC_Local](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md), [MII_VS_Ophthalmologie_Pinhole_Use_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md), [MII_VS_Ophthalmologie_Presence_Status_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.md), [MII_VS_Ophthalmologie_Pupil_Status_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md), [MII_VS_Ophthalmologie_Qualitative_Visual_Acuity_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md), [MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local](ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md), [MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC](ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md), [MII_VS_Ophthalmologie_Tonometry_Measurement_Method_SNOMEDCT](ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-cells](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-flare](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md), [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-macular-edema](Observation-mii-exa-ophthalmologie-macular-edema.md), [Observation/mii-exa-ophthalmologie-optic-disc-swelling](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md) and [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [ActReason](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html): [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md), [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md), [Patient/mii-exa-ophthalmologie-patient](Patient-mii-exa-ophthalmologie-patient.md) and [Practitioner/mii-exa-ophthalmologie-practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
+* [ActReason](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html): [Device/mii-exa-ophthalmologie-biometry-device](Device-mii-exa-ophthalmologie-biometry-device.md), [Observation/mii-exa-ophthalmologie-anterior-chamber-cells](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md)... Show 11 more, [Observation/mii-exa-ophthalmologie-anterior-chamber-flare](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md), [Observation/mii-exa-ophthalmologie-axial-length](Observation-mii-exa-ophthalmologie-axial-length.md), [Observation/mii-exa-ophthalmologie-keratometry](Observation-mii-exa-ophthalmologie-keratometry.md), [Observation/mii-exa-ophthalmologie-macular-edema](Observation-mii-exa-ophthalmologie-macular-edema.md), [Observation/mii-exa-ophthalmologie-optic-disc-swelling](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md), [Observation/mii-exa-ophthalmologie-qualitative-visual-acuity](Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md), [Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md), [Observation/mii-exa-ophthalmologie-tonometry](Observation-mii-exa-ophthalmologie-tonometry.md), [Observation/mii-exa-ophthalmologie-visual-acuity](Observation-mii-exa-ophthalmologie-visual-acuity.md), [Patient/mii-exa-ophthalmologie-patient](Patient-mii-exa-ophthalmologie-patient.md) and [Practitioner/mii-exa-ophthalmologie-practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
 
 
 ### IG Parameter Settings and Expansion Parameters
@@ -300,490 +302,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2026+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "Release"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-ophthalmologie-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -791,7 +309,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1016,7 +534,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -1027,11 +545,33 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -1348,6 +888,86 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-anterior-chamber-cells.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-anterior-chamber-cells"
+      },
+      "name" : "MII EXA Ophthalmologie Anterior chamber cells",
+      "description" : "SUN grade 0.5+ in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-cells"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-anterior-chamber-flare.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-anterior-chamber-flare"
+      },
+      "name" : "MII EXA Ophthalmologie Anterior chamber flare",
+      "description" : "SUN grade 1+ in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-flare"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-axial-length.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-axial-length"
+      },
+      "name" : "MII EXA Ophthalmologie Axial length",
+      "description" : "Optically measured axial length of 24.10 mm in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-axial-length"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Device"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Device-mii-exa-ophthalmologie-biometry-device.html"
+      }],
+      "reference" : {
+        "reference" : "Device/mii-exa-ophthalmologie-biometry-device"
+      },
+      "name" : "MII EXA Ophthalmologie biometry device",
+      "description" : "Synthetic combined optical biometry and corneal tomography device.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-keratometry.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-keratometry"
+      },
+      "name" : "MII EXA Ophthalmologie Keratometry",
+      "description" : "Keratometry of the right eye with anterior corneal power, curvature radii and associated measurements.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-keratometry"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.html"
       }],
       "reference" : {
@@ -1372,6 +992,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "name" : "MII EXA Ophthalmologie left-eye tonometry",
       "description" : "Intraocular pressure measurement of the left eye with an uncorrected value of 16 mmHg and a corrected value of 15 mmHg.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-macular-edema.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-macular-edema"
+      },
+      "name" : "MII EXA Ophthalmologie Macular edema",
+      "description" : "Macular edema present in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-macular-edema"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-optic-disc-swelling.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-optic-disc-swelling"
+      },
+      "name" : "MII EXA Ophthalmologie Optic disc swelling",
+      "description" : "Optic disc swelling absent in the right eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"
     },
     {
       "extension" : [{
@@ -1412,6 +1064,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-ophthalmologie-retinal-vasculitis-signs"
+      },
+      "name" : "MII EXA Ophthalmologie Retinal vasculitis signs",
+      "description" : "No signs of retinal vasculitis in the left eye.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-retinal-vasculitis-signs"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Observation-mii-exa-ophthalmologie-visual-acuity.html"
       }],
       "reference" : {
@@ -1420,6 +1088,118 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "name" : "MII EXA Ophthalmologie right-eye decimal visual acuity",
       "description" : "Decimal visual acuity of 0.8 in the right eye with spectacle correction at far test distance.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-visual-acuity"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-cells"
+      },
+      "name" : "MII PR Ophthalmologie Anterior chamber cells",
+      "description" : "Assessment of anterior chamber cells according to the SUN grading scale.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-flare"
+      },
+      "name" : "MII PR Ophthalmologie Anterior chamber flare",
+      "description" : "Assessment of anterior chamber flare according to the SUN grading scale.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-axial-length.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-axial-length"
+      },
+      "name" : "MII PR Ophthalmologie Axial length",
+      "description" : "Measurement of the axial length of the eye.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-keratometry.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-keratometry"
+      },
+      "name" : "MII PR Ophthalmologie Keratometry",
+      "description" : "Keratometry measurements of one eye including corneal power, curvature radii and associated examination parameters.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-macular-edema.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-macular-edema"
+      },
+      "name" : "MII PR Ophthalmologie Macular edema",
+      "description" : "Assessment of the presence or absence of macular edema.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling"
+      },
+      "name" : "MII PR Ophthalmologie Optic disc swelling",
+      "description" : "Assessment of the presence or absence of optic disc swelling.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-ophthalmologie-retinal-vasculitis-signs"
+      },
+      "name" : "MII PR Ophthalmologie Retinal vasculitis signs",
+      "description" : "Assessment of clinical signs of retinal vasculitis.",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1460,6 +1240,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-axial-length-method-dicom"
+      },
+      "name" : "MII VS Ophthalmologie Axial length measurement method [DICOM]",
+      "description" : "Methods used to measure ocular axial length: optical biometry, contact ultrasound and immersion ultrasound.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-mii-vs-ophthalmologie-body-position-snomedct.html"
       }],
       "reference" : {
@@ -1467,6 +1263,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "name" : "MII VS Ophthalmologie Body position [SNOMED CT]",
       "description" : "Body positions of the patient during an ophthalmological examination.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-corneal-surface-snomedct"
+      },
+      "name" : "MII VS Ophthalmologie Corneal surface [SNOMED CT]",
+      "description" : "Corneal surface to which the measured refractive power relates: anterior, posterior or total corneal power.",
       "exampleBoolean" : false
     },
     {
@@ -1531,6 +1343,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "name" : "MII VS Ophthalmologie IOP palpation finding [Local]",
       "description" : "Findings of intraocular pressure assessment by digital palpation.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-keratometry-method-snomedct-local"
+      },
+      "name" : "MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]",
+      "description" : "Methods used to acquire keratometry measurements.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-measurement-quality-loinc-local"
+      },
+      "name" : "MII VS Ophthalmologie Measurement quality [LOINC, Local]",
+      "description" : "Usability of a measurement: valid, of limited usability or invalid.",
       "exampleBoolean" : false
     },
     {
@@ -1652,6 +1496,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc"
+      },
+      "name" : "MII VS Ophthalmologie SUN anterior chamber cell grade [SNOMED CT, LOINC]",
+      "description" : "Grades of anterior chamber cells according to the SUN grading scale: 0, 0.5+, 1+, 2+, 3+ and 4+.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc"
+      },
+      "name" : "MII VS Ophthalmologie SUN anterior chamber flare grade [SNOMED CT, LOINC]",
+      "description" : "Grades of anterior chamber flare according to the SUN grading scale: 0, 1+, 2+, 3+ and 4+.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.html"
       }],
       "reference" : {
@@ -1678,10 +1554,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -1699,10 +1571,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -1721,10 +1589,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -1742,10 +1606,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "researcher-guidance.html"
-          }],
           "nameUrl" : "researcher-guidance.html",
           "title" : "Guidance for Researchers",
           "_title" : {
@@ -1764,10 +1624,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -1786,10 +1642,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -1809,10 +1661,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -1831,10 +1679,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -1853,10 +1697,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "extensions.html"
-        }],
         "nameUrl" : "extensions.html",
         "title" : "Extensions",
         "_title" : {
@@ -1875,10 +1715,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -1897,10 +1733,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "search-parameters.html"
-        }],
         "nameUrl" : "search-parameters.html",
         "title" : "Search Parameters",
         "_title" : {
@@ -1919,10 +1751,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "operations.html"
-        }],
         "nameUrl" : "operations.html",
         "title" : "Operations",
         "_title" : {
@@ -1941,10 +1769,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -1963,10 +1787,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -1985,10 +1805,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "code-systems.html"
-        }],
         "nameUrl" : "code-systems.html",
         "title" : "Code Systems",
         "_title" : {
@@ -2007,10 +1823,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -2029,10 +1841,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -2051,10 +1859,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -2073,10 +1877,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -2095,10 +1895,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -2117,10 +1913,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-ophthalmologie.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-ophthalmologie.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -2139,10 +1931,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -2215,7 +2003,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

@@ -1,8 +1,5 @@
 # Beispiele - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Beispiele**
-
 ## Beispiele
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -17,6 +14,38 @@ Diese Seite führt die Beispielinstanzen des Moduls **Ophthalmologie** auf.
 ### Tonometrie
 
 * [Messung des Augeninnendrucks](Observation-mii-exa-ophthalmologie-tonometry.md)
+
+### Vorderkammerzellen
+
+* [Vorderkammerzellen — rechtes Auge](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md)
+
+### Tyndall-Reaktion
+
+* [Tyndall-Reaktion — rechtes Auge](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md)
+
+### Makulaödem
+
+* [Makulaödem vorhanden](Observation-mii-exa-ophthalmologie-macular-edema.md)
+
+### Vaskulitiszeichen
+
+* [Vaskulitiszeichen nicht vorhanden](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md)
+
+### Papillenschwellung
+
+* [Papillenschwellung nicht vorhanden](Observation-mii-exa-ophthalmologie-optic-disc-swelling.md)
+
+### Achsenlänge
+
+* [Optische Achsenlängenmessung](Observation-mii-exa-ophthalmologie-axial-length.md)
+
+### Keratometrie
+
+* [Keratometrie des rechten Auges](Observation-mii-exa-ophthalmologie-keratometry.md)
+
+### Gerät
+
+* [Synthetisches ophthalmologisches Messgerät](Device-mii-exa-ophthalmologie-biometry-device.md)
 
 **Nur synthetische Daten** — alle Beispielinstanzen enthalten ausschließlich synthetische Daten.
 

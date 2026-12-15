@@ -1,8 +1,5 @@
 # Value Sets - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* **Value Sets**
-
 ## Value Sets
 
 ### Value Sets
@@ -23,6 +20,8 @@ The expansion parameters are defined in the [Expansion Parameters Manifest](Para
   * Value: [Artifact Version Policy Codes v3.0.0](http://terminology.hl7.org/7.3.0/CodeSystem-artifact-version-policy-codes.html)
 * Parameter: default-canonical-version
   * Value: [CRMI Shareable CodeSystem](http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablecodesystem.html)
+* Parameter: system-version
+  * Value: [DICOM Controlled Terminology Definitions v01](http://hl7.org/fhir/R4/codesystem-dicom-dcim.html)
 * Parameter: default-canonical-version
   * Value: [CRMI Shareable ValueSet](http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablevalueset.html)
 * Parameter: system-version
@@ -34,9 +33,23 @@ The expansion parameters are defined in the [Expansion Parameters Manifest](Para
 * Parameter: default-canonical-version
   * Value: [CRMI ImplementationGuide](http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-implementationguide.html)
 * Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Anterior chamber cells](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Anterior chamber flare](StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Axial length](StructureDefinition-mii-pr-ophthalmologie-axial-length.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Keratometry](StructureDefinition-mii-pr-ophthalmologie-keratometry.md)
+* Parameter: default-canonical-version
   * Value: [MII PR Ophthalmologie Visual acuity](StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)
 * Parameter: default-canonical-version
   * Value: [MII PR Ophthalmologie Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Macular edema](StructureDefinition-mii-pr-ophthalmologie-macular-edema.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Optic disc swelling](StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Ophthalmologie Retinal vasculitis signs](StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md)
 
 The module's ValueSets are listed in the automatically generated [Artifacts Summary](artifacts.md).
 

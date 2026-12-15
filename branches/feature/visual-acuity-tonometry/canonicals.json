@@ -27,6 +27,55 @@
   "name" : "MII_EX_Ophthalmologie_Refraction_Correction"
 },
 {
+  "id" : "mii-pr-ophthalmologie-anterior-chamber-cells",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-cells",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Anterior_Chamber_Cells"
+},
+{
+  "id" : "mii-pr-ophthalmologie-anterior-chamber-flare",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-flare",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Anterior_Chamber_Flare"
+},
+{
+  "id" : "mii-pr-ophthalmologie-axial-length",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-axial-length",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Axial_Length"
+},
+{
+  "id" : "mii-pr-ophthalmologie-keratometry",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-keratometry",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Keratometry"
+},
+{
+  "id" : "mii-pr-ophthalmologie-macular-edema",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-macular-edema",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Macular_Edema"
+},
+{
+  "id" : "mii-pr-ophthalmologie-optic-disc-swelling",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Optic_Disc_Swelling"
+},
+{
+  "id" : "mii-pr-ophthalmologie-retinal-vasculitis-signs",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-retinal-vasculitis-signs",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_PR_Ophthalmologie_Retinal_Vasculitis_Signs"
+},
+{
   "id" : "mii-pr-ophthalmologie-tonometry",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry",
@@ -41,11 +90,25 @@
   "name" : "MII_PR_Ophthalmologie_Visual_Acuity"
 },
 {
+  "id" : "mii-vs-ophthalmologie-axial-length-method-dicom",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-axial-length-method-dicom",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_Axial_Length_Method_DICOM"
+},
+{
   "id" : "mii-vs-ophthalmologie-body-position-snomedct",
   "type" : "ValueSet",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-body-position-snomedct",
   "version" : "2028.0.0-alpha.1",
   "name" : "MII_VS_Ophthalmologie_Body_Position_SNOMEDCT"
+},
+{
+  "id" : "mii-vs-ophthalmologie-corneal-surface-snomedct",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-corneal-surface-snomedct",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_Corneal_Surface_SNOMEDCT"
 },
 {
   "id" : "mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct",
@@ -74,6 +137,20 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-iop-palpation-finding-local",
   "version" : "2028.0.0-alpha.1",
   "name" : "MII_VS_Ophthalmologie_IOP_Palpation_Finding_Local"
+},
+{
+  "id" : "mii-vs-ophthalmologie-keratometry-method-snomedct-local",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-keratometry-method-snomedct-local",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_Keratometry_Method_SNOMEDCT_Local"
+},
+{
+  "id" : "mii-vs-ophthalmologie-measurement-quality-loinc-local",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-measurement-quality-loinc-local",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_Measurement_Quality_LOINC_Local"
 },
 {
   "id" : "mii-vs-ophthalmologie-ocular-inspection-finding-local",
@@ -123,6 +200,20 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-refraction-correction-type-snomedct-local",
   "version" : "2028.0.0-alpha.1",
   "name" : "MII_VS_Ophthalmologie_Refraction_Correction_Type_SNOMEDCT_Local"
+},
+{
+  "id" : "mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_SUN_Cell_Grade_SNOMEDCT_LOINC"
+},
+{
+  "id" : "mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/ValueSet/mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc",
+  "version" : "2028.0.0-alpha.1",
+  "name" : "MII_VS_Ophthalmologie_SUN_Flare_Grade_SNOMEDCT_LOINC"
 },
 {
   "id" : "mii-vs-ophthalmologie-test-distance-category-loinc",

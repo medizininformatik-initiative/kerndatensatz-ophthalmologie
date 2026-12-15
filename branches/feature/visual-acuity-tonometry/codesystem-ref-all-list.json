@@ -1,5 +1,17 @@
 {
   "codeSystems" : [{
+    "url" : "http://dicom.nema.org/resources/ontology/DCM",
+    "version" : "01",
+    "status" : "active",
+    "name" : "DICOM Controlled Terminology Definitions",
+    "title" : null,
+    "description" : "DICOM Code Definitions (Coding Scheme Designator \"DCM\" Coding Scheme Version \"01\")",
+    "oids" : ["1.2.840.10008.2.16.4"],
+    "uses" : {
+    },
+    "ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.html" : "MII VS Ophthalmologie Axial length measurement method [DICOM]"
+  },
+  {
     "url" : "http://hl7.org/fhir/observation-status",
     "version" : "4.0.1",
     "status" : "active",
@@ -33,10 +45,13 @@
     "oids" : ["2.16.840.1.113883.6.1"],
     "uses" : {
     },
+    "ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.html" : "MII VS Ophthalmologie SUN anterior chamber flare grade [SNOMED CT, LOINC]",
+    "ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.html" : "MII VS Ophthalmologie Test distance category [LOINC]",
+    "ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.html" : "MII VS Ophthalmologie SUN anterior chamber cell grade [SNOMED CT, LOINC]",
+    "ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.html" : "MII VS Ophthalmologie Measurement quality [LOINC, Local]",
     "ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.html" : "MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]",
     "ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.html" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
-    "http://hl7.org/fhir/R4/valueset-observation-codes.html" : "LOINC Codes",
-    "ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.html" : "MII VS Ophthalmologie Test distance category [LOINC]"
+    "http://hl7.org/fhir/R4/valueset-observation-codes.html" : "LOINC Codes"
   },
   {
     "url" : "http://snomed.info/sct",
@@ -48,18 +63,22 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.html" : "MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]",
     "ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.html" : "MII VS Ophthalmologie Pinhole use [SNOMED CT]",
-    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.html" : "MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-body-position-snomedct.html" : "MII VS Ophthalmologie Body position [SNOMED CT]",
+    "ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.html" : "MII VS Ophthalmologie SUN anterior chamber cell grade [SNOMED CT, LOINC]",
+    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
+    "ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.html" : "MII VS Ophthalmologie Corneal surface [SNOMED CT]",
     "ValueSet-mii-vs-ophthalmologie-presence-status-snomedct.html" : "MII VS Ophthalmologie Presence status [SNOMED CT]",
+    "ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.html" : "MII VS Ophthalmologie Eye laterality including binocular [SNOMED CT]",
+    "ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.html" : "MII VS Ophthalmologie SUN anterior chamber flare grade [SNOMED CT, LOINC]",
+    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
     "ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.html" : "MII VS Ophthalmologie Eye laterality single eye [SNOMED CT]",
     "ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.html" : "MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]",
-    "ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.html" : "MII VS Ophthalmologie Eye laterality including binocular [SNOMED CT]",
     "ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.html" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
-    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
-    "ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.html" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]",
-    "ValueSet-mii-vs-ophthalmologie-body-position-snomedct.html" : "MII VS Ophthalmologie Body position [SNOMED CT]",
-    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes"
+    "ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.html" : "MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]",
+    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.html" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",
@@ -118,11 +137,13 @@
     "description" : "Local codes for ophthalmological concepts and observation components.",
     "uses" : {
     },
+    "ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.html" : "MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]",
     "ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.html" : "MII VS Ophthalmologie IOP correction method [Local]",
-    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
+    "ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.html" : "MII VS Ophthalmologie Measurement quality [LOINC, Local]",
     "ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.html" : "MII VS Ophthalmologie Ocular inspection finding [Local]",
-    "ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.html" : "MII VS Ophthalmologie IOP palpation finding [Local]",
     "ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.html" : "MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]",
+    "ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.html" : "MII VS Ophthalmologie IOP palpation finding [Local]",
+    "ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.html" : "MII VS Ophthalmologie Pupil status [SNOMED CT, Local]",
     "ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.html" : "MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]"
   },
   {

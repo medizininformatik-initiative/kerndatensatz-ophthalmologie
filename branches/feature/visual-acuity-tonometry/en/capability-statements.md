@@ -1,8 +1,5 @@
 # Capability Statements - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* **Capability Statements**
-
 ## Capability Statements
 
 ### Capability Statements

@@ -1,0 +1,291 @@
+{
+  "resourceType" : "Observation",
+  "id" : "mii-exa-ophthalmologie-keratometry",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-keratometry|2028.0.0-alpha.1"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
+  },
+  "language" : "de",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"de\" lang=\"de\"><hr/><p><b>German</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-ophthalmologie-keratometry</b></p><a name=\"de-mii-exa-ophthalmologie-keratometry\"> </a><a name=\"de-hcmii-exa-ophthalmologie-keratometry\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-mii-pr-ophthalmologie-keratometry.html\">MII PR Ophthalmologie Keratometry</a> version: 2028.0.0-alpha.1</p><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 95298-6}\">Keratometry panel</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-ophthalmologie-patient.html\">Anonymous Patient (no stated gender), DoB Unknown</a></p><p><b>effective</b>: 2026-12-10 10:30:00+0100</p><p><b>performer</b>: <a href=\"Practitioner-mii-exa-ophthalmologie-practitioner.html\">Anonymous Practitioner</a></p><p><b>bodySite</b>: <span title=\"Codes:{http://snomed.info/sct 1290032005}\">Structure of right eye proper (body structure)</span></p><p><b>method</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts scheimpflug-tomography}\">Scheimpflug tomography</span></p><p><b>device</b>: <a href=\"Device-mii-exa-ophthalmologie-biometry-device.html\">Device: status = active</a></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts corneal-surface}\">Corneal surface</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 20977007}\">Structure of anterior surface of cornea (body structure)</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 699664006}\">Keratometry flat power</span></p><p><b>value</b>: 43 dpt<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code[diop] = '[diop]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 699666008}\">Keratometry flat axis (observable entity)</span></p><p><b>value</b>: 90 °<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codedeg = 'deg')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 699662005}\">Keratometry steep power</span></p><p><b>value</b>: 44 dpt<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code[diop] = '[diop]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 699663000}\">Keratometry steep axis</span></p><p><b>value</b>: 180 °<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codedeg = 'deg')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-mean-power}\">Mean keratometric power</span></p><p><b>value</b>: 43.5 dpt<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code[diop] = '[diop]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-astigmatism}\">Corneal astigmatism magnitude</span></p><p><b>value</b>: 1 dpt<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code[diop] = '[diop]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-flat-radius}\">Flat corneal curvature radius</span></p><p><b>value</b>: 7.849 mm<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm = 'mm')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-steep-radius}\">Steep corneal curvature radius</span></p><p><b>value</b>: 7.67 mm<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm = 'mm')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-mean-radius}\">Mean corneal curvature radius</span></p><p><b>value</b>: 7.7595 mm<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm = 'mm')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometric-index}\">Keratometric refractive index</span></p><p><b>value</b>: 1.3375 1<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code1 = '1')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-measurement-zone-diameter}\">Keratometry measurement zone diameter</span></p><p><b>value</b>: 3 mm<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm = 'mm')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 251713001}\">Horizontal corneal diameter</span></p><p><b>value</b>: 11.8 mm<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm = 'mm')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts keratometry-maximum-power}\">Maximum keratometric power</span></p><p><b>value</b>: 44.5 dpt<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code[diop] = '[diop]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts thinnest-corneal-thickness}\">Thinnest corneal thickness</span></p><p><b>value</b>: 535 µm<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codeum = 'um')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts measurement-quality}\">Measurement quality</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA37194-0}\">Valid</span></p></blockquote></div>"
+  },
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://loinc.org",
+      "code" : "95298-6",
+      "display" : "Keratometry panel"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/mii-exa-ophthalmologie-patient"
+  },
+  "effectiveDateTime" : "2026-12-10T10:30:00+01:00",
+  "performer" : [{
+    "reference" : "Practitioner/mii-exa-ophthalmologie-practitioner"
+  }],
+  "bodySite" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "1290032005",
+      "display" : "Structure of right eye proper (body structure)"
+    }]
+  },
+  "method" : {
+    "coding" : [{
+      "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+      "code" : "scheimpflug-tomography",
+      "display" : "Scheimpflug tomography"
+    }]
+  },
+  "device" : {
+    "reference" : "Device/mii-exa-ophthalmologie-biometry-device"
+  },
+  "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "corneal-surface",
+        "display" : "Corneal surface"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "20977007",
+        "display" : "Structure of anterior surface of cornea (body structure)"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "699664006",
+        "display" : "Keratometry flat power"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 43,
+      "unit" : "dpt",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "[diop]"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "699666008",
+        "display" : "Keratometry flat axis (observable entity)"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 90,
+      "unit" : "°",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "deg"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "699662005",
+        "display" : "Keratometry steep power"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 44,
+      "unit" : "dpt",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "[diop]"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "699663000",
+        "display" : "Keratometry steep axis"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 180,
+      "unit" : "°",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "deg"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-mean-power",
+        "display" : "Mean keratometric power"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 43.5,
+      "unit" : "dpt",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "[diop]"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-astigmatism",
+        "display" : "Corneal astigmatism magnitude"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 1,
+      "unit" : "dpt",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "[diop]"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-flat-radius",
+        "display" : "Flat corneal curvature radius"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 7.849,
+      "unit" : "mm",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mm"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-steep-radius",
+        "display" : "Steep corneal curvature radius"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 7.67,
+      "unit" : "mm",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mm"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-mean-radius",
+        "display" : "Mean corneal curvature radius"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 7.7595,
+      "unit" : "mm",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mm"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometric-index",
+        "display" : "Keratometric refractive index"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 1.3375,
+      "unit" : "1",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "1"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-measurement-zone-diameter",
+        "display" : "Keratometry measurement zone diameter"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 3,
+      "unit" : "mm",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mm"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "251713001",
+        "display" : "Horizontal corneal diameter"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 11.8,
+      "unit" : "mm",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "mm"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "keratometry-maximum-power",
+        "display" : "Maximum keratometric power"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 44.5,
+      "unit" : "dpt",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "[diop]"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "thinnest-corneal-thickness",
+        "display" : "Thinnest corneal thickness"
+      }]
+    },
+    "valueQuantity" : {
+      "value" : 535,
+      "unit" : "µm",
+      "system" : "http://unitsofmeasure.org",
+      "code" : "um"
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts",
+        "code" : "measurement-quality",
+        "display" : "Measurement quality"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://loinc.org",
+        "code" : "LA37194-0",
+        "display" : "Valid"
+      }]
+    }
+  }]
+}

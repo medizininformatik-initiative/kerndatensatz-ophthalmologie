@@ -1,23 +1,13 @@
 # MII CS Ophthalmologie Provisional local concepts - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Ophthalmologie Provisional local concepts**
-
 ## CodeSystem: MII CS Ophthalmologie Provisional local concepts 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/CodeSystem/mii-cs-ophthalmologie-provisional-local-concepts | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-10 | *Computable Name*:MII_CS_Ophthalmologie_Provisional_Local_Concepts |
-
- 
-Local codes for ophthalmological concepts and observation components. 
 
 This Code system is referenced in the definition of the following value sets:
 
 * [MII VS Ophthalmologie IOP correction method [Local]](ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md)
 * [MII VS Ophthalmologie IOP palpation finding [Local]](ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md)
+* [MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]](ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md)
+* [MII VS Ophthalmologie Measurement quality [LOINC, Local]](ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.md)
 * [MII VS Ophthalmologie Ocular inspection finding [Local]](ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md)
 * [MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]](ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md)
 * [MII VS Ophthalmologie Pupil status [SNOMED CT, Local]](ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md)
@@ -84,7 +74,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -129,7 +119,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : true,
   "content" : "complete",
-  "count" : 24,
+  "count" : 39,
   "concept" : [{
     "code" : "iop-cc",
     "display" : "Corneal-compensated intraocular pressure (IOPcc)"
@@ -225,6 +215,66 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "refraction-correction",
     "display" : "Refraction correction"
+  },
+  {
+    "code" : "optical-biometry-keratometry",
+    "display" : "Optical biometry with keratometry"
+  },
+  {
+    "code" : "placido-corneal-topography",
+    "display" : "Placido-based corneal topography"
+  },
+  {
+    "code" : "scheimpflug-tomography",
+    "display" : "Scheimpflug tomography"
+  },
+  {
+    "code" : "measurement-limited",
+    "display" : "Measurement of limited usability"
+  },
+  {
+    "code" : "corneal-surface",
+    "display" : "Corneal surface"
+  },
+  {
+    "code" : "keratometry-mean-power",
+    "display" : "Mean keratometric power"
+  },
+  {
+    "code" : "keratometry-astigmatism",
+    "display" : "Corneal astigmatism magnitude"
+  },
+  {
+    "code" : "keratometry-flat-radius",
+    "display" : "Flat corneal curvature radius"
+  },
+  {
+    "code" : "keratometry-steep-radius",
+    "display" : "Steep corneal curvature radius"
+  },
+  {
+    "code" : "keratometry-mean-radius",
+    "display" : "Mean corneal curvature radius"
+  },
+  {
+    "code" : "keratometric-index",
+    "display" : "Keratometric refractive index"
+  },
+  {
+    "code" : "keratometry-measurement-zone-diameter",
+    "display" : "Keratometry measurement zone diameter"
+  },
+  {
+    "code" : "keratometry-maximum-power",
+    "display" : "Maximum keratometric power"
+  },
+  {
+    "code" : "thinnest-corneal-thickness",
+    "display" : "Thinnest corneal thickness"
+  },
+  {
+    "code" : "measurement-quality",
+    "display" : "Measurement quality"
   }]
 }
 

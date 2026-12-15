@@ -76,6 +76,34 @@
   "profiles": {
     "Observation": [
       {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-cells",
+        "title": "MII PR Ophthalmologie Anterior chamber cells"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-anterior-chamber-flare",
+        "title": "MII PR Ophthalmologie Anterior chamber flare"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-axial-length",
+        "title": "MII PR Ophthalmologie Axial length"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-keratometry",
+        "title": "MII PR Ophthalmologie Keratometry"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-macular-edema",
+        "title": "MII PR Ophthalmologie Macular edema"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-optic-disc-swelling",
+        "title": "MII PR Ophthalmologie Optic disc swelling"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-retinal-vasculitis-signs",
+        "title": "MII PR Ophthalmologie Retinal vasculitis signs"
+      },
+      {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-pr-ophthalmologie-tonometry",
         "title": "MII PR Ophthalmologie Tonometry"
       },
@@ -181,19 +209,20 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
       "CodeSystem.meta",

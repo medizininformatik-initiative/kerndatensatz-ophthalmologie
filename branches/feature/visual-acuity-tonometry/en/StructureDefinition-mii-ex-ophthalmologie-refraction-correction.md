@@ -1,17 +1,6 @@
 # MII EX Ophthalmologie Refraction correction - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Ophthalmologie Refraction correction**
-
 ## Extension: MII EX Ophthalmologie Refraction correction 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-ophthalmologie/StructureDefinition/mii-ex-ophthalmologie-refraction-correction | *Version*:2028.0.0-alpha.1 |
-| Draft as of 2026-12-10 | *Computable Name*:MII_EX_Ophthalmologie_Refraction_Correction |
-
-Complex extension containing refraction values and pinhole use for a refraction correction component.
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -89,7 +78,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-ophthalmol
   },
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T13:09:05+00:00",
+  "date" : "2026-12-15T14:25:44+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

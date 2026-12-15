@@ -72,6 +72,13 @@ FHIR-Instanz (JSON oder XML)
 Profil dieses Leitfadens (optional)
 
 - keines: der Validator nutzt meta.profile der Instanz -
+MII PR Ophthalmologie Vorderkammerzellen (Observation)
+MII PR Ophthalmologie Tyndall-Reaktion (Observation)
+MII PR Ophthalmologie Achsenlänge (Observation)
+MII PR Ophthalmologie Keratometrie (Observation)
+MII PR Ophthalmologie Makulaödem (Observation)
+MII PR Ophthalmologie Papillenschwellung (Observation)
+MII PR Ophthalmologie Vaskulitiszeichen (Observation)
 MII PR Ophthalmologie Tonometrie (Observation)
 MII PR Ophthalmologie Visus (Observation)
 

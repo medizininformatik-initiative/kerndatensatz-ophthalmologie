@@ -1,9 +1,5 @@
 # MII EXA Ophthalmologie left-eye tonometry - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Ophthalmologie left-eye tonometry**
-
 ## Beispiel Observation: MII EXA Ophthalmologie left-eye tonometry
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Ophthalmologie Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md) version: 2028.0.0-alpha.1
+Profil: [MII PR Ophthalmologie Tonometry](StructureDefinition-mii-pr-ophthalmologie-tonometry.md) version: 2028.0.0-alpha.1
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
 
@@ -24,7 +20,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **effective**: 2026-11-24 12:00:00+0100
 
-**performer**: [Practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
+**performer**: [Anonymous Practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
 
 **value**: 16 mmHg (Details: UCUM codemm[Hg] = 'mm[Hg]')
 

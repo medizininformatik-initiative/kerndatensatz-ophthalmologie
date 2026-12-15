@@ -1,8 +1,5 @@
 # Guidance - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 This section collects the domain guidance for implementing and using the **Ophthalmologie** module.

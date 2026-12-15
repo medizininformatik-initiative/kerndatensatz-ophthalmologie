@@ -3,27 +3,27 @@
 ## Pages
 
 * [Home](en/index.md)
-* [Downloads](en/downloads.md)
-* [Changelog](en/changes.md)
-* [Metadata Overview](en/metadata.md)
-* [Logical Models](en/logical-models.md)
-* [Guidance for Implementers](en/implementer-guidance.md)
-* [Versioning](en/version-history.md)
-* [Extensions](en/extensions.md)
-* [Operations](en/operations.md)
-* [Code Systems](en/code-systems.md)
+* [Examples](en/examples.md)
 * [](en/validate.md)
+* [Code Systems](en/code-systems.md)
+* [Downloads](en/downloads.md)
+* [Translation Information](en/translationinfo.md)
+* [Guidance for Implementers](en/implementer-guidance.md)
+* [Extensions](en/extensions.md)
+* [Search Parameters](en/search-parameters.md)
 * [Guidance for Researchers](en/researcher-guidance.md)
+* [Operations](en/operations.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Value Sets](en/value-sets.md)
+* [Versioning](en/version-history.md)
 * [UML Diagrams](en/uml-diagrams.md)
 * [Profiles](en/profiles.md)
-* [Examples](en/examples.md)
 * [Guidance](en/guidance.md)
-* [Search Parameters](en/search-parameters.md)
-* [Value Sets](en/value-sets.md)
+* [Changelog](en/changes.md)
+* [Logical Models](en/logical-models.md)
+* [Metadata Overview](en/metadata.md)
 * [Security and Privacy](en/security-and-privacy.md)
 * [Capability Statements](en/capability-statements.md)
-* [Artifacts Summary](en/artifacts.md)
-* [Translation Information](en/translationinfo.md)
 
 ## Resources
 
@@ -33,11 +33,15 @@
 
 ### ValueSets
 
+* [MII VS Ophthalmologie Axial length measurement method [DICOM]](en/ValueSet-mii-vs-ophthalmologie-axial-length-method-dicom.md)
 * [MII VS Ophthalmologie Body position [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-body-position-snomedct.md)
+* [MII VS Ophthalmologie Corneal surface [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-corneal-surface-snomedct.md)
 * [MII VS Ophthalmologie Eye laterality including binocular [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-eye-laterality-incl-binocular-snomedct.md)
 * [MII VS Ophthalmologie Eye laterality single eye [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-eye-laterality-single-eye-snomedct.md)
 * [MII VS Ophthalmologie IOP correction method [Local]](en/ValueSet-mii-vs-ophthalmologie-iop-correction-method-local.md)
 * [MII VS Ophthalmologie IOP palpation finding [Local]](en/ValueSet-mii-vs-ophthalmologie-iop-palpation-finding-local.md)
+* [MII VS Ophthalmologie Keratometry measurement method [SNOMED CT, Local]](en/ValueSet-mii-vs-ophthalmologie-keratometry-method-snomedct-local.md)
+* [MII VS Ophthalmologie Measurement quality [LOINC, Local]](en/ValueSet-mii-vs-ophthalmologie-measurement-quality-loinc-local.md)
 * [MII VS Ophthalmologie Ocular inspection finding [Local]](en/ValueSet-mii-vs-ophthalmologie-ocular-inspection-finding-local.md)
 * [MII VS Ophthalmologie Optotype and chart [SNOMED CT, LOINC, Local]](en/ValueSet-mii-vs-ophthalmologie-optotype-and-chart-snomedct-loinc-local.md)
 * [MII VS Ophthalmologie Pinhole use [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-pinhole-use-snomedct.md)
@@ -45,11 +49,20 @@
 * [MII VS Ophthalmologie Pupil status [SNOMED CT, Local]](en/ValueSet-mii-vs-ophthalmologie-pupil-status-snomedct-local.md)
 * [MII VS Ophthalmologie Qualitative visual acuity [SNOMED CT, LOINC]](en/ValueSet-mii-vs-ophthalmologie-qualitative-visual-acuity-snomedct-loinc.md)
 * [MII VS Ophthalmologie Refraction correction type [SNOMED CT, Local]](en/ValueSet-mii-vs-ophthalmologie-refraction-correction-type-snomedct-local.md)
+* [MII VS Ophthalmologie SUN anterior chamber cell grade [SNOMED CT, LOINC]](en/ValueSet-mii-vs-ophthalmologie-sun-cell-grade-snomedct-loinc.md)
+* [MII VS Ophthalmologie SUN anterior chamber flare grade [SNOMED CT, LOINC]](en/ValueSet-mii-vs-ophthalmologie-sun-flare-grade-snomedct-loinc.md)
 * [MII VS Ophthalmologie Test distance category [LOINC]](en/ValueSet-mii-vs-ophthalmologie-test-distance-category-loinc.md)
 * [MII VS Ophthalmologie Tonometry measurement method [SNOMED CT]](en/ValueSet-mii-vs-ophthalmologie-tonometry-measurement-method-snomedct.md)
 
 ### Resource Profiles
 
+* [MII PR Ophthalmologie Anterior chamber cells](en/StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-cells.md)
+* [MII PR Ophthalmologie Anterior chamber flare](en/StructureDefinition-mii-pr-ophthalmologie-anterior-chamber-flare.md)
+* [MII PR Ophthalmologie Axial length](en/StructureDefinition-mii-pr-ophthalmologie-axial-length.md)
+* [MII PR Ophthalmologie Keratometry](en/StructureDefinition-mii-pr-ophthalmologie-keratometry.md)
+* [MII PR Ophthalmologie Macular edema](en/StructureDefinition-mii-pr-ophthalmologie-macular-edema.md)
+* [MII PR Ophthalmologie Optic disc swelling](en/StructureDefinition-mii-pr-ophthalmologie-optic-disc-swelling.md)
+* [MII PR Ophthalmologie Retinal vasculitis signs](en/StructureDefinition-mii-pr-ophthalmologie-retinal-vasculitis-signs.md)
 * [MII PR Ophthalmologie Tonometry](en/StructureDefinition-mii-pr-ophthalmologie-tonometry.md)
 * [MII PR Ophthalmologie Visual acuity](en/StructureDefinition-mii-pr-ophthalmologie-visual-acuity.md)
 
@@ -68,7 +81,15 @@
 
 ### Examples
 
+* [mii-exa-ophthalmologie-biometry-device (Device)](en/Device-mii-exa-ophthalmologie-biometry-device.md)
+* [mii-exa-ophthalmologie-anterior-chamber-cells (Observation)](en/Observation-mii-exa-ophthalmologie-anterior-chamber-cells.md)
+* [mii-exa-ophthalmologie-anterior-chamber-flare (Observation)](en/Observation-mii-exa-ophthalmologie-anterior-chamber-flare.md)
+* [mii-exa-ophthalmologie-axial-length (Observation)](en/Observation-mii-exa-ophthalmologie-axial-length.md)
+* [mii-exa-ophthalmologie-keratometry (Observation)](en/Observation-mii-exa-ophthalmologie-keratometry.md)
+* [mii-exa-ophthalmologie-macular-edema (Observation)](en/Observation-mii-exa-ophthalmologie-macular-edema.md)
+* [mii-exa-ophthalmologie-optic-disc-swelling (Observation)](en/Observation-mii-exa-ophthalmologie-optic-disc-swelling.md)
 * [mii-exa-ophthalmologie-qualitative-visual-acuity (Observation)](en/Observation-mii-exa-ophthalmologie-qualitative-visual-acuity.md)
+* [mii-exa-ophthalmologie-retinal-vasculitis-signs (Observation)](en/Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.md)
 * [mii-exa-ophthalmologie-tonometry (Observation)](en/Observation-mii-exa-ophthalmologie-tonometry.md)
 * [mii-exa-ophthalmologie-visual-acuity (Observation)](en/Observation-mii-exa-ophthalmologie-visual-acuity.md)
 * [mii-exa-ophthalmologie-patient (Patient)](en/Patient-mii-exa-ophthalmologie-patient.md)

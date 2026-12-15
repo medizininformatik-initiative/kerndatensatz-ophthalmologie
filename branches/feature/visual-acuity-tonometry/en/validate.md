@@ -72,6 +72,13 @@ FHIR instance (JSON or XML)
 Profile of this guide (optional)
 
 - none: the validator uses the instance's meta.profile -
+MII PR Ophthalmologie Anterior chamber cells (Observation)
+MII PR Ophthalmologie Anterior chamber flare (Observation)
+MII PR Ophthalmologie Axial length (Observation)
+MII PR Ophthalmologie Keratometry (Observation)
+MII PR Ophthalmologie Macular edema (Observation)
+MII PR Ophthalmologie Optic disc swelling (Observation)
+MII PR Ophthalmologie Retinal vasculitis signs (Observation)
 MII PR Ophthalmologie Tonometry (Observation)
 MII PR Ophthalmologie Visual acuity (Observation)
 

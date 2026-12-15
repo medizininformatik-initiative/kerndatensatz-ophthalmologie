@@ -1,9 +1,5 @@
 # MII EXA Ophthalmologie right-eye decimal visual acuity - MII Implementation Guide Ophthalmologie v2028.0.0-alpha.1
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Ophthalmologie right-eye decimal visual acuity**
-
 ## Example Observation: MII EXA Ophthalmologie right-eye decimal visual acuity
 
 -------
@@ -24,7 +20,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **effective**: 2026-11-24 12:15:00+0100
 
-**performer**: [Practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
+**performer**: [Anonymous Practitioner](Practitioner-mii-exa-ophthalmologie-practitioner.md)
 
 **value**: 0.8 1 (Details: UCUM code1 = '1')
 
