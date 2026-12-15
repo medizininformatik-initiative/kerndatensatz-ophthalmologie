@@ -12,5 +12,37 @@ This page lists the example instances of the **Ophthalmology** module.
 
 - [Intraocular pressure measurement](Observation-mii-exa-ophthalmologie-tonometry.html)
 
+### Anterior chamber cells
+
+- [Anterior chamber cells — right eye](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.html)
+
+### Anterior chamber flare
+
+- [Anterior chamber flare — right eye](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.html)
+
+### Macular edema
+
+- [Macular edema present](Observation-mii-exa-ophthalmologie-macular-edema.html)
+
+### Retinal vasculitis signs
+
+- [Retinal vasculitis signs absent](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.html)
+
+### Optic disc swelling
+
+- [Optic disc swelling absent](Observation-mii-exa-ophthalmologie-optic-disc-swelling.html)
+
+### Axial length
+
+- [Optical axial length measurement](Observation-mii-exa-ophthalmologie-axial-length.html)
+
+### Keratometry
+
+- [Keratometry of the right eye](Observation-mii-exa-ophthalmologie-keratometry.html)
+
+### Device
+
+- [Synthetic ophthalmic measurement device](Device-mii-exa-ophthalmologie-biometry-device.html)
+
 {:.bg-warning}
 **Synthetic data only** — all example instances contain synthetic data.

@@ -12,6 +12,38 @@ Diese Seite führt die Beispielinstanzen des Moduls **Ophthalmologie** auf.
 
 - [Messung des Augeninnendrucks](Observation-mii-exa-ophthalmologie-tonometry.html)
 
+### Vorderkammerzellen
+
+- [Vorderkammerzellen — rechtes Auge](Observation-mii-exa-ophthalmologie-anterior-chamber-cells.html)
+
+### Tyndall-Reaktion
+
+- [Tyndall-Reaktion — rechtes Auge](Observation-mii-exa-ophthalmologie-anterior-chamber-flare.html)
+
+### Makulaödem
+
+- [Makulaödem vorhanden](Observation-mii-exa-ophthalmologie-macular-edema.html)
+
+### Vaskulitiszeichen
+
+- [Vaskulitiszeichen nicht vorhanden](Observation-mii-exa-ophthalmologie-retinal-vasculitis-signs.html)
+
+### Papillenschwellung
+
+- [Papillenschwellung nicht vorhanden](Observation-mii-exa-ophthalmologie-optic-disc-swelling.html)
+
+### Achsenlänge
+
+- [Optische Achsenlängenmessung](Observation-mii-exa-ophthalmologie-axial-length.html)
+
+### Keratometrie
+
+- [Keratometrie des rechten Auges](Observation-mii-exa-ophthalmologie-keratometry.html)
+
+### Gerät
+
+- [Synthetisches ophthalmologisches Messgerät](Device-mii-exa-ophthalmologie-biometry-device.html)
+
 {:.bg-warning}
 **Nur synthetische Daten** — alle Beispielinstanzen enthalten ausschließlich
 synthetische Daten.
